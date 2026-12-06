@@ -1,24 +1,31 @@
 # GitHub 上传前检查清单
 
-- [ ] 上传的是本目录，不是原工作副本。
-- [ ] `python qinnan/scripts/check_release_secrets.py .` 返回 `passed`。
-- [ ] 不存在 `.env`、`secret.key`、运行中的 `qinnan.db`、日志或个人文献。
-- [ ] `qinnan/seed/qinnan.seed.json` 显示 API 配置、调用、文件、训练与翻译任务均为 0。
-- [ ] 单文件不超过 GitHub 100 MiB 限制；超过 50 MiB 的文件已经人工确认。
-- [ ] 风格包中的语料摘录、译文、图片和研究资料允许公开。
-- [ ] 已阅读 `.gitignore`，本地运行产生的数据库不会进入后续提交。
-- [ ] 已在干净目录完成首次启动，网页中 API 配置为空，风格包可以读取。
-- [ ] `python -m unittest discover -s tests -v` 全部通过。
-- [ ] 项目所有者已选择源码许可证，并确认第三方依赖与语料授权。
+当前状态：本目录即已上传版本，远端 `hansonpolo/qinnan-translator`，分支 `main`。以下核对项按实际执行结果勾选。
 
-建议首次提交：
+- [x] 上传的是本目录，不是原工作副本。
+- [x] `python qinnan/scripts/check_release_secrets.py .` 返回 `passed`（659 文件）。
+- [x] 不存在 `.env`、`secret.key`、运行中的 `qinnan.db`、日志或个人文献。
+- [x] `qinnan/seed/qinnan.seed.json` 显示 API 配置、调用、文件、训练与翻译任务均为 0。
+- [x] 单文件不超过 GitHub 100 MiB 限制；`qinnan.seed.db` 约 37 MB，未超 50 MiB 警告线。
+- [ ] 风格包中的语料摘录、译文、图片和研究资料允许公开。**（仅私有仓库可见，公开前须逐项确认）**
+- [x] 已阅读 `.gitignore`，本地运行产生的数据库不会进入后续提交。
+- [x] 已在干净目录完成首次启动，网页中 API 配置为空，风格包可以读取。
+- [x] `python -m unittest discover -s tests -v` 全部通过（28 项）。
+- [x] 源码许可证已选择：MIT（见 `LICENSE`），第三方材料范围见 `THIRD_PARTY_NOTICES.md`。
+
+## 上传记录
+
+- 提交：`6be6d1e638ad3a00b36c1d53056798214fb2d0d0`
+- 远端文件数：659，树读取完整（`truncated=false`）
+- 敏感路径（`.env` / `secret.key` / 运行库 / 日志）：0 命中
+- 本机 `github.com:443` 不可达，推送经 SSH（`github.com:22`）完成
+- Actions `test` 工作流：success
+
+首次提交命令（已完成，保留作参考）：
 
 ```bash
 git init
 python qinnan/scripts/check_release_secrets.py .
 git add .
 git status
-git commit -m "Initial public release"
 ```
-
-如果 Git 历史中曾出现真实密钥，请先轮换密钥并清理历史，不要把“再提交一次删除”当成完整修复。

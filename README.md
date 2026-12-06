@@ -77,3 +77,9 @@ python -m unittest discover -s tests -v
 ```
 
 测试使用临时目录与显式 Mock Provider，不需要真实 API。完整说明见 [`qinnan/README.md`](qinnan/README.md)。
+
+## 许可证
+
+程序源代码采用 [MIT 许可证](LICENSE)，Copyright (c) 2026 Lu Ruihan (hansonpolo)。
+
+**语料、译文、研究资料与风格包数据不在 MIT 授权范围内**，其权利状态随来源而定，详见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。若要把本项目用于商业发布，请先逐项确认所引材料的授权。
