@@ -330,6 +330,7 @@ def style_transfer(
     top_k: int | None = None,
     rule_limit: int | None = None,
     generation_mode: str = "faithful_translation",
+    direct_source: bool = False,
 ) -> dict[str, Any]:
     bundle = load_pack_bundle(pack_id)
     row = bundle["row"]
@@ -362,6 +363,7 @@ def style_transfer(
         glossary=glossary,
         context_summary=context_summary,
         locator=locator,
+        direct_source=direct_source,
     )
     reference_layer = bundle.get("reference_layer") or {}
     if reference_layer.get("enabled"):

@@ -9,7 +9,7 @@ from fastapi.responses import FileResponse
 from .. import jobs_manager
 from ..db import transaction
 from ..translation.export import export_translation
-from ..translation.runner import _chunk_source, create_translation_job
+from ..translation.runner import _chunk_source, create_translation_job, resolve_flow_mode
 from ..util import utc_now
 
 
@@ -47,12 +47,33 @@ async def estimate(request: Request) -> dict:
         )
     except Exception as exc:
         raise HTTPException(400, str(exc)) from exc
+    flow_mode = (payload.get("flow_mode") or "").strip()
+    pack_id = payload.get("pack_id") or ""
+    if pack_id:
+        with transaction() as conn:
+            pack = conn.execute("SELECT writer_key,flow_type FROM packs WHERE id=?", (pack_id,)).fetchone()
+        if not pack:
+            raise HTTPException(404, "风格包不存在。")
+        try:
+            flow_mode = resolve_flow_mode(dict(pack), {}, flow_mode)
+        except RuntimeError as exc:
+            raise HTTPException(400, str(exc)) from exc
+    elif not flow_mode:
+        flow_mode = "two_stage"
+    stage1_calls = len(chunks) if flow_mode == "two_stage" else 0
+    notes = {
+        "two_stage": "两阶段流程：每个分块依次调用普通翻译模型和风格化翻译模型，可分别配置不同模型。",
+        "direct_translation": "直接翻译流程：每个分块只调用一次风格化翻译模型，从原文直接形成作家风格译文。",
+        "direct_zh": "中文直接风格迁移：每个分块只调用一次风格化翻译模型，不经过普通翻译阶段。",
+    }
     return {
         "chunk_count": len(chunks),
-        "estimated_stage1_calls": len(chunks),
+        "flow_mode": flow_mode,
+        "estimated_stage1_calls": stage1_calls,
         "estimated_stage2_calls": len(chunks),
+        "estimated_total_calls": stage1_calls + len(chunks),
         "total_source_chars": sum(len(c["source_text"]) for c in chunks),
-        "note": "林纾模式强制两阶段；每个分块依次调用普通翻译模型和风格化翻译模型，可分别配置不同模型。",
+        "note": notes.get(flow_mode, "请检查翻译流程。"),
     }
 
 
@@ -77,7 +98,7 @@ async def create_job(request: Request) -> dict:
             name=payload.get("name") or "",
             source_file_id=source_file_id,
             pack_id=pack_id,
-            flow_mode=payload.get("flow_mode") or "two_stage",
+            flow_mode=payload.get("flow_mode") or "",
             source_lang=payload.get("source_lang") or "auto",
             page_ranges=payload.get("page_ranges"),
             chunk_chars=int(payload.get("chunk_chars") or 1600),

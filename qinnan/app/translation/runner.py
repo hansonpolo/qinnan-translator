@@ -89,12 +89,25 @@ def _chunk_source(file_id: str, page_ranges: list[list[int]] | None, max_chars: 
     return chunks
 
 
+def resolve_flow_mode(pack: dict[str, Any], manifest: dict[str, Any] | None = None, flow_mode: str = "") -> str:
+    """Resolve and validate the requested flow without imposing Lin Shu's rule on other writers."""
+    manifest = manifest or {}
+    writer_key = pack.get("writer_key") or manifest.get("writer_key") or ""
+    is_lin_shu = writer_key == "lin_shu"
+    requested = (flow_mode or "").strip() or ("two_stage" if is_lin_shu else "direct_translation")
+    if requested not in {"two_stage", "direct_translation", "direct_zh"}:
+        raise RuntimeError("未知翻译流程；可选 two_stage、direct_translation 或 direct_zh。")
+    if is_lin_shu and requested != "two_stage":
+        raise RuntimeError("林纾风格包强制使用“外文→普通中文→林纾风格译文”两阶段流程，不能用一次直接模仿调用替代。")
+    return requested
+
+
 def create_translation_job(
     *,
     name: str,
     source_file_id: str,
     pack_id: str,
-    flow_mode: str = "two_stage",
+    flow_mode: str = "",
     source_lang: str = "auto",
     page_ranges: list[list[int]] | None = None,
     chunk_chars: int = 1600,
@@ -106,10 +119,7 @@ def create_translation_job(
     pack = bundle["row"]
     manifest = bundle.get("manifest") or {}
     flow_type = pack.get("flow_type") or manifest.get("flow_type") or "two_stage_available"
-    if flow_type == "two_stage_required" and flow_mode != "two_stage":
-        raise RuntimeError("该作家风格包（尤其林纾模式）强制使用“外文→普通中文→风格译文”两阶段流程，不能用一次直接模仿调用替代。")
-    if flow_mode not in {"two_stage", "direct_zh"}:
-        flow_mode = "two_stage"
+    flow_mode = resolve_flow_mode(pack, manifest, flow_mode)
 
     chunks = _chunk_source(source_file_id, page_ranges, int(chunk_chars or 1600))
     if flow_mode == "direct_zh":
@@ -259,7 +269,12 @@ def run_translation_job(job_id: str) -> dict[str, Any]:
                     context_summary=context_summary[-3000:],
                     config_id=model_ids.get("stylistic_translation", ""),
                     job_type="translation",
-                    stage="stage2_style_translation" if flow_mode == "two_stage" else "direct_style_transfer",
+                    stage={
+                        "two_stage": "stage2_style_translation",
+                        "direct_translation": "direct_source_style_translation",
+                        "direct_zh": "direct_style_transfer",
+                    }[flow_mode],
+                    direct_source=flow_mode == "direct_translation",
                     top_k=(config.get("options") or {}).get("top_k"),
                     rule_limit=(config.get("options") or {}).get("rule_limit"),
                     generation_mode=(config.get("options") or {}).get("generation_mode") or "faithful_translation",

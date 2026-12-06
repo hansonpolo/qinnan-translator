@@ -10,7 +10,7 @@
 - [ ] 风格包中的语料摘录、译文、图片和研究资料允许公开。**（仅私有仓库可见，公开前须逐项确认）**
 - [x] 已阅读 `.gitignore`，本地运行产生的数据库不会进入后续提交。
 - [x] 已在干净目录完成首次启动，网页中 API 配置为空，风格包可以读取。
-- [x] `python -m unittest discover -s tests -v` 全部通过（28 项）。
+- [x] `python -m unittest discover -s tests -v` 全部通过（30 项）。
 - [x] 源码许可证已选择：MIT（见 `LICENSE`），第三方材料范围见 `THIRD_PARTY_NOTICES.md`。
 
 ## 上传记录

@@ -191,6 +191,7 @@ const STATUS_LABELS = {
 };
 
 const FLOW_LABELS = {
+  direct_translation: '原文直接风格翻译',
   two_stage: '两阶段译写',
   two_stage_required: '强制两阶段',
   direct: '中文直接迁移',
@@ -254,8 +255,8 @@ const VALID_TABS = new Set(TAB_ORDER);
 let tabSwitchSeq = 0;
 
 const WORKSPACE_META = {
-  overview: ['概览书阁', '信达之间求神似 · 可回溯语料证据与严格两阶段译写'],
-  translate: ['文献精译台', '一阶段忠实直译 · 二阶段检索规则与样例生成作家神韵'],
+  overview: ['概览书阁', '信达之间求神似 · 可回溯语料证据与灵活文学译写'],
+  translate: ['文献精译台', '非林纾可直接风格翻译或选用两阶段 · 林纾强制两阶段'],
   training: ['语料治学坊', '整作隔离防泄漏 · 伪平行对齐 · 规则回查与单次封存终测'],
   packs: ['风格包藏书楼', '不可变版本谱系 · 独立作家证据 · 零密钥可移植归档'],
   evaluation: ['盲评与考据', '四臂基线对照 · 随机匿名标签 · 杜绝同模型自评放行'],
@@ -611,10 +612,10 @@ function renderOverview() {
     <div class="hero-banner">
       <div>
         <div class="hero-kicker">● 琴南书局 · 可回溯作家文体迁移工坊</div>
-        <h2 class="hero-title">以可回溯语料铸家法，以两阶段译写传神韵</h2>
-        <p class="hero-desc">拒绝把风格迁移简化为“笼统古雅化提示词”。系统在整部作品级防泄漏隔离之上，构建伪平行样本、核验原文规则出处与检索索引，驱动“信达直译 → 作家文体精译”闭环。</p>
+        <h2 class="hero-title">以可回溯语料铸家法，以灵活译写传神韵</h2>
+        <p class="hero-desc">拒绝把风格迁移简化为“笼统古雅化提示词”。系统在整部作品级防泄漏隔离之上，构建伪平行样本、核验原文规则出处与检索索引；非林纾作家可直接从原文形成风格译文，也可选用两阶段，林纾则保留严格两阶段流程。</p>
         <div class="row">
-          <button class="primary" onclick="selectTab('translate')">开启文献两阶段精译</button>
+          <button class="primary" onclick="selectTab('translate')">开启文献风格翻译</button>
           <button class="secondary" onclick="selectTab('training')">进入语料治学坊</button>
           <button onclick="selectTab('packs')">浏览风格包藏书楼</button>
         </div>
@@ -624,7 +625,7 @@ function renderOverview() {
 
     <div class="blueprint-card">
       <div class="blueprint-header">
-        <div><h3 style="margin:0">琴南两阶段译写与证据链路图</h3></div>
+        <div><h3 style="margin:0">琴南译写与证据链路图</h3></div>
         <span class="small muted">动态矢量流向示意 · 点击任一节点直达工作台</span>
       </div>
       <svg class="bp-conduit-svg" viewBox="0 0 1000 28" preserveAspectRatio="none" aria-hidden="true">
@@ -1238,7 +1239,7 @@ async function renderTranslate() {
         <label>已发布风格包</label><select id="tr-pack" onchange="updateFlowHint()">${packOptions || '<option value="">暂无已发布风格包</option>'}</select>
         <div id="flow-hint" class="muted" style="margin:8px 0"></div>
         <div class="grid cols-3">
-          <div><label>流程</label><select id="tr-flow"><option value="two_stage">两阶段（普通中文→风格译文）</option><option value="direct_zh">中文直接风格迁移（仅原创作家包）</option></select></div>
+          <div><label>流程</label><select id="tr-flow"><option value="direct_translation">直接翻译（原文→作家风格译文，一次调用）</option><option value="two_stage">两阶段（原文→普通中文→作家风格译文）</option><option value="direct_zh">中文直接风格迁移（中文→作家风格）</option></select></div>
           <div><label>生成模式</label><select id="tr-mode"><option value="faithful_translation">忠实翻译（默认）</option><option value="strict_faithful">严格忠实（关闭增补/评点）</option><option value="lin_adaptive_retelling">林译式演述/译写（仅林纾包，需显式授权）</option></select></div>
           <div><label>源语言</label><select id="tr-lang"><option value="auto">自动检测</option><option value="en">英文</option><option value="fr">法文</option><option value="zh">中文</option><option value="other">其他</option></select></div>
           <div><label>分块字符数</label><input id="tr-chunk" type="number" value="1400" min="400" step="100"></div>
@@ -1250,7 +1251,7 @@ async function renderTranslate() {
           <button class="primary" onclick="createTranslation()">创建并开始翻译</button>
           <span id="tr-estimate" class="muted"></span>
         </div>
-        <p class="small muted">林纾风格包强制两阶段；第一阶段使用“普通翻译模型”，第二阶段使用“风格化翻译模型”并加载指定包的规则与样例。两个阶段可使用不同模型。</p>
+        <p class="small muted">林纾风格包强制两阶段。其他作家默认从原文直接翻译为作家风格，也可主动切换两阶段；中文原文还可选择直接风格迁移。两阶段的第一阶段使用“普通翻译模型”，第二阶段与直接翻译均使用“风格化翻译模型”。</p>
       </div>
     </div>
     <div class="card" style="margin-top:16px"><h3>待翻译文献清单</h3><div id="source-file-list">${renderFileRows(state.sourceFiles, 'source')}</div></div>
@@ -1275,11 +1276,19 @@ function updateFlowHint() {
   const flowSelect = $('#tr-flow');
   const modeSelect = $('#tr-mode');
   if (!pack || !flowSelect) return;
-  const required = pack.flow_type === 'two_stage_required';
+  const required = pack.writer_key === 'lin_shu';
   Array.from(flowSelect.options).forEach(option => {
-    if (option.value === 'direct_zh') option.disabled = required || pack.flow_type === 'two_stage_required';
+    option.disabled = required && option.value !== 'two_stage';
   });
-  if (required) flowSelect.value = 'two_stage';
+  flowSelect.disabled = required;
+  if (required) {
+    if (!flowSelect.dataset.linForced) flowSelect.dataset.previousFlow = flowSelect.value || 'direct_translation';
+    flowSelect.value = 'two_stage';
+    flowSelect.dataset.linForced = '1';
+  } else if (flowSelect.dataset.linForced) {
+    flowSelect.value = flowSelect.dataset.previousFlow === 'two_stage' ? 'two_stage' : 'direct_translation';
+    flowSelect.dataset.linForced = '';
+  }
   if (modeSelect) {
     const linAdaptive = modeSelect.querySelector('option[value="lin_adaptive_retelling"]');
     if (linAdaptive) {
@@ -1295,7 +1304,7 @@ function updateFlowHint() {
   }
   $('#flow-hint').innerHTML = required
     ? '<span class="chip bad">该译者风格包强制两阶段</span> 不能用一次“直接模仿林纾”的调用替代。<br><span class="chip info">林纾专用参考层：完整读取灵魂摘要、灵魂全文和译法对照手册；灵魂资料禁止进入译文。忠实模式不增补，演述模式开放有限增益。</span>'
-    : `<span class="chip info">${esc(pack.flow_type)}</span> 其他作家可按语料性质选择两阶段或中文直接迁移；研究规范为可选增强，无研究文章时仅用原文规则。`;
+    : `<span class="chip info">可选流程</span> 默认从原文直接翻译为作家风格，一次调用完成；也可切换两阶段。中文原文可选直接风格迁移。研究规范为可选增强，无研究文章时仅用原文规则。`;
 }
 
 function parseGlossary(text) {
@@ -1313,9 +1322,13 @@ async function estimateTranslation() {
   if (!source_file_id) return toast('请先选择文献', true);
   try {
     const result = await api('POST', '/api/translations/estimate', {
-      source_file_id, chunk_chars: Number($('#tr-chunk').value || 1400),
+      source_file_id, pack_id: $('#tr-pack').value, flow_mode: $('#tr-flow').value,
+      source_lang: $('#tr-lang').value, chunk_chars: Number($('#tr-chunk').value || 1400),
     });
-    $('#tr-estimate').textContent = `约 ${result.chunk_count} 块；每块 1 次普通翻译 + 1 次风格化翻译。${result.note}`;
+    const callHint = result.estimated_stage1_calls > 0
+      ? '每块 1 次普通翻译 + 1 次风格化翻译'
+      : '每块 1 次直接风格翻译';
+    $('#tr-estimate').textContent = `约 ${result.chunk_count} 块；${callHint}，合计 ${result.estimated_total_calls} 次调用。${result.note}`;
   } catch (error) { toast(error.message, true); }
 }
 
@@ -1343,7 +1356,7 @@ let chunkFilterState = { mode: 'all', query: '' };
 let currentTranslationJobCache = null;
 
 function renderTranslationJobs(jobs) {
-  if (!jobs.length) return emptyState('暂无文献翻译任务', '上传待翻译文献并选择已发布风格包后，即可在此开启两阶段对照精译。');
+  if (!jobs.length) return emptyState('暂无文献翻译任务', '上传待翻译文献并选择已发布风格包后，即可直接翻译或选用两阶段对照精译。');
   return `<div class="scroll"><table class="table"><thead><tr><th>任务</th><th>作家 / 风格包</th><th>状态</th><th>完成进度</th><th>创建时间</th><th>操作</th></tr></thead><tbody>
     ${jobs.map(job => `<tr class="${state.currentTranslationId === job.id ? 'row-selected' : ''}"><td><div class="name">${esc(job.name)}</div><div class="small muted mono">${esc(job.id.slice(0, 16))}</div></td><td><b>${esc(job.writer_name)}</b><br><span class="small muted">${esc(job.pack_version)}</span></td><td>${statusChip(job.status)}</td><td style="min-width:130px"><div class="progress"><i style="width:${Math.round((job.progress || 0) * 100)}%"></i></div><div class="small muted">${Math.round((job.progress || 0) * 100)}%</div></td><td class="small">${esc((job.created_at || '').replace('T', ' ').slice(0, 19))}</td><td><button class="muted-button" onclick="openTranslation('${job.id}')">打开对照台</button></td></tr>`).join('')}
   </tbody></table></div>`;

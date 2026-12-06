@@ -15,6 +15,8 @@ os.environ["QINNAN_ENABLE_TEST_PROVIDER"] = "0"
 from app.config import PACK_DIR  # noqa: E402
 from app.db import init_db, transaction  # noqa: E402
 from app.translation import runtime  # noqa: E402
+from app.translation import runner as translation_runner  # noqa: E402
+from app.translation.runner import resolve_flow_mode  # noqa: E402
 from app.translation.reference_layers import (  # noqa: E402
     DOCUMENT_SPECS,
     SHARED_REFERENCE_ROOT,
@@ -145,6 +147,94 @@ class ReferenceLayerTests(unittest.TestCase):
         self.assertEqual(result["text"], "老者曰：雨将至矣，盍归乎？")
         self.assertEqual(result["reference_audit"]["retry_count"], 1)
         self.assertTrue(result["reference_audit"]["passed"])
+
+    def test_only_lin_shu_requires_two_stage(self):
+        other = {"writer_key": "writer_other", "flow_type": "two_stage_required"}
+        self.assertEqual(resolve_flow_mode(other), "direct_translation")
+        self.assertEqual(resolve_flow_mode(other, flow_mode="two_stage"), "two_stage")
+        self.assertEqual(resolve_flow_mode(other, flow_mode="direct_zh"), "direct_zh")
+        lin = {"writer_key": "lin_shu", "flow_type": "two_stage_required"}
+        self.assertEqual(resolve_flow_mode(lin), "two_stage")
+        with self.assertRaisesRegex(RuntimeError, "林纾风格包强制"):
+            resolve_flow_mode(lin, flow_mode="direct_translation")
+
+    def test_direct_source_prompt_and_single_call_job(self):
+        pack_id = make_pack("writer_other", "direct_source")
+        captured = []
+
+        def fake_chat(role, messages, **kwargs):
+            captured.append((messages, kwargs))
+            return {
+                "text": "<译文>老人说，雨快来了。</译文>", "call_id": "call-direct-source",
+                "model": "mock", "config_id": "cfg", "provider_name": "mock",
+            }
+
+        with mock.patch.object(runtime, "chat_completion", side_effect=fake_chat):
+            runtime.style_transfer(
+                pack_id=pack_id, modern_text="The old man said that rain was coming.",
+                job_id="", ref_id="case-direct-source", direct_source=True,
+                stage="direct_source_style_translation",
+            )
+        user = next(m["content"] for m in captured[0][0] if m["role"] == "user")
+        self.assertIn("直接风格翻译模型", user)
+        self.assertIn("待翻译外语原文", user)
+        self.assertIn("The old man said that rain was coming.", user)
+        self.assertNotIn("第一阶段普通中文输入", user)
+        self.assertEqual(captured[0][1]["stage"], "direct_source_style_translation")
+
+        file_id = "file_direct_source"
+        with transaction() as conn:
+            conn.execute(
+                """INSERT INTO files(id,kind,original_name,storage_path,sha256,page_count,status,created_at,updated_at)
+                   VALUES(?,?,?,?,?,?,?,?,?)""",
+                (file_id, "source", "english.txt", "", "direct-source-sha", 1, "ready", "2026-12-07", "2026-12-07"),
+            )
+            conn.execute(
+                """INSERT INTO segments(id,file_id,chapter,page_start,page_end,para_index,text_clean,created_at)
+                   VALUES(?,?,?,?,?,?,?,?)""",
+                ("seg_direct_source", file_id, "Chapter 1", 0, 0, 0, "The old man said that rain was coming.", "2026-12-07"),
+            )
+        job = translation_runner.create_translation_job(
+            name="direct source", source_file_id=file_id, pack_id=pack_id, source_lang="en",
+        )
+        self.assertEqual(json.loads(job["config"])["flow_mode"], "direct_translation")
+        style_calls = []
+
+        def fake_style(**kwargs):
+            style_calls.append(kwargs)
+            return {"text": "老人说，雨快来了。", "call_id": "call-job-direct", "model": "mock"}
+
+        with mock.patch.object(translation_runner, "normal_translate") as normal, \
+             mock.patch.object(translation_runner, "style_transfer", side_effect=fake_style):
+            finished = translation_runner.run_translation_job(job["id"])
+        normal.assert_not_called()
+        self.assertEqual(len(style_calls), 1)
+        self.assertTrue(style_calls[0]["direct_source"])
+        self.assertEqual(style_calls[0]["modern_text"], "The old man said that rain was coming.")
+        self.assertEqual(style_calls[0]["stage"], "direct_source_style_translation")
+        self.assertEqual(finished["status"], "completed")
+
+        from fastapi.testclient import TestClient
+        from app.main import app
+
+        client = TestClient(app)
+        estimate = client.post("/api/translations/estimate", json={
+            "source_file_id": file_id, "pack_id": pack_id, "source_lang": "en",
+        })
+        self.assertEqual(estimate.status_code, 200, estimate.text)
+        self.assertEqual(estimate.json()["flow_mode"], "direct_translation")
+        self.assertEqual(estimate.json()["estimated_stage1_calls"], 0)
+        self.assertEqual(estimate.json()["estimated_total_calls"], 1)
+        api_job = client.post("/api/translations/jobs", json={
+            "source_file_id": file_id, "pack_id": pack_id, "source_lang": "en",
+        })
+        self.assertEqual(api_job.status_code, 200, api_job.text)
+        self.assertEqual(api_job.json()["config"]["flow_mode"], "direct_translation")
+        two_stage_estimate = client.post("/api/translations/estimate", json={
+            "source_file_id": file_id, "pack_id": pack_id, "flow_mode": "two_stage", "source_lang": "en",
+        })
+        self.assertEqual(two_stage_estimate.json()["estimated_stage1_calls"], 1)
+        self.assertEqual(two_stage_estimate.json()["estimated_total_calls"], 2)
 
     def test_new_pack_materialization_and_legacy_export(self):
         pack_id = make_pack("lin_shu", "lin_export", legacy_linux_path=True)
