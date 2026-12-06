@@ -15,11 +15,12 @@
 
 ## 上传记录
 
-- 提交：`6be6d1e638ad3a00b36c1d53056798214fb2d0d0`
-- 远端文件数：659，树读取完整（`truncated=false`）
-- 敏感路径（`.env` / `secret.key` / 运行库 / 日志）：0 命中
-- 本机 `github.com:443` 不可达，推送经 SSH（`github.com:22`）完成
-- Actions `test` 工作流：success
+- 首次提交：见 Git 历史；所有提交作者与提交者均使用 `hansonpolo@users.noreply.github.com`。
+- 远端文件数：661（含许可证与第三方授权说明）。
+- 敏感路径（`.env` / `secret.key` / 运行库 / 日志）：0 命中。
+- 原库实际 API 地址、加密密钥和本机密钥的定向字节扫描：0 命中。
+- 本机 `github.com:443` 不可达，推送经 SSH（`github.com:22`）完成。
+- Actions `test` 工作流：success。
 
 首次提交命令（已完成，保留作参考）：
 
