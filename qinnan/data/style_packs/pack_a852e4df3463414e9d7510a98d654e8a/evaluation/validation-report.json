@@ -1,0 +1,3252 @@
+{
+  "summary": {
+    "kind": "validation",
+    "split": "val",
+    "case_count": 6,
+    "arm_stats": {
+      "plain": {
+        "case_count": 6,
+        "successful_count": 6,
+        "error_count": 0,
+        "mean_automated_score": 87.055,
+        "mean_marker_cosine_to_reference": 0.72,
+        "mean_char_bigram_f1": 0.881,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 1.0,
+        "rule_evidence_hits": 0,
+        "rule_evidence_misses": 2,
+        "models": [
+          "local-rule-normalizer-v1"
+        ],
+        "pack_versions": [
+          "0.1.0"
+        ],
+        "top_retrieved_rules": {},
+        "retrieved_exemplar_count": 0
+      },
+      "bare": {
+        "case_count": 6,
+        "successful_count": 6,
+        "error_count": 0,
+        "mean_automated_score": 87.055,
+        "mean_marker_cosine_to_reference": 0.72,
+        "mean_char_bigram_f1": 0.881,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 1.0,
+        "rule_evidence_hits": 0,
+        "rule_evidence_misses": 2,
+        "models": [
+          "offline-agent-hushi-direct-v1"
+        ],
+        "pack_versions": [
+          "0.1.0"
+        ],
+        "top_retrieved_rules": {},
+        "retrieved_exemplar_count": 0
+      },
+      "generic": {
+        "case_count": 6,
+        "successful_count": 6,
+        "error_count": 0,
+        "mean_automated_score": 87.055,
+        "mean_marker_cosine_to_reference": 0.72,
+        "mean_char_bigram_f1": 0.881,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 1.0,
+        "rule_evidence_hits": 0,
+        "rule_evidence_misses": 2,
+        "models": [
+          "offline-agent-hushi-generic-academic-v1"
+        ],
+        "pack_versions": [
+          "0.1.0"
+        ],
+        "top_retrieved_rules": {},
+        "retrieved_exemplar_count": 0
+      },
+      "pack": {
+        "case_count": 6,
+        "successful_count": 6,
+        "error_count": 0,
+        "mean_automated_score": 87.055,
+        "mean_marker_cosine_to_reference": 0.72,
+        "mean_char_bigram_f1": 0.881,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 1.0,
+        "rule_evidence_hits": 0,
+        "rule_evidence_misses": 2,
+        "models": [
+          "offline-agent-rule-v1"
+        ],
+        "pack_versions": [
+          "0.1.0"
+        ],
+        "top_retrieved_rules": {
+          "R-ALIGN-001": 6,
+          "R-ALIGN-002": 6,
+          "R-ALIGN-003": 6,
+          "R-ALIGN-007": 6,
+          "R-ALIGN-008": 6,
+          "R-ALIGN-009": 6
+        },
+        "retrieved_exemplar_count": 19
+      }
+    },
+    "deltas": {
+      "pack_minus_plain": 0.0,
+      "pack_minus_bare": 0.0,
+      "pack_minus_generic": 0.0
+    },
+    "failure_case_count": 0,
+    "isolation": {
+      "checked_segments": 586,
+      "exemplar_count": 80,
+      "rule_count": 30,
+      "exemplar_leaks": [],
+      "rule_leaks": []
+    },
+    "evaluation_model_configured": false,
+    "independent_session": "所有生成/评价请求均为无共享聊天历史的独立 API 调用；可另配评价模型。",
+    "human_blind_review_required": true,
+    "auto_metrics_note": "自动指标仅用于辅助筛查，不能作为唯一评估或发布依据；必须保留人工盲评与失败案例复核。",
+    "test_set_reuse_warning": "验证集可用于迭代校准；不得将最终测试集用于规则生成或参数调整。",
+    "test_used_for_tuning": false,
+    "pack_id": "pack_f9b946c173854b7ba868c639c1dbbebe",
+    "pack_version": "0.1.0",
+    "component_hash": "882457d84687434b0d874baa2aa1be7a63d97a523d2ba026a8c9b6899885f560",
+    "run_id": "eval_7171318e187041c3b851ea6f741f9085",
+    "generated_at": "2026-11-20T14:26:36+00:00"
+  },
+  "cases": [
+    {
+      "case_id": "case_d95bc6527fbc49aba782f6a8e1e83625",
+      "case_index": 1,
+      "input_text": "杀人者自谓能死人，见杀者自谓死于人，",
+      "reference_text": "杀人者自谓能死人，见杀者自谓死于人，",
+      "source_locator": {
+        "work": "大梵天",
+        "chapter": "一",
+        "page": "1",
+        "segment_id": "seg_89b6bf83b8d744deba291046094763b9",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_8c777f53282f44c2b98ebe4833425afb",
+          "arm": "plain",
+          "text": "杀人者自谓能死人，见杀者自谓死于人，",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 187.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 187.5,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 187.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 187.5,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_0c85a3dba0d1497d9e68fe045ee3a5c4",
+          "arm": "bare",
+          "text": "杀人者自谓能死人，见杀者自谓死于人，",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 187.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 187.5,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 187.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 187.5,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_e6a6ab708ff946c6a9c2bb127f1bc704",
+          "arm": "generic",
+          "text": "杀人者自谓能死人，见杀者自谓死于人，",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 187.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 187.5,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 187.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 187.5,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-generic-academic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_a2eb5b7412d9460697a0f7cc9713befa",
+          "arm": "pack",
+          "text": "杀人者自谓能死人，见杀者自谓死于人，",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 187.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 187.5,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 187.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 187.5,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_f9b946c173854b7ba868c639c1dbbebe",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-001",
+            "R-ALIGN-002",
+            "R-ALIGN-003",
+            "R-ALIGN-007",
+            "R-ALIGN-008",
+            "R-ALIGN-009"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_d5f55dc38ddf4f1fa91337c5f0cf0c0a",
+            "ex_093dbec4a9684c88b269b84ffb69b956",
+            "ex_aa926d22fe19407ab1b7f1553a7368e0",
+            "ex_be04195eca2f45a880f5cdaed218be47",
+            "ex_3987f6d48b9c420a8833c024494fdecf"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：动作。",
+                "positive_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里之内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "modern_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里的内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 19,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“这样”→“如此”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“这样”按目标语料习惯重组为“如此”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“这样”；常见场景：动作。",
+                "positive_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]如此，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "modern_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]这样，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "source": "四 学问的新问题 四 学问的新问题 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 12,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，便难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "modern_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，就难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 11,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-007",
+                "name": "表达转换：“吧”→“罢”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“吧”按目标语料习惯重组为“罢”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“吧”；常见场景：动作。",
+                "positive_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想罢。",
+                "modern_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想吧。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": false,
+                "score": 2.24
+              },
+              {
+                "rule_code": "R-ALIGN-008",
+                "name": "表达转换：“如果”→“倘”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“倘”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+                "positive_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙倘要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "modern_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙如果要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "source": "一 教育哲学 一 p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": false,
+                "score": 2.24
+              },
+              {
+                "rule_code": "R-ALIGN-009",
+                "name": "衔接/语气增补：“道”",
+                "trigger_scene": "动作",
+                "action": "可按目标语句节奏增加“道”等衔接或语气成分；不得新增人物、评价、典故或情节。",
+                "input_features": "需要补足句读、语气或衔接的动作场景。",
+                "positive_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说道：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "modern_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 4,
+                "scene_match": false,
+                "score": 2.04
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_d5f55dc38ddf4f1fa91337c5f0cf0c0a",
+                "id": "ex_d5f55dc38ddf4f1fa91337c5f0cf0c0a",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "杀人",
+                  "于人"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "其 他",
+                "chapter": "二 生死之交 [2]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我们中国人，把朋友看得极不要紧，所以时时有那些无信无义、卑鄙龌龊的行为。咳！这也是一种极恶的习惯了。我记得外国书上有一件极可敬的事，遂把他译成白话，请这本《竞业旬报》把这事传播出去，给我们中国人做一个榜样。\n话说古时候，有一国内出了极有血性的二个少年，一个叫做别夏斯，一个叫做达蒙。这两个人，平时你推重我，我推重你，遂成了极好的朋友。\n后来别夏斯不知道为了一件什么事情，得罪了这国内的国王。那国王叫做了内西，原是一个杀人不眨眼的魔王，遂把别夏斯捉去了。如我们中国人捉拿革命党一般，也不问情由，就定了他一个死罪，先把他监在监牢里，等到那杀人的日子，就要就死了。\n别夏斯的为人，本是一个不怕死的英雄；但是他又是一个极孝顺的孝子。他在监里，虽然安心待死，有时候想起他那白发皤皤、和蔼慈祥的父母，若知道他儿子在监牢里受罪，一定要急得什么样了。所以他一闭了眼睛，就梦见他父亲在那里愁颜长叹，他母亲在那里号啕大哭。别夏斯心中真个好像刀割一般的难过，心想我父母养我一场，不曾得到分毫补报，反害他[们]这样伤心。别夏斯想到这里，那英雄的泪，就也不知不觉的滴下来了。到了第二天，就去求国王放他回去，见一见父母，就再来受死。那国王那里肯信他，反大笑说：哈哈！你想骗我放你回去你好逃走吗？别夏斯再四求他，国王只是不答应。\n那时别夏斯的极好朋友达蒙，知道别夏斯被捉，特地从远方赶来，正想设法救他，听见了这个消息，就挺身出来，对国王说：“臣与别夏斯做了半世的好朋友，不曾见他欺人一次。他此次想回家，正是他的孝心，并无他意。陛下如果相信，不如把臣押在这里，等他回来。他如果回来，陛下把臣杀了。何如？”那国王虽是残忍，听了达蒙的话，倒也颇为感动，心想天下那有这种好人，肯代朋友受罪。就把别夏斯放了，把达蒙监起来。\n光阴似箭，日月如梭，别夏斯回家去了一个多月，那达蒙就代他坐了一个多月的监牢。看看那杀人的日子已相近了，别夏斯还没有来。达蒙的心中并不望别夏斯来送死，心想别夏斯从不失信于人，这回不来，一定有别样缘故。要是他果然赶不到，我就代他一死。这可不是我的一死，倒救了他的性命么。所以他心中不但不望别夏斯来，而且望他不要来。咳！列位看官，我们中国人，不把朋友的血去换他的红顶花翎，就算有良心了，谁肯把自己的性命去换别人的性命呢。咳！\n一日一日的过去，那一日就是杀人的日子，那国王命刽子手把达蒙带到法场上。国玉对达蒙说：“你的朋友如今果然不来了，不知道他如今在那里享福，只可怜白白送了你一条性命。这也是你不识人的缘故，怪不得别人的。”达蒙听了，微微冷笑说：“我的朋友断不肯背我逃生的。这一次大约是上帝怜我的苦心，故使我的朋友赶不到这里，达了我救他的目的，正是我求的不得的了。”\n那时法场四面，看的人真个人山人海。听了达蒙的话，有的人替他可怜；有的人说他好笑；还有许多人在那里骂别夏斯，说他不应该一去不来，害达蒙受刑，这人真是禽兽不如了。",
+                "target_text": "我们中国人，把朋友看得极不要紧，所以时时有那些无信无义、卑鄙龌龊的行为。咳！这也是一种极恶的习惯了。我记得外国书上有一件极可敬的事，遂把他译成白话，请这本《竞业旬报》把这事传播出去，给我们中国人做一个榜样。\n话说古时候，有一国内出了极有血性的二个少年，一个叫做别夏斯，一个叫做达蒙。这两个人，平时你推重我，我推重你，遂成了极好的朋友。\n后来别夏斯不晓得为了一件什么事情，得罪了这国内的国王。那国王叫做了内西，原是一个杀人不眨眼的魔王，遂把别夏斯捉去了。如我们中国人捉拿革命党一般，也不问情由，便定了他一个死罪，先把他监在监牢里，等到那杀人的日子，便要就死了。\n别夏斯的为人，本是一个不怕死的英雄；然而他又是一个极孝顺的孝子。他在监里，虽然安心待死，有时候想起他那白发皤皤、和蔼慈祥的父母，若知道他儿子在监牢里受罪，一定要急得什么样了。所以他一闭了眼睛，便梦见他父亲在那里愁颜长叹，他母亲在那里号啕大哭。别夏斯心中真个好像刀割一般的难过，心想我父母养我一场，不曾得到分毫补报，反害他[们]如此伤心。别夏斯想到这里，那英雄之泪，便也不知不觉的滴下来了。到了第二天，便去求国王放他回去，见一见父母，便再来受死。那国王那里肯信他，反大笑道：哈哈！你想骗我放你回去你好逃走么？别夏斯再四求他，国王只是不答应。\n那时别夏斯的极好朋友达蒙，知道别夏斯被捉，特地从远方赶来，正想设法救他，听见了这个消息，便挺身出来，对国王道：“臣与别夏斯做了半世的好朋友，不曾见他欺人一次。他此次想回家，正是他的孝心，并无他意。陛下若不相信，不如把臣押在这里，等他回来。他若不回来，陛下把臣杀了。何如？”那国王虽是残忍，听了达蒙的话，倒也颇为感动，心想天下那有这种好人，肯代朋友受罪。便把别夏斯放了，把达蒙监起来。\n光阴似箭，日月如梭，别夏斯回家去了一个多月，那达蒙便代他坐了一个多月的监牢。看看那杀人的日子已相近了，别夏斯还没有来。达蒙的心中并不望别夏斯来送死，心想别夏斯从不失信于人，这回不来，一定有别样缘故。要是他果然赶不到，我便代他一死。这可不是我的一死，倒救了他的性命么。所以他心中不但不望别夏斯来，而且望他不要来。咳！列位看官，我们中国人，不把朋友的血去换他的红顶花翎，便算有良心了，谁肯把自己的性命去换别人的性命呢。咳！\n一日一日的过去，那一日便是杀人的日子，那国王命刽子手把达蒙带到法场上。国玉对达蒙道：“你的朋友如今果然不来了，不知道他如今在那里享福，只可怜白白送了你一条性命。这也是你不识人的缘故，怪不得别人的。”达蒙听了，微微冷笑道：“我的朋友断不肯背我逃生的。这一次大约是上帝怜我的苦心，故使我的朋友赶不到这里，达了我救他的目的，正是我求之不得的了。”\n那时法场四面，看的人真个人山人海。听了达蒙的话，有的人替他可怜；有的人说他好笑；还有许多人在那里骂别夏斯，说他不应该一去不来，害达蒙受刑，这人真是禽兽不如了。",
+                "source_segment_id": "seg_2ac060d61181494687215677b446a1a8"
+              },
+              {
+                "exemplar_id": "ex_093dbec4a9684c88b269b84ffb69b956",
+                "id": "ex_093dbec4a9684c88b269b84ffb69b956",
+                "score": 0.65096,
+                "lexical_score": 0.65096,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "一 教育哲学",
+                "chapter": "一",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我开端先要提出两个问题：第一个是为什么要有教育？进一层说，为什么教育是不可少的？第二个是为什么要有教育哲学？进一层说，为什么教育哲学是重要，是不可少？\n解答第一个问题，教育所以不可少的缘故，就是因为人类在婴孩时期，自己不能生存，要是没有父母去教育他、扶助他，就不能成人了。有许多低等动物的教育，从小到大，不过都是偏于形体一方面。人类倒不能仅注重形体一方面，还有心理、知识、道德各方面的教育也都应该注重的。因为人类的婴孩时期是个渐进的时期，什么人都要经过的。教育就是从这个婴孩时期[过]渡到成人时期的一只摆渡船。所以教育不是奢侈品，是必需品。简单说，教育所以不可少的缘故，就是因为“生”与“死”两件事。人类当生下来的时候，不能独立，必须倚靠他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙如果要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一件事，也非有教育把他的经验和知识传的子孙不可。\n解答第二个问题，我们并不是说教育哲学万不可少，不过是很重要。我们且从反面看：如果人类没有教育哲学，对于教育事业必定不去研究他、思想他，但看人家怎么教，我也怎么教，从前怎么教，现在也怎么教；或学他人的时髦，或由自己的喜欢，成一种循环的、无进步的教育。这就是没有教育学说的流弊。教育哲学就是要使人知道所以然的缘故，并指挥人去实行不务盲从、不沿习惯的教育。\n在一种保守的社会里，教育哲学是用不着的，从前的旧社会，大概都持这种态度，最近二三百年来，刚才有点进步。社会学上有个笑话，说在以前石器时代，斧头都是用石做的，后来有一个人发明了铁也可以做斧头，然后那时候的人就用他所发明的铁斧把他杀死。这虽然是个笑话，但社会的进化，的确这样，往往自己不喜欢进化，也不喜欢别人进化。\n但是另一种社会里，学说倒是不可少。这种社会不但不反对变迁，并知变迁不可没有。故能欢迎变迁的潮流，预料变迁的趋势，设法去帮助改良的人物做改良的事业。当现在变迁很快的时代，多少潮流在外面激荡，我们应该去选择那一种是对，那一种是不对；辨别那一种是重要，那一种是次要。当这时代如果没有教育哲学的指挥，一定不能从这许多互相抵触、互相冲突的里面，选出那一种是我们应该采取的潮流趋势。\n教育与长进（Growth）是很有关系的，教育就是长进。没有教育，就没有长进；教育不进步，社会也不能进步。试看：最下等的动物，其初生的婴孩，与父母大致相同，所不同者，形体的大小；等级渐高，婴孩时期也渐久。一直到最高的人类，婴孩与大人就完全不同了。我们看了这个比例觉得很奇怪，以为阶级最高的人类，产生婴孩就应该立刻变为成人，岂非可省许多事？讵知这正是人类的极大利益。因为有了这一个很长的婴孩期，正可在此期内尽量的教育他。人类的进化，全在这婴孩期的长久。",
+                "target_text": "我开端先要提出两个问题：第一个是为什么要有教育？进一层说，为什么教育是不可少的？第二个是为什么要有教育哲学？进一层说，为什么教育哲学是重要，是不可少？\n解答第一个问题，教育所以不可少的缘故，就是因为人类在婴孩时期，自己不能生存，要是没有父母去教育他、扶助他，就不能成人了。有许多低等动物的教育，从小到大，不过都是偏于形体一方面。人类却不能仅注重形体一方面，还有心理、知识、道德各方面的教育也都应该注重的。因为人类的婴孩时期是个渐进的时期，什么人都要经过的。教育就是从这个婴孩时期[过]渡到成人时期的一只摆渡船。所以教育不是奢侈品，是必需品。简单说，教育所以不可少的缘故，就是因为“生”与“死”两件事。人类当生下来的时候，不能独立，必须倚靠他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙倘要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一件事，也非有教育把他的经验和知识传之子孙不可。\n解答第二个问题，我们并不是说教育哲学万不可少，不过是很重要。我们且从反面看：倘使人类没有教育哲学，对于教育事业必定不去研究他、思想他，但看人家怎么教，我也怎么教，从前怎么教，现在也怎么教；或学他人的时髦，或由自己的喜欢，成一种循环的、无进步的教育。这就是没有教育学说的流弊。教育哲学就是要使人知道所以然的缘故，并指挥人去实行不务盲从、不沿习惯的教育。\n在一种保守的社会里，教育哲学是用不着的，从前的旧社会，大概都持这种态度，最近二三百年来，方才有点进步。社会学上有个笑话，说在以前石器时代，斧头都是用石做的，后来有一个人发明了铁也可以做斧头，于是那时候的人就用他所发明的铁斧把他杀死。这虽然是个笑话，但社会的进化，的确如此，往往自己不喜欢进化，也不喜欢别人进化。\n但是另一种社会里，学说却是不可少。这种社会不但不反对变迁，并知变迁不可没有。故能欢迎变迁的潮流，预料变迁的趋势，设法去帮助改良的人物做改良的事业。当现在变迁很快的时代，多少潮流在外面激荡，我们应该去选择那一种是对，那一种是不对；辨别那一种是重要，那一种是次要。当这时代倘没有教育哲学的指挥，一定不能从这许多互相抵触、互相冲突的里面，选出那一种是我们应该采取的潮流趋势。\n教育与长进（Growth）是很有关系的，教育就是长进。没有教育，就没有长进；教育不进步，社会也不能进步。试看：最下等的动物，其初生的婴孩，与父母大致相同，所不同者，形体之大小而已；等级渐高，婴孩时期也渐久。一直到最高的人类，婴孩与大人便完全不同了。我们看了这个比例觉得很奇怪，以为阶级最高的人类，产生婴孩便应该立刻变为成人，岂非可省许多事？讵知这正是人类的极大利益。因为有了这一个很长的婴孩期，正可在此期内尽量的教育他。人类的进化，全在这婴孩期的长久。",
+                "source_segment_id": "seg_7a59aff7d8f14b46b7404d55472c3cab"
+              },
+              {
+                "exemplar_id": "ex_aa926d22fe19407ab1b7f1553a7368e0",
+                "id": "ex_aa926d22fe19407ab1b7f1553a7368e0",
+                "score": 0.62988,
+                "lexical_score": 0.62988,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "于人"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "五 大学之职务",
+                "chapter": "五 大学之职务 [1]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "今天有这很好的机会，并承诸君这般欢迎的，使我借了这个机会，能和诸君来讨论，我很觉着荣幸。\n本来早就有了到此地来讲演的机会，也本应当早就来的；但因为事实上的种种困难和障碍，直到今天我快要走的时节，才得来此地和诸位讨论，很觉抱歉。\n我现在到此地，对诸君并不是一个陌生的人，当我还没有来中国的时候，就认识这里的许多学生；就是蔡校长，我也认识的，虽不幸而因为蔡先生现在患病，使不能多见面，但我们从前倒是朋友。\n在我们这种职业中的人，无论如何的不相熟悉，或是陌生，但在大学中的总是熟人。大学（University）的这个字，本来就是普遍的意思，所以凡是我们大学职业中的人，无论是大学的教授或学生，我们都不应当陌生的。\n为什么到了大学中就都成了熟人，不是陌生的呢？这个问题就是我们今天所要讨论的，讨论的结果，也就是这问题的答案。所以我们要问到底“大学的职务”（The Function of the University）是什么呢？\n大学的第一种职务：是要来供给全人类的共同的普遍的知识。如果说到政治或经济上的普遍，如经济中的共产或政治中的共同合作，但我相信这种的普遍只及于政治或经济的一隅，并不真是知识的普遍和共同。\n在受过高级教育的知识界中的人，是要乘着机会来为人类知识造一种共同的富源的，即关于思想和知识的责任，也是要他们来负担。\n再没有一种别的学说，能如科学一样的普遍。即宗教中所谓的真理，无论怎样，也只能代表宗教的一部分。如政治，也许在这个政治范围以内很适合，但要行到别的社会中去，也许是正相冲突。即以经济的方面而论，在这面能得着利益的，也许那面得不着，或者要受损失。惟有知识，要是得的多了，能得益的人也更多，这也可看出他的普遍性和共同性来。\n知识的生活（Intellectual Life）和别的生活不同的地方，是因为别种的生活是有所为而作的，而其所为，大都是为了外面的动机。如宗教，是因为要求来世的快乐和幸福。政治，是因为有了权力，就有了权力的牵制。即经济，是因为要受惠，也难免变了利己受惠的牵制。惟有科学，是没有外面的动机的，也不受外面动机的牵制。求知识的目的，其动机就是要来求得一种知识的生活。\n不但求知识时的动机是普遍的共同的，他的结果也是普遍的和共同的。如科学并不把所发明的来作专利，或以其产品来牟利。只是对于全人类的一种贡献，并不受什么牵制；也没有什么国界和人种的区别；更无所谓什么德国的科学世界，法国的科学世界，英国的科学世界……的分别。他们都是共同的，并无种族的区别，所以科学的产品才是普遍的共同的，能贡献于全人类的。这就是大学的第一种职务。\n能供给于人类的，只有科学中的共产是真可能的，并不分国界人种，但能把科学的财产供给于人类。",
+                "target_text": "今天有这很好的机会，并承诸君这般欢迎的，使我借了这个机会，能和诸君来讨论，我很觉着荣幸。\n本来早就有了到此地来讲演的机会，也本应当早就来的；但因为事实上的种种困难和障碍，直到今天我快要走的时节，才得来此地和诸位讨论，很觉抱歉。\n我现在到此地，对诸君并不是一个陌生的人，当我还没有来中国的时候，就认识这里的许多学生；就是蔡校长，我也认识的，虽不幸而因为蔡先生现在患病，使不能多见面，但我们从前却是朋友。\n在我们这种职业中的人，无论如何的不相熟悉，或是陌生，但在大学中的总是熟人。大学（University）的这个字，本来就是普遍的意思，所以凡是我们大学职业中的人，无论是大学的教授或学生，我们都不应当陌生的。\n为什么到了大学中便都成了熟人，不是陌生的呢？这个问题便是我们今天所要讨论的，讨论的结果，也就是这问题的答案。所以我们要问究竟“大学的职务”（The Function of the University）是什么呢？\n大学的第一种职务：是要来供给全人类的共同的普遍的知识。若要说到政治或经济上的普遍，如经济中的共产或政治中的共同合作，但我相信这种的普遍只及于政治或经济的一隅，并不真是知识的普遍和共同。\n在受过高级教育的知识界中的人，是要乘着机会来为人类知识造一种共同的富源的，即关于思想和知识的责任，也是要他们来负担。\n再没有一种别的学说，能如科学一样的普遍。即宗教中所谓的真理，无论怎样，也只能代表宗教的一部分。如政治，也许在这个政治范围以内很适合，但要行到别的社会中去，也许是正相冲突。即以经济的方面而论，在这面能得着利益的，也许那面得不着，或者要受损失。惟有知识，要是得的多了，能得益的人也更多，这也可看出他的普遍性和共同性来。\n知识的生活（Intellectual Life）和别的生活不同的地方，是因为别种的生活是有所为而作的，而其所为，大都是为了外面的动机。如宗教，是因为要求来世的快乐和幸福。政治，是因为有了权力，就有了权力的牵制。即经济，是因为要受惠，也难免变了利己受惠的牵制。惟有科学，是没有外面的动机的，也不受外面动机的牵制。求知识的目的，其动机就是要来求得一种知识的生活。\n不但求知识时的动机是普遍的共同的，他的结果也是普遍的和共同的。如科学并不把所发明的来作专利，或以其产品来牟利。只是对于全人类的一种贡献，并不受什么牵制；也没有什么国界和人种的区别；更无所谓什么德国的科学世界，法国的科学世界，英国的科学世界……的分别。他们都是共同的，并无种族之区别，所以科学的产品才是普遍的共同的，能贡献于全人类的。这便是大学的第一种职务。\n能供给于人类的，只有科学中的共产是真可能的，并不分国界人种，但能把科学的财产供给于人类。",
+                "source_segment_id": "seg_77f2c9d42fc649e8a4c7e184ac9cba9b"
+              },
+              {
+                "exemplar_id": "ex_be04195eca2f45a880f5cdaed218be47",
+                "id": "ex_be04195eca2f45a880f5cdaed218be47",
+                "score": 0.60537,
+                "lexical_score": 0.60537,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "三 现代的三个哲学家",
+                "chapter": "三、罗 素",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "近世天文学进步，不但打破从前统一宇宙的观念，就是以伦理解说宇宙的观念，也打破了。从前的人以为宇宙的中心是地，而地上又以人为最重要；人生以宗教和伦理为中心，故宗教和伦理在宇宙的进行中占一个重要位置。这是以人生为标准，适用到宇宙上去。但是天文学进步以后，知道地球不过[是]太阳系中的一小点，我们人在真世界中占一个极不重要的位置；那么人生的宗教伦理，怎能再在宇宙中占重要的位置呢？\n罗素于欧战发生以后，对于世界文化很失望的时候，在他的文章中有一段讲到人生在宇宙中的不重要，说：银河在天体中不过一小片；在这一小片当中，太阳系真是极微细的一黑点，在这极微细的黑点中，地球这行星真是要用显微镜才照得出的一小点；在这小点上，有许多炭气和水构成的污浊东西，在那里跑来跑去忙个不了，想在这很短的时间中延长他们自己的生命，努力杀害人家的生命；在太阳生命中，人的生命固然很短，但还有一个希望，就是这样互相残杀，也许灭亡得格外快一点，这是地球以外看我们地上人类的生活。\n照罗素讲，人须把人事方面的成见、私见去掉，才可以讲哲学。哲学是纯粹无所为的，属于静想的关于宇宙真际的知识。科学中只有数学最不近人事方面，而亦最近于静想而无所为，故配做哲学的基础。\n照他讲，哲学决不能从科学的结果下手，倒应从科学的方法下手。科学中只有数学最纯粹正确，故数学的方法就是哲学的方法。心理、物理等科学所应付的对象，都是万有存在的东西，心理学的对象，就是心理的存在，还是存在，数学与这些存在，完全无关的。数学所讲，只是最抽象最普遍的法式，把存在完全踢开的。故数学的方法，就是哲学的方法。\n那些心理、物理等科学，都是关于存在的个体，而不关于普遍的抽象的共相。数学则只有最普遍最抽象的法式，应用到各方面去，不受这一个体、那一个体的限制。惟用最普遍的最抽象的共相，可以讲知识的真相。\n这些共相，都关于真的存在，但自己倒没有存在的。哲学是应用于普遍方面的，故哲学的定理不能以经验的证据来证实，也不能以经验的证据来反证的，经验是物观方面的，而哲学的定理是无所用而不可的。世界无论如何变迁，哲学定理永远存在，故只有数学的定理和名学的定理配做哲学的基础。\n罗素这个主张，的确是极端的。他甚至把人生哲学上最相反的“爱”与“恨”看作可以相比的东西。他的意思，即谓在经验上无论如何有重要区别的东西，一到逻辑上、哲学上，就可以相比，而不相反了。\n罗素的哲学有一个很怪的现状：就是他的伦理的社会的一方面，很激烈的，很近于民主的；而他的理论的一方面，倒很有贵族的意味，他崇拜理性，看轻感觉，注重共相，藐视个体，以为理性比经验高得多多，很有近于理性派的主张。这是很怪的现状，哲学家中再找不出第二个人理论方面有这样贵族的态度，而实用方面这样趋向民主的。",
+                "target_text": "近世天文学进步，不但打破从前统一宇宙的观念，就是以伦理解说宇宙的观念，也打破了。从前的人以为宇宙的中心是地，而地上又以人为最重要；人生以宗教和伦理为中心，故宗教和伦理在宇宙的进行中占一个重要位置。这是以人生为标准，适用到宇宙上去。但是天文学进步以后，知道地球不过[是]太阳系中的一小点，我们人在真世界中占一个极不重要的位置；那么人生的宗教伦理，怎能再在宇宙中占重要的位置呢？\n罗素于欧战发生以后，对于世界文化很失望的时候，在他的文章中有一段讲到人生在宇宙中的不重要，说：银河在天体中不过一小片；在这一小片当中，太阳系真是极微细的一黑点，在这极微细的黑点中，地球这行星真是要用显微镜才照得出的一小点；在这小点上，有许多炭气和水构成的污浊东西，在那里跑来跑去忙个不了，想在这很短的时间中延长他们自己的生命，努力杀害人家的生命；在太阳生命中，人的生命固然很短，但还有一个希望，就是如此互相残杀，也许灭亡得格外快一点，这是地球以外看我们地上人类的生活。\n照罗素讲，人须把人事方面的成见、私见去掉，才可以讲哲学。哲学是纯粹无所为的，属于静想的关于宇宙真际的知识。科学中只有数学最不近人事方面，而亦最近于静想而无所为，故配做哲学的基础。\n照他讲，哲学决不能从科学的结果下手，却应从科学的方法下手。科学中只有数学最纯粹正确，故数学的方法便是哲学的方法。心理、物理等科学所应付的对象，都是万有存在的东西——心理学的对象，便是心理的存在，还是存在——数学与这些存在，完全无关的。数学所讲，只是最抽象最普遍的法式，把存在完全踢开的。故数学的方法，便是哲学的方法。\n那些心理、物理等科学，都是关于存在的个体，而不关于普遍的抽象的共相。数学则只有最普遍最抽象的法式，应用到各方面去，不受这一个体、那一个体的限制。惟用最普遍的最抽象的共相，可以讲知识的真相。\n这些共相，都关于真的存在，但自己却没有存在的。哲学是应用于普遍方面的，故哲学的定理不能以经验的证据来证实，也不能以经验的证据来反证的，经验是物观方面的，而哲学的定理是无所用而不可的。世界无论如何变迁，哲学定理永远存在，故只有数学的定理和名学的定理配做哲学的基础。\n罗素这个主张，的确是极端的。他甚至把人生哲学上最相反的“爱”与“恨”看作可以相比的东西。他的意思，即谓在经验上无论如何有重要区别的东西，一到逻辑上、哲学上，便可以相比，而不相反了。\n罗素的哲学有一个很怪的现状：就是他的伦理的社会的一方面，很激烈的，很近于民主的；而他的理论的一方面，却很有贵族的意味——他崇拜理性，看轻感觉，注重共相，藐视个体，以为理性比经验高得多多，很有近于理性派的主张。这是很怪的现状，哲学家中再找不出第二个人理论方面有这样贵族的态度，而实用方面这样趋向民主的。",
+                "source_segment_id": "seg_2e959760934f4625a4fcc2dfde438276"
+              },
+              {
+                "exemplar_id": "ex_3987f6d48b9c420a8833c024494fdecf",
+                "id": "ex_3987f6d48b9c420a8833c024494fdecf",
+                "score": 0.51755,
+                "lexical_score": 0.51755,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "死于"
+                ],
+                "scene_overlap": [],
+                "backend": "local_lexical_v1",
+                "work_title": "其 他",
+                "chapter": "一 暴堪海舰之沉没 [1]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "中国人有一宗大毛病，只知道顾自己，全不顾别人。平常时候倒也不要管他，惟有到了危急的时候，就更是这样。就如去年“元和”船和今年“汉口”船，失事的时候，满船的人只知道逃命，不顾别人的死活。只可怜那些妇女和小孩子，在这几千人拥挤的时候逃又逃不动，又没有人来救他[们]。所以这二船的搭客，逃出的虽然不少，但是那些妇女和小孩子，竟差不多都死于水火的中。咳，可怜呵！我听了这两桩事以后，就把我们中国的人，恨的了不得。后来读外国书，看见了一篇故事，真正可以给我们中国人做一个绝好的榜样，所以把他译成白话，给大家看看。",
+                "target_text": "中国人有一宗大毛病，只晓得顾自己，全不顾别人。平常时候倒也不要管他，惟有到了危急的时候，便更是如此。就如去年“元和”船和今年“汉口”船，失事的时候，满船的人只晓得逃命，不顾别人的死活。只可怜那些妇女和小孩子，在这几千人拥挤的时候逃又逃不动，又没有人来救他[们]。所以这二船的搭客，逃出的虽然不少，然而那些妇女和小孩子，竟差不多都死于水火之中。咳，可怜呵！我听了这两桩事以后，就把我们中国的人，恨的了不得。后来读外国书，看见了一篇故事，真正可以给我们中国人做一个绝好的榜样，所以把他译成白话，给大家看看。",
+                "source_segment_id": "seg_cbfa65356a64437ba8f0b140c8640e92"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [],
+            "scenes": [
+              "叙述"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "case_621e48a042e44709a010131da2387a71",
+      "case_index": 2,
+      "input_text": "两者皆未深知吾所运用周行的大道者。",
+      "reference_text": "两者皆未深知吾所运用周行之大道者也。",
+      "source_locator": {
+        "work": "大梵天",
+        "chapter": "一",
+        "page": "1",
+        "segment_id": "seg_e650d9347d8d405492245e55a61cebcc",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_5e9bafeb53794777b401b27dc7ebbf12",
+          "arm": "plain",
+          "text": "两者皆未深知吾所运用周行的大道者。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 17,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 62.5,
+              "particle_per_1000": 375.0,
+              "modern_particle_per_1000": 62.5,
+              "classical_particle_per_1000": 125.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 17,
+              "sentence_count": 1,
+              "mean_sentence_length": 17.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 58.82,
+              "particle_per_1000": 411.76,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 235.29,
+              "four_char_per_1000": 235.29,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8667,
+              "recall": 0.8125,
+              "f1": 0.8387
+            },
+            "marker_cosine_to_reference": 0.825,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "第二集 《短篇小说》 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 1,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 89.05,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_fee894dacc9a44d390636dfa613baf52",
+          "arm": "bare",
+          "text": "两者皆未深知吾所运用周行的大道者。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 17,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 62.5,
+              "particle_per_1000": 375.0,
+              "modern_particle_per_1000": 62.5,
+              "classical_particle_per_1000": 125.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 17,
+              "sentence_count": 1,
+              "mean_sentence_length": 17.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 58.82,
+              "particle_per_1000": 411.76,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 235.29,
+              "four_char_per_1000": 235.29,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8667,
+              "recall": 0.8125,
+              "f1": 0.8387
+            },
+            "marker_cosine_to_reference": 0.825,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "第二集 《短篇小说》 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 1,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 89.05,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_ca828568424f4ff3b38df4130cde0233",
+          "arm": "generic",
+          "text": "两者皆未深知吾所运用周行的大道者。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 17,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 62.5,
+              "particle_per_1000": 375.0,
+              "modern_particle_per_1000": 62.5,
+              "classical_particle_per_1000": 125.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 17,
+              "sentence_count": 1,
+              "mean_sentence_length": 17.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 58.82,
+              "particle_per_1000": 411.76,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 235.29,
+              "four_char_per_1000": 235.29,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8667,
+              "recall": 0.8125,
+              "f1": 0.8387
+            },
+            "marker_cosine_to_reference": 0.825,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "第二集 《短篇小说》 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 1,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 89.05,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-generic-academic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_6fa3c56c7cc24f448949e9635d8ed228",
+          "arm": "pack",
+          "text": "两者皆未深知吾所运用周行的大道者。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 17,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 62.5,
+              "particle_per_1000": 375.0,
+              "modern_particle_per_1000": 62.5,
+              "classical_particle_per_1000": 125.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 17,
+              "sentence_count": 1,
+              "mean_sentence_length": 17.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 58.82,
+              "particle_per_1000": 411.76,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 235.29,
+              "four_char_per_1000": 235.29,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8667,
+              "recall": 0.8125,
+              "f1": 0.8387
+            },
+            "marker_cosine_to_reference": 0.825,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "第二集 《短篇小说》 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 1,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 89.05,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_f9b946c173854b7ba868c639c1dbbebe",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-001",
+            "R-ALIGN-002",
+            "R-ALIGN-003",
+            "R-ALIGN-007",
+            "R-ALIGN-008",
+            "R-ALIGN-009"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_2063a12974b549f8bd44fc609ac5d35b",
+            "ex_0107de234d70471080a5551e1f46de70",
+            "ex_e6f0a050913540fe8c5307cba4f30b43",
+            "ex_2334e23dea014f03834d839b6e7d67b0",
+            "ex_b86f7bb7c2ee4984bb5795ffad122a85"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：动作。",
+                "positive_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里之内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "modern_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里的内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 19,
+                "scene_match": true,
+                "score": 5.14
+              },
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“这样”→“如此”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“这样”按目标语料习惯重组为“如此”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“这样”；常见场景：动作。",
+                "positive_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]如此，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "modern_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]这样，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "source": "四 学问的新问题 四 学问的新问题 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 12,
+                "scene_match": true,
+                "score": 5.14
+              },
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，便难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "modern_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，就难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 11,
+                "scene_match": true,
+                "score": 5.14
+              },
+              {
+                "rule_code": "R-ALIGN-007",
+                "name": "表达转换：“吧”→“罢”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“吧”按目标语料习惯重组为“罢”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“吧”；常见场景：动作。",
+                "positive_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想罢。",
+                "modern_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想吧。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": true,
+                "score": 4.14
+              },
+              {
+                "rule_code": "R-ALIGN-008",
+                "name": "表达转换：“如果”→“倘”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“倘”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+                "positive_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙倘要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "modern_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙如果要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "source": "一 教育哲学 一 p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": true,
+                "score": 4.14
+              },
+              {
+                "rule_code": "R-ALIGN-009",
+                "name": "衔接/语气增补：“道”",
+                "trigger_scene": "动作",
+                "action": "可按目标语句节奏增加“道”等衔接或语气成分；不得新增人物、评价、典故或情节。",
+                "input_features": "需要补足句读、语气或衔接的动作场景。",
+                "positive_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说道：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "modern_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 4,
+                "scene_match": true,
+                "score": 3.94
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_2063a12974b549f8bd44fc609ac5d35b",
+                "id": "ex_2063a12974b549f8bd44fc609ac5d35b",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "的大",
+                  "大道"
+                ],
+                "scene_overlap": [
+                  "动作",
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "一 教育哲学",
+                "chapter": "十一",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "今天继续讲演科学在教育上的用处。上次是科学方法的重要，今天是科学内容或材料在教育上的关系。\n在今天要讲的本论以先，先讲一段绪论。这就是欧洲教育史上三百余年来有一种很剧烈的争论，一方主张以语言、文字、文学、历史等人文的学问为主要教育，一方则主张以自然科学为主要教育。文艺复兴之后，知文学、历史等学科的重要，故想保存在学校的内，占其重要部分，而反对自然科学的侵入。此种争论至现在还时有所闻。\n在这长期争论的当中，两方各有见解，各有主张。文字、语言一方面的人，其理由以为这些文字、语言、历史、文学、哲学等学科，都是关于“人”的，关于人事的，故称他为“人文的学问”；科学中的酸、气、力、质、昆虫，与人有什么关系，当然是不重要。语言、文字等人文的学问，因与人事有关系，故价值最高，其美感一方面可以养成高尚的态度、行为、仪表和气概，其价值那里是讲力、质、昆虫等自然科学所能及的呢。\n他们以为文学所代表的，是人类最高的理想和希望，所记载的都是道德教训、嘉言懿行，能使读者鼓舞奋发，所以是最高文化的结晶。历史也是这样，所载都是兴亡的大道，看了也使人鼓舞奋发，所以都有价值。科学所代表的都是比人低，都是人以下的昆虫、下等动物、花木、矿物、结晶、元子、分子，决没有文学、历史那样高的价值。\n这种学者，对于自然科学，至多也不过承认他在实用上的价值，以为衣、食、住或可因此增加进步，但实用只是物质方面的，与精神毫无关系，即使有点关系，也不过训练心思知识。如算学，是一种心思的体操，能使心思格外正确。但这还不重要，到底不能及精神上、道德上的“人文的学问”的重要。\n在那一方面主张注重科学的，以为科学是真理，所知的都是实在，是真际，不是玄想。我们如能研求实在和真际，自然是最高的道德目的。人文的学问，不过是人造的、不自然的、假设的、凭人玄想的结果，未必能靠得住。所以自道德上讲，科学的训练自比文学的训练高得多。\n不但这样，文字教育的结果，使人但知注重形式虚文，成为重名轻实的习惯。语言、文字，本是代表事实的符号，文字教育倒使人忘其所代表的事实，养成虚伪的结果。科学可以使他们回到真的面目。还有文学，虽也有许多好的意思，但倒有许多坏的意思，与他互相矛盾，其间没有标准，也没有公正人为他审定。科学是大家公认的，决没有矛盾的地方。即此一层，科学又是比文学高了。\n我今天提到这历史上的长期争论，并不是也要加入，帮助那一边。不过这很可以代表引起我们研究哲学上的一个问题，到底人与自然有什么关系。刚才讲的两派，彼此互相辩论、攻击，都是代表错误的哲学。他们以为科学有人的科学，有自然的科学，把人与自然分为各各独立的东西。而教育哲学的问题，是怎样可以使学生懂得人与自然不是隔断的、绝不相容的，而是彼此互相依靠、互相联贯的。",
+                "target_text": "今天继续讲演科学在教育上的用处。上次是科学方法的重要，今天是科学内容或材料在教育上的关系。\n在今天要讲的本论以先，先讲一段绪论。这就是欧洲教育史上三百余年来有一种很剧烈的争论，一方主张以语言、文字、文学、历史等人文的学问为主要教育，一方则主张以自然科学为主要教育。文艺复兴之后，知文学、历史等学科的重要，故想保存在学校之内，占其重要部分，而反对自然科学的侵入。此种争论至现在还时有所闻。\n在这长期争论的当中，两方各有见解，各有主张。文字、语言一方面的人，其理由以为这些文字、语言、历史、文学、哲学等学科，都是关于“人”的，关于人事的，故称他为“人文的学问”；科学中的酸、气、力、质、昆虫，与人有什么关系，当然是不重要。语言、文字等人文的学问，因与人事有关系，故价值最高，其美感一方面可以养成高尚的态度、行为、仪表和气概，其价值那里是讲力、质、昆虫等自然科学所能及的呢。\n他们以为文学所代表的，是人类最高的理想和希望，所记载的都是道德教训、嘉言懿行，能使读者鼓舞奋发，所以是最高文化的结晶。历史也是如此，所载都是兴亡之大道，看了也使人鼓舞奋发，所以都有价值。科学所代表的都是比人低，都是人以下的昆虫、下等动物、花木、矿物、结晶、元子、分子，决没有文学、历史那样高的价值。\n这种学者，对于自然科学，至多也不过承认他在实用上的价值，以为衣、食、住或可因此增加进步，但实用只是物质方面的，与精神毫无关系，即使有点关系，也不过训练心思知识。如算学，是一种心思的体操，能使心思格外正确。但这还不重要，究竟不能及精神上、道德上的“人文的学问”的重要。\n在那一方面主张注重科学的，以为科学是真理，所知的都是实在，是真际，不是玄想。我们如能研求实在和真际，自然是最高的道德目的。人文的学问，不过是人造的、不自然的、假设的、凭人玄想的结果，未必能靠得住。所以自道德上讲，科学的训练自比文学的训练高得多。\n不但如此，文字教育的结果，使人但知注重形式虚文，成为重名轻实的习惯。语言、文字，本是代表事实的符号，文字教育却使人忘其所代表的事实，养成虚伪的结果。科学可以使他们回到真的面目。还有文学，虽也有许多好的意思，但却有许多坏的意思，与他互相矛盾，其间没有标准，也没有公正人为他审定。科学是大家公认的，决没有矛盾的地方。即此一层，科学又是比文学高了。\n我今天提到这历史上的长期争论，并不是也要加入，帮助那一边。不过这很可以代表引起我们研究哲学上的一个问题，究竟人与自然有什么关系。刚才讲的两派，彼此互相辩论、攻击，都是代表错误的哲学。他们以为科学有人的科学，有自然的科学，把人与自然分为各各独立的东西。而教育哲学的问题，是怎样可以使学生懂得人与自然不是隔断的、绝不相容的，而是彼此互相依靠、互相联贯的。",
+                "source_segment_id": "seg_b56cc481953042689c88f14e55fe38c7"
+              },
+              {
+                "exemplar_id": "ex_0107de234d70471080a5551e1f46de70",
+                "id": "ex_0107de234d70471080a5551e1f46de70",
+                "score": 0.86777,
+                "lexical_score": 0.86777,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "动作",
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "一 教育哲学",
+                "chapter": "四",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "科学的教授，在高级学校里，这百年来经了一大革命，就是添出一种“试验室”的新方法。物理、化学等等学科，都有试验室，可以实地试验。他的根本道理，与我们所讲的道理完全一样，就是要使学的人不但得到书本子上的学问，还要使他自己的动作参加在试验里面，看出某种试验是否能得与某种学理相合的效果。这就是用试验的结果来证明学理的方法。既然高级学校添了试验室，得了很大的进步，我们可以觉悟，幼稚园及小学，也应该与高级学校打通，有一种试验的精神。我很奇怪，人类发生自然科学何以这样的晚。人类的四周都是自然现象，本来早可以发生了，何以一直要等到最近的百年呢？据我看来，自然科学所以发生这样晚的理由，在于人类观察事物，有了一点常识，就不肯再去观察，只是用耳朵当眼睛去听别人家讲的道理，或自己闭了眼睛去想出道理来。要补救这种弊病，我想如果能懂得或利用我们所讲，常常用结果证明学理的试验方法，或者科学的发达因此可以格外有点进步吧。\n以上所讲四种方法，游戏、有组织的运动、演戏、工作，我们已经把利用儿童的本能和生活做基础的道理，讲完了。但这还是教育三大部分的一。以后再讲社会与学科两方面。",
+                "target_text": "科学的教授，在高级学校里，这百年来经了一大革命，就是添出一种“试验室”的新方法。物理、化学等等学科，都有试验室，可以实地试验。他的根本道理，与我们所讲的道理完全一样，就是要使学的人不但得到书本子上的学问，还要使他自己的动作参加在试验里面，看出某种试验是否能得与某种学理相合的效果。这就是用试验的结果来证明学理的方法。既然高级学校添了试验室，得了很大的进步，我们可以觉悟，幼稚园及小学，也应该与高级学校打通，有一种试验的精神。我很奇怪，人类发生自然科学何以这样的晚。人类的四周都是自然现象，本来早可以发生了，何以一直要等到最近的百年呢？据我看来，自然科学所以发生这样晚的理由，在于人类观察事物，有了一点常识，便不肯再去观察，只是用耳朵当眼睛去听别人家讲的道理，或自己闭了眼睛去想出道理来。要补救这种弊病，我想倘能懂得或利用我们所讲，常常用结果证明学理的试验方法，或者科学的发达因此可以格外有点进步罢。\n以上所讲四种方法——游戏、有组织的运动、演戏、工作——我们已经把利用儿童的本能和生活做基础的道理，讲完了。但这还是教育三大部分之一。以后再讲社会与学科两方面。",
+                "source_segment_id": "seg_0adbcf2117ef4e419453c24c0cb3b96f"
+              },
+              {
+                "exemplar_id": "ex_e6f0a050913540fe8c5307cba4f30b43",
+                "id": "ex_e6f0a050913540fe8c5307cba4f30b43",
+                "score": 0.85525,
+                "lexical_score": 0.85525,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "行的"
+                ],
+                "scene_overlap": [
+                  "动作",
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "第二集 《短篇小说》",
+                "chapter": "二 扑克坦赶出的人 [6]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "倭克斯先生听了他的判决，倒很冷静；他也看得出这班委员对他的罪名不免有点迟疑不决的神气，只好更摆出冷静的态度。他是赌场上的好手，岂能不服从他的运气？在他眼里看来，人生不过是一场输赢未定的赌博，派牌的人的机会好煞也有限。\n村上派了一队武装市民护送这班不良分子到本地的境上，倭克斯先生是著名冷静大胆的好身手，他们派的武装队专是对付他的。此外还有两个少年女人，一个绰号叫做“公爵夫人”，一个绰号叫做“薛登妈妈”；还有一个男的，混名叫做“比利大叔”，是个醉鬼，人家疑心他在金矿里做过贼。\n路上看热闹的人见了他们走过，都不说什么；武装的护送队也不说什么。到了境上的涧边，护送队的首领说了几句简单扼要的话：这回驱逐出境的人不准回到这里，违者有生命的危险。\n护送的人回去之后，这班逐客的怨气憋不住了，然后公爵夫人气的掉泪，薛登妈妈说了几句不好听的话，比利大叔满嘴的毒咒就同古大夏的骑兵临退兵时发的连珠箭一般，冲口而出。只有那达观的倭克斯一声不响。他只静听着薛登妈妈喊着要挖出谁的心肝，静听着公爵夫人发愁怕死在半路上，静听着比利大叔一路上不断的咒骂。他用他平素的柔和态度，请公爵夫人把她的瘦驴换了他自己的“五花”好马。但是他这样大度的举动也不能就把这几个人联拢在一块。公爵夫人用她那半老的风骚勉强鼓起她那微受摧残的风标；薛登妈妈眼瞟着这五花马上的女人，怀着满腔妒忌；比利大叔呢，这一群人都逃不了他的诅咒。\n他们打算上沙洲屯去。沙洲屯是一个拓荒驻屯，还没有经过扑克坦那样的道德革新的影响，所以他们想上那边去。上沙洲屯的路上，须翻过一座高山。平常须走整整一天，并且是很辛苦的路。在这初冬时节，这一群人走不多时，已离开了山脚下的温润气候，已到了西厄拉山的干冷的空气里了。山路很窄，很不好走。到了中午，公爵夫人滚鞍下马，宣告不愿意再往前走了。然后大家都歇下了。\n他们歇脚的地点特别荒野可怕。一片圆形的树林，三面都是光秃的花岗石悬崖，斜向着这一面对着山下的危崖顶上。要是有人想在山中驻宿，这里自然是恰好的驻屯地点了。\n但倭克斯先生知道到沙洲屯还不止一半的路，而他们丝毫没有准备，万不能在半路耽搁。所以他劝告同行的人，说：“牌还没有翻出，难道就歇手了吗？”但他们带得有几瓶酒，在这种困难之下，有了酒就可以不问粮食柴火，也不问休息和什么远虑了。倭克斯只管苦劝，他们不消一会都有点酒意了。比利大叔恶狠狠的凶相渐渐变成昏昏沉沉的蠢相了，公爵夫人醉的哭了，薛登妈妈早已睡着打呼了。只有倭克斯先生仍是站着，斜靠着一块崖石，冷眼瞧着他们。\n倭克斯先生不喝酒。赌博须要冷静的头脑，敏捷的心思，所以贪杯是最忌的。并且他说：“我哪喝得起？”",
+                "target_text": "倭克斯先生听了他的判决，倒很冷静；他也看得出这班委员对他的罪名不免有点迟疑不决的神气，只好更摆出冷静的态度。他是赌场上的好手，岂能不服从他的运气？在他眼里看来，人生不过是一场输赢未定的赌博，派牌的人的机会好煞也有限。\n村上派了一队武装市民护送这班不良分子到本地的境上，倭克斯先生是著名冷静大胆的好身手，他们派的武装队专是对付他的。此外还有两个少年女人，一个绰号叫做“公爵夫人”，一个绰号叫做“薛登妈妈”；还有一个男的，混名叫做“比利大叔”，是个醉鬼，人家疑心他在金矿里做过贼。\n路上看热闹的人见了他们走过，都不说什么；武装的护送队也不说什么。到了境上的涧边，护送队的首领说了几句简单扼要的话：这回驱逐出境的人不准回到这里，违者有生命的危险。\n护送的人回去之后，这班逐客的怨气憋不住了，于是公爵夫人气的掉泪，薛登妈妈说了几句不好听的话，比利大叔满嘴的毒咒就同古大夏的骑兵临退兵时发的连珠箭一般，冲口而出。只有那达观的倭克斯一声不响。他只静听着薛登妈妈喊着要挖出谁的心肝，静听着公爵夫人发愁怕死在半路上，静听着比利大叔一路上不断的咒骂。他用他平素的柔和态度，请公爵夫人把她的瘦驴换了他自己的“五花”好马。然而他这样大度的举动也不能就把这几个人联拢在一块。公爵夫人用她那半老的风骚勉强鼓起她那微受摧残的风标；薛登妈妈眼瞟着这五花马上的女人，怀着满腔妒忌；比利大叔呢，这一群人都逃不了他的诅咒。\n他们打算上沙洲屯去。沙洲屯是一个拓荒驻屯，还没有经过扑克坦那样的道德革新的影响，所以他们想上那边去。上沙洲屯的路上，须翻过一座高山。平常须走整整一天，并且是很辛苦的路。在这初冬时节，这一群人走不多时，已离开了山脚下的温润气候，已到了西厄拉山的干冷的空气里了。山路很窄，很不好走。到了中午，公爵夫人滚鞍下马，宣告不愿意再往前走了。于是大家都歇下了。\n他们歇脚的地点特别荒野可怕。一片圆形的树林，三面都是光秃的花岗石悬崖，斜向着这一面对着山下的危崖顶上。要是有人想在山中驻宿，这里自然是恰好的驻屯地点了。\n但倭克斯先生知道到沙洲屯还不止一半的路，而他们丝毫没有准备，万不能在半路耽搁。所以他劝告同行的人，说：“牌还没有翻出，难道就歇手了吗？”但他们带得有几瓶酒，在这种困难之下，有了酒就可以不问粮食柴火，也不问休息和什么远虑了。倭克斯只管苦劝，他们不消一会都有点酒意了。比利大叔恶狠狠的凶相渐渐变成昏昏沉沉的蠢相了，公爵夫人醉的哭了，薛登妈妈早已睡着打呼了。只有倭克斯先生仍是站着，斜靠着一块崖石，冷眼瞧着他们。\n倭克斯先生不喝酒。赌博须要冷静的头脑，敏捷的心思，所以贪杯是最忌的。并且他说：“我哪喝得起？”",
+                "source_segment_id": "seg_028af70202b2479facc02f9a10352ee8"
+              },
+              {
+                "exemplar_id": "ex_2334e23dea014f03834d839b6e7d67b0",
+                "id": "ex_2334e23dea014f03834d839b6e7d67b0",
+                "score": 0.84711,
+                "lexical_score": 0.84711,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "动作",
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "一 教育哲学",
+                "chapter": "十六",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我布置这个十六次讲演的时候，不知不觉中有一个意思常常在脑子背后。我到中国是五月初一，正与中国学生运动同时，所以脑子背后时时有一个学生运动的影子。讲演中虽然不是处处说到，但倒处处想到。学生运动可以表示一种新觉悟：就是学校教育是社会的，他的贡献不但对于本地，对于小群；还要对于大群，对于国家。运动初起时未必有此观念，但进行之后，不知不觉中倒有此趋向。大半年来，言论上似乎有点觉悟。从前已经辜负了，此后对于社会、国家，想不会再有十分隔离的了。这好像是学生运动的意义。\n这个运动的起来，稍为有点观察的人，都可以看出几点短处：\n（一）偶然的。因为原于意外的事的发生。\n（二）感情的。因为实在愤激了，忍不住了，遂起来的。\n（三）消极的。因为是阻挡禁止一件事体，不让他做去。\n这三种短处，即无论如何热心的人也应该承认的。但是进行以后，渐渐有意识的觉悟，知道教育有社会的责任和社会的作用。我希望这个趋向逐渐前进，不枉费于缺陷：从偶然的归到根本的永久的事业上去；从感情的归到知识的思想的事业上去；从消极的归到积极的建设的事业上去。\n我们这样讲，并不说感情可以不要。感情是要的，但须受思想的支配，用到基本的问题上去，不要把感情、能力用在偶然的、消极的事故上，白白糟蹋。这才是有意识的运动，才可以把中国逐渐革新。西洋有句话：“罗马不是一天造成的。”所以问题是很复杂。语言文字普及教育，使人人受其益处。经济方面更复杂了，要有计划发展天然富源，免致贫富不均，闹出阶级战争的惨状，蹈欧、美的覆辙。这全赖诸君受高等教育的去做有恒的事业才是。\n[记者附注]杜威先生这个讲演，是北京大学、教育部、尚志学会、新学会四个团体公请的。今天是讲演的末了一次，所以四团体代表公推梁伯强先生致辞感谢，并再请北京大学代表胡适的先生翻译。辞毕以后，杜威先生答说：“我因为恐怕略有误解的地方，所以再加一句：我所讲的，并不完全根据于西方的成效，有许多也根据于西方的失败的；因为西方已经失败，已经上当，所以希望中国人将来也许可以免除这个弊病；现在乘此新造教育制度的机会，中国如果能避免西洋失败的弊病，将来成效一定比西洋为大，我可以断言的。”",
+                "target_text": "我布置这个十六次讲演的时候，不知不觉中有一个意思常常在脑子背后。我到中国是五月初一，正与中国学生运动同时，所以脑子背后时时有一个学生运动的影子。讲演中虽然不是处处说到，但却处处想到。学生运动可以表示一种新觉悟：就是学校教育是社会的，他的贡献不但对于本地，对于小群；还要对于大群，对于国家。运动初起时未必有此观念，但进行之后，不知不觉中却有此趋向。大半年来，言论上似乎有点觉悟。从前已经辜负了，此后对于社会、国家，想不会再有十分隔离的了。这好像是学生运动的意义。\n这个运动的起来，稍为有点观察的人，都可以看出几点短处：\n（一）偶然的。因为原于意外之事的发生。\n（二）感情的。因为实在愤激了，忍不住了，遂起来的。\n（三）消极的。因为是阻挡禁止一件事体，不让他做去。\n这三种短处，即无论如何热心的人也应该承认的。但是进行以后，渐渐有意识的觉悟，知道教育有社会的责任和社会的作用。我希望这个趋向逐渐前进，不枉费于缺陷：从偶然的归到根本的永久的事业上去；从感情的归到知识的思想的事业上去；从消极的归到积极的建设的事业上去。\n我们这样讲，并不说感情可以不要。感情是要的，但须受思想的支配，用到基本的问题上去，不要把感情、能力用在偶然的、消极的事故上，白白糟蹋。这才是有意识的运动，才可以把中国逐渐革新。西洋有句话：“罗马不是一天造成的。”所以问题是很复杂。语言文字普及教育，使人人受其益处。经济方面更复杂了，要有计划发展天然富源，免致贫富不均，闹出阶级战争的惨状，蹈欧、美的覆辙。这全赖诸君受高等教育的去做有恒的事业才是。\n[记者附注]杜威先生这个讲演，是北京大学、教育部、尚志学会、新学会四个团体公请的。今天是讲演的末了一次，所以四团体代表公推梁伯强先生致辞感谢，并再请北京大学代表胡适之先生翻译。辞毕以后，杜威先生答说：“我因为恐怕略有误解的地方，所以再加一句：我所讲的，并不完全根据于西方的成效，有许多也根据于西方的失败的；因为西方已经失败，已经上当，所以希望中国人将来也许可以免除这个弊病；现在乘此新造教育制度的机会，中国倘能避免西洋失败的弊病，将来成效一定比西洋为大，我可以断言的。”",
+                "source_segment_id": "seg_4325071c676a4dff93144714e50ae3d0"
+              },
+              {
+                "exemplar_id": "ex_b86f7bb7c2ee4984bb5795ffad122a85",
+                "id": "ex_b86f7bb7c2ee4984bb5795ffad122a85",
+                "score": 0.7915,
+                "lexical_score": 0.7915,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "动作",
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "第二集 《短篇小说》",
+                "chapter": "一 米格儿 [1]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我们围拢在炉火边。法官先生如今恢复了他的气派了，，他站在我们面前，背向着壁炉，，把我们当作一班想象中的陪审员，他开始训话了：\n“据我看来，我们这位朋友或者是已经到了莎士比亚所谓‘叶枯而黄’的景况，或者是他的心理上同生理上害了早衰的病症，不论他是不是那米格儿，……”\n他说到这里，又被一阵子“米格儿！”“呵，米格儿！”“米格来！”“米吉！”打断了。这种喊声实在同我们在墙外听见的是一样的。\n我们彼此相望，都不免有点惊讶。法官先生觉得那声音好像正从他的肩头上发出来，他也吓的连忙退位。但一会儿我们就发现那声音的来源了，原来壁炉上方的架上站着一只喜鹊。现在他完全静默了，绝不像刚才那贫嘴的样子。但我们路上听见的喊声一定也是他的学舌，和椅子上那位朋友毫不相干。\n这时候，余八回到屋里来了，外面人影也没有一个，他不信喜鹊会开他的玩笑，所以他还觑着椅子上的人，满怀着疑心。他寻得了一间空舍，把马安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里的内没有一个人，只有他这个浑小子，他自己也知道。”\n但我们多数人的意见是不错的。余八的气话还没有说完，我们就听见门口有很快的脚步声响，还夹着湿裙子拖在门阶上的声音。门开了，一个年轻女子走进来，雪白的牙齿，晶莹的眼睛，绝无拘束而又绝无狐疑的神气，她随手关上门，喘着气，靠在门上，开口说：\n“哦，对不住，我是米格儿！”\n原来这是米格儿，这个晶莹妙目，响亮喉咙的少年女人，她的蓝粗布的湿衣服遮不住她身上的曲线美，从她头顶上漆皮男雨帽罩着的栗色头发，到她脚下男式粗靴遮着的脚和踝骨，样样都是优美的风标，这是米格儿。\n她对我们笑，轻盈地、爽快地笑。喘息还不曾定，一只手叉着腰，全不管我们一队人一时无话可答的窘状，全不管余八这时候完全被征服了的丑态，她侃侃地说：\n“孩子们，你们经过大路的时候，我离这儿足足有两里多路。我猜着你们也许到这儿来歇脚，所以我直跑回来，我知道家里没有人，只有吉梅，，那，，那，，我气还喘不过来，，那可不糟了。”\n米格儿说到这里，摘下那顶雨淋淋的漆皮帽子，一个回旋，洒了我们一阵雨点子；她伸手去摸头发，掉下了两支发针；她嫣然一笑，坐在余八的旁边，两只手交叉在衣裾上。\n法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还给它的美丽主人。\n米格儿走过去，深深地看着那病人的脸。那病人的凝静的眼睛也望着她，眼里忽然露出一种我们不曾见过的神气，就像生命和知识都挣扎着要回到那皱纹的脸上似的。米格儿又一笑，一种可以替代无限语言的一笑，仍回过她的乌黑眼睛和雪白牙齿来对着我们。\n法官先生吞吞吐吐地说：“这位有病的先生是……”\n米格儿说：“是吉梅。”\n“是你的父亲？”\n“是你的哥哥？”\n“是你的丈夫？”",
+                "target_text": "我们围拢在炉火边。法官先生如今恢复了他的气派了，——他站在我们面前，背向着壁炉，——把我们当作一班想象中的陪审员，他开始训话了：\n“据我看来，我们这位朋友或者是已经到了莎士比亚所谓‘叶枯而黄’的景况，或者是他的心理上同生理上害了早衰的病症，不论他是不是那米格儿，……”\n他说到这里，又被一阵子“米格儿！”“呵，米格儿！”“米格来！”“米吉！”打断了。这种喊声简直同我们在墙外听见的是一样的。\n我们彼此相望，都不免有点惊讶。法官先生觉得那声音好像正从他的肩头上发出来，他也吓的连忙退位。但一会儿我们就发现那声音的来源了，原来壁炉上方的架上站着一只喜鹊。现在他完全静默了，绝不像刚才那贫嘴的样子。但我们路上听见的喊声一定也是他的学舌，和椅子上那位朋友毫不相干。\n这时候，余八回到屋里来了，外面人影也没有一个，他不信喜鹊会开他的玩笑，所以他还觑着椅子上的人，满怀着疑心。他寻得了一间空舍，把马安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里之内没有一个人，只有他这个浑小子，他自己也知道。”\n但我们多数人的意见是不错的。余八的气话还没有说完，我们就听见门口有很快的脚步声响，还夹着湿裙子拖在门阶上的声音。门开了，一个年轻女子走进来——雪白的牙齿，晶莹的眼睛，绝无拘束而又绝无狐疑的神气——她随手关上门，喘着气，靠在门上，开口说：\n“哦，对不住，我是米格儿！”\n原来这是米格儿——这个晶莹妙目，响亮喉咙的少年女人，她的蓝粗布的湿衣服遮不住她身上的曲线美，从她头顶上漆皮男雨帽罩着的栗色头发，到她脚下男式粗靴遮着的脚和踝骨，样样都是优美的风标——这是米格儿。\n她对我们笑，轻盈地、爽快地笑。喘息还不曾定，一只手叉着腰，全不管我们一队人一时无话可答的窘状，全不管余八这时候完全被征服了的丑态——她侃侃地说：\n“孩子们，你们经过大路的时候，我离这儿足足有两里多路。我猜着你们也许到这儿来歇脚，所以我直跑回来，我知道家里没有人，只有吉梅，——那，——那，——我气还喘不过来，——那可不糟了。”\n米格儿说到这里，摘下那顶雨淋淋的漆皮帽子，一个回旋，洒了我们一阵雨点子；她伸手去摸头发，掉下了两支发针；她嫣然一笑，坐在余八的旁边，两只手交叉在衣裾上。\n法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说道：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还给它的美丽主人。\n米格儿走过去，深深地看着那病人的脸。那病人的凝静的眼睛也望着她，眼里忽然露出一种我们不曾见过的神气，就像生命和知识都挣扎着要回到那皱纹的脸上似的。米格儿又一笑——一种可以替代无限语言的一笑——仍回过她的乌黑眼睛和雪白牙齿来对着我们。\n法官先生吞吞吐吐地说：“这位有病的先生是……”\n米格儿说：“是吉梅。”\n“是你的父亲？”\n“是你的哥哥？”\n“是你的丈夫？”",
+                "source_segment_id": "seg_53d6e60c0bca47c18a7dbcd408342948"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [],
+            "scenes": [
+              "动作",
+              "叙述"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "case_90e80e4b8938495f86089842b9fb1387",
+      "case_index": 3,
+      "input_text": "（吾，天自谓，下同。）",
+      "reference_text": "（吾，天自谓也，下同。）",
+      "source_locator": {
+        "work": "大梵天",
+        "chapter": "一",
+        "page": "1",
+        "segment_id": "seg_2da6fd06fa5448b9a4c851867e9eaa23",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_1330f17ca4d64a3082cd8ee164fc231e",
+          "arm": "plain",
+          "text": "（吾，天自谓，下同。）",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 11,
+              "cjk_char_count": 6,
+              "sentence_count": 1,
+              "mean_sentence_length": 6.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 833.33,
+              "particle_per_1000": 0.0,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 0.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 12,
+              "cjk_char_count": 7,
+              "sentence_count": 1,
+              "mean_sentence_length": 7.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 714.29,
+              "particle_per_1000": 142.86,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 142.86,
+              "four_char_per_1000": 142.86,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8,
+              "recall": 0.6667,
+              "f1": 0.7273
+            },
+            "marker_cosine_to_reference": 0.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 63.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_7c55f5f1e4104818925f87467714ab93",
+          "arm": "bare",
+          "text": "（吾，天自谓，下同。）",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 11,
+              "cjk_char_count": 6,
+              "sentence_count": 1,
+              "mean_sentence_length": 6.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 833.33,
+              "particle_per_1000": 0.0,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 0.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 12,
+              "cjk_char_count": 7,
+              "sentence_count": 1,
+              "mean_sentence_length": 7.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 714.29,
+              "particle_per_1000": 142.86,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 142.86,
+              "four_char_per_1000": 142.86,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8,
+              "recall": 0.6667,
+              "f1": 0.7273
+            },
+            "marker_cosine_to_reference": 0.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 63.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_f701501880ee4287ae2fc366e900b319",
+          "arm": "generic",
+          "text": "（吾，天自谓，下同。）",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 11,
+              "cjk_char_count": 6,
+              "sentence_count": 1,
+              "mean_sentence_length": 6.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 833.33,
+              "particle_per_1000": 0.0,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 0.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 12,
+              "cjk_char_count": 7,
+              "sentence_count": 1,
+              "mean_sentence_length": 7.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 714.29,
+              "particle_per_1000": 142.86,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 142.86,
+              "four_char_per_1000": 142.86,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8,
+              "recall": 0.6667,
+              "f1": 0.7273
+            },
+            "marker_cosine_to_reference": 0.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 63.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-generic-academic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_dd8fb00b8aba42d89220616c86ea96f6",
+          "arm": "pack",
+          "text": "（吾，天自谓，下同。）",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 11,
+              "cjk_char_count": 6,
+              "sentence_count": 1,
+              "mean_sentence_length": 6.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 833.33,
+              "particle_per_1000": 0.0,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 0.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 12,
+              "cjk_char_count": 7,
+              "sentence_count": 1,
+              "mean_sentence_length": 7.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 714.29,
+              "particle_per_1000": 142.86,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 142.86,
+              "four_char_per_1000": 142.86,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8,
+              "recall": 0.6667,
+              "f1": 0.7273
+            },
+            "marker_cosine_to_reference": 0.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 63.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_f9b946c173854b7ba868c639c1dbbebe",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-001",
+            "R-ALIGN-002",
+            "R-ALIGN-003",
+            "R-ALIGN-007",
+            "R-ALIGN-008",
+            "R-ALIGN-009"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_423932800acd4a799274878bea418dc3",
+            "ex_6a602d9ed52c4c67a220a1630e6732d4",
+            "ex_3e2b99528ea145f18cef38ac448fa80d",
+            "ex_aa926d22fe19407ab1b7f1553a7368e0",
+            "ex_be04195eca2f45a880f5cdaed218be47"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：动作。",
+                "positive_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里之内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "modern_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里的内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 19,
+                "scene_match": true,
+                "score": 5.14
+              },
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“这样”→“如此”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“这样”按目标语料习惯重组为“如此”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“这样”；常见场景：动作。",
+                "positive_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]如此，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "modern_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]这样，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "source": "四 学问的新问题 四 学问的新问题 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 12,
+                "scene_match": true,
+                "score": 5.14
+              },
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，便难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "modern_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，就难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 11,
+                "scene_match": true,
+                "score": 5.14
+              },
+              {
+                "rule_code": "R-ALIGN-007",
+                "name": "表达转换：“吧”→“罢”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“吧”按目标语料习惯重组为“罢”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“吧”；常见场景：动作。",
+                "positive_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想罢。",
+                "modern_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想吧。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": true,
+                "score": 4.14
+              },
+              {
+                "rule_code": "R-ALIGN-008",
+                "name": "表达转换：“如果”→“倘”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“倘”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+                "positive_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙倘要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "modern_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙如果要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "source": "一 教育哲学 一 p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": true,
+                "score": 4.14
+              },
+              {
+                "rule_code": "R-ALIGN-009",
+                "name": "衔接/语气增补：“道”",
+                "trigger_scene": "动作",
+                "action": "可按目标语句节奏增加“道”等衔接或语气成分；不得新增人物、评价、典故或情节。",
+                "input_features": "需要补足句读、语气或衔接的动作场景。",
+                "positive_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说道：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "modern_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 4,
+                "scene_match": true,
+                "score": 3.94
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_423932800acd4a799274878bea418dc3",
+                "id": "ex_423932800acd4a799274878bea418dc3",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "动作",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "二 正统哲学的起原",
+                "chapter": "二 正统哲学的起原 [1]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "人与下等动物不同，因为人保存他的过去经验。过去的事在记忆里还可以重新经验过。我们今天做的事并不是孤立的；每一件事的周围，隐隐约约地都是一些和这件事相类似的过去经验。下等动物的经验一过去就没有了；每一件新动作，无论是施是受，总是孤立的。人的经验倒不然；每一事里常带有过去经验的回响与追念，每一事常使人想到他事。因此，我们可以说，禽兽住的世界只是一种物质的世界；人住的倒不仅是物质的世界，乃是一个充满着符号与象征的世界（a world of signs and symbols）。一块石头不仅仅是坚硬碍人的东西，也许是一个祖宗的墓碑。一派火光不仅是暖热燃烧的东西，也许是家庭生活的一种标识；不仅是烫手伤人的火焰，也许是我们最爱护的家庭炉火呢。（西洋人以冬日的炉火（hearth）为家庭生活的代表，正如吾国古代以社稷为国家的符号。）这种区别，人与禽兽所以不同，人文与天然所以大异，只是因为人能记忆，能保存他的经验。\n但我们追忆起来的事物很少是正确纪实的。我们自然记忆那有兴趣的部分，正因为那一部分使我们发生兴趣。我们回想往事，并非因为往事的本身，乃是因为这种往事能使现在的生活增加一点意味。因此，我们可以说，记忆的最初生活是情绪的而非智识的，亦非实用的。野蛮人追想他昨日和野兽的搏战，并不是想要细细研究那野兽的性质，也不是想要改良他明天搏战的方法，不过是想要用昨天的热闹来解除今天的沉闷无聊。这种回想，有昨天搏战的种种热闹，只没有昨天的种种危险与焦急。回想这事，细细赏玩，能使现在这一刻得一种新意味；这种意味既非现在这一刻所固有，又不完全与昨日所有相同，故是新的意味。我们可以说：记忆乃是经验的替身，具有真经验的种种感情上的价值，而没有他的种种困难烦恼。譬如搏战，当阵上死生相搏的时，谁能赏玩搏战的趣味！又如打猎，当野外追逐野兽的时，全神注射，惟恐赶不上，哪有心情领略打猎的意味：后来真事已过去了，战胜的人追想战胜的故事，作为“奏凯舞”，或三五人围着野火高谈当日赶杀野兽的故事，手舞足蹈的演做出来：这时候，当日的琐碎情节，刚才连贯起来，装点起来，变成一种有意义的全部。当日搏战或赶杀野兽的时，他们的活动只顾得那一时一刻，是零碎的；直到追叙或演为歌舞的时，那零碎的事实都联成一出有头有尾有起伏有照应的戏剧了；这时候，战胜与打猎的兴味刚才完全呈现出来，刚才可以使人细细的赏玩领会。",
+                "target_text": "人与下等动物不同，因为人保存他的过去经验。过去的事在记忆里还可以重新经验过。我们今天做的事并不是孤立的；每一件事的周围，隐隐约约地都是一些和这件事相类似的过去经验。下等动物的经验一过去就没有了；每一件新动作，无论是施是受，总是孤立的。人的经验却不然；每一事里常带有过去经验的回响与追念，每一事常使人想到他事。因此，我们可以说，禽兽住的世界只是一种物质的世界；人住的却不仅是物质的世界，乃是一个充满着符号与象征的世界（a world of signs and symbols）。一块石头不仅仅是坚硬碍人的东西，也许是一个祖宗的墓碑。一派火光不仅是暖热燃烧的东西，也许是家庭生活的一种标识；不仅是烫手伤人的火焰，也许是我们最爱护的家庭炉火呢。（西洋人以冬日的炉火（hearth）为家庭生活的代表，正如吾国古代以社稷为国家之符号。）这种区别，人与禽兽所以不同，人文与天然所以大异，只是因为人能记忆，能保存他的经验。\n但我们追忆起来的事物很少是正确纪实的。我们自然记忆那有兴趣的部分，正因为那一部分使我们发生兴趣。我们回想往事，并非因为往事的本身，乃是因为这种往事能使现在的生活增加一点意味。因此，我们可以说，记忆之最初生活是情绪的而非智识的，亦非实用的。野蛮人追想他昨日和野兽的搏战，并不是想要细细研究那野兽的性质，也不是想要改良他明天搏战的方法，不过是想要用昨天的热闹来解除今天的沉闷无聊罢了。这种回想，有昨天搏战的种种热闹，只没有昨天的种种危险与焦急。回想这事，细细赏玩，能使现在这一刻得一种新意味；这种意味既非现在这一刻所固有，又不完全与昨日所有相同，故是新的意味。我们可以说：记忆乃是经验的替身，具有真经验的种种感情上的价值，而没有他的种种困难烦恼。譬如搏战，当阵上死生相搏之时，谁能赏玩搏战的趣味！又如打猎，当野外追逐野兽之时，全神注射，惟恐赶不上，哪有心情领略打猎的意味：后来真事已过去了，战胜的人追想战胜的故事，作为“奏凯舞”，或三五人围着野火高谈当日赶杀野兽的故事，手舞足蹈的演做出来：这时候，当日的琐碎情节，方才连贯起来，装点起来，变成一种有意义的全部。当日搏战或赶杀野兽之时，他们的活动只顾得那一时一刻，是零碎的；直到追叙或演为歌舞之时，那零碎的事实都联成一出有头有尾有起伏有照应的戏剧了；这时候，战胜与打猎的兴味方才完全呈现出来，方才可以使人细细的赏玩领会。",
+                "source_segment_id": "seg_5047add2f1b14138a0e630c1b6da8281"
+              },
+              {
+                "exemplar_id": "ex_6a602d9ed52c4c67a220a1630e6732d4",
+                "id": "ex_6a602d9ed52c4c67a220a1630e6732d4",
+                "score": 0.91031,
+                "lexical_score": 0.91031,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "动作",
+                  "叙述",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "一 教育哲学",
+                "chapter": "六",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "讲到国家公立学校制度的好处，很可以拿美国的成效来做个例。美国东西三千余英里，南北一千五六百英里，人口都是每年几十万的从各地方搬来，不但风俗、历史、习惯不相同，连语言文字也不相同。表面看去似乎不是一个统一的国家，其实不然。这种异言异服的人，过了多少年，把一切起居饮食及种种习惯都改变了，对于国家的统一，依然毫无妨碍。虽然现在手续还没有完全做到，但已有了共同统一的目的，将来一定能做到的。这完全是公立学校制度的最大功效。因为他对于无论那一国的人，都让他们进去，一起读书，一起玩耍，那国家自然容易统一了。\n以上所讲第一点，都是从非正式方面入手的方法，如打破小团体，介绍男女同校，注意公立学校制度，和打破一切阶级。第二点是从正式的管理训练方面入手，就是学校的管理训练也要使儿童加入，使他对于规则，不仅死守，还要懂得这种规则有什么意义，使他自己维持秩序，不使规则被少数人把持。这很可以养成真正守法的国民。\n平常学校的管理，有一个大错处，就是以章程、规则为超于儿童经验之上，儿童不配加入，不配与闻。所以这种管理都是由上而下、强迫的不自由的管理，效果很少。要知道学校的规则，不但维持学校内的秩序，还要养成儿童将来在社会上遵守法律的经验和习惯；不但守法，还要使他自己立法。这种经验和习惯的养成，在社会上很有用处的。\n现在各处有试验把学校当作城市的样子来组织的；有许多竟是一个学生的小共和国，里面也有城市，以及立法、司法、行政的机关。法律由自己制定，自己执行。各种机关都由自己举出人来组织。这并不是一种玩意儿，实在是要使儿童从半游戏半正式的地方，造成一个有训练的国民。譬如选举，不但是消极方面在学校内用的一点知识，还要积极方面养成将来在社会上选举的活经验。\n管理训练，还是政治、法律方面的事。其余经济、实业方面，也可以有下手的方法。如房屋的清洁，以及图书、机器的保存、整理或添配，都可以使他们加入，负一种责任，养成将来在社会任事的责任心。再举一个很具体而有人实行的方法，就是分学生为如果组，分时分日或分礼拜担任管理经济方面的事，如黑板、地板的清洁，材料的分配等。这种事往往有教师自己做的，其实大可不必，因为学生天然有一种竞争好胜的心，与其让他用于那些无谓的倾轧，不如利用他使他做公共的事业。这种活似乎太琐碎，其实这不过是个例，拿来说明教育应使儿童有实际经验的机会的根本学理。西方有句成语：“一磅的学理，不如一两的实行。”他的意思，也以为学理格言，后来都变了一句口头禅，不如教他们实行的方法。实行一两，我想自比记得一磅的修身格言好得多。",
+                "target_text": "讲到国家公立学校制度的好处，很可以拿美国的成效来做个例。美国东西三千余英里，南北一千五六百英里，人口都是每年几十万的从各地方搬来，不但风俗、历史、习惯不相同，连语言文字也不相同。表面看去似乎不是一个统一的国家，其实不然。这种异言异服的人，过了多少年，把一切起居饮食及种种习惯都改变了，对于国家的统一，依然毫无妨碍。虽然现在手续还没有完全做到，但已有了共同统一的目的，将来一定能做到的。这完全是公立学校制度的最大功效。因为他对于无论那一国的人，都让他们进去，一起读书，一起玩耍，那国家自然容易统一了。\n以上所讲第一点，都是从非正式方面入手的方法，如打破小团体，介绍男女同校，注意公立学校制度，和打破一切阶级。第二点是从正式的管理训练方面入手，就是学校的管理训练也要使儿童加入，使他对于规则，不仅死守，还要懂得这种规则有什么意义，使他自己维持秩序，不使规则被少数人把持。这很可以养成真正守法的国民。\n平常学校的管理，有一个大错处，就是以章程、规则为超于儿童经验之上，儿童不配加入，不配与闻。所以这种管理都是由上而下、强迫的不自由的管理，效果很少。要知道学校的规则，不但维持学校内的秩序，还要养成儿童将来在社会上遵守法律的经验和习惯；不但守法，还要使他自己立法。这种经验和习惯的养成，在社会上很有用处的。\n现在各处有试验把学校当作城市的样子来组织的；有许多竟是一个学生的小共和国，里面也有城市，以及立法、司法、行政的机关。法律由自己制定，自己执行。各种机关都由自己举出人来组织。这并不是一种玩意儿，实在是要使儿童从半游戏半正式的地方，造成一个有训练的国民。譬如选举，不但是消极方面在学校内用的一点知识，还要积极方面养成将来在社会上选举的活经验。\n管理训练，还是政治、法律方面的事。其余经济、实业方面，也可以有下手的方法。如房屋的清洁，以及图书、机器的保存、整理或添配，都可以使他们加入，负一种责任，养成将来在社会任事的责任心。再举一个很具体而有人实行的方法，就是分学生为若干组，分时分日或分礼拜担任管理经济方面的事，如黑板、地板的清洁，材料的分配等。这种事往往有教师自己做的，其实大可不必，因为学生天然有一种竞争好胜的心，与其让他用于那些无谓的倾轧，不如利用他使他做公共的事业。这种活似乎太琐碎，其实这不过是个例，拿来说明教育应使儿童有实际经验的机会的根本学理。西方有句成语：“一磅的学理，不如一两的实行。”他的意思，也以为学理格言，后来都变了一句口头禅，不如教他们实行的方法。实行一两，我想自比记得一磅的修身格言好得多。",
+                "source_segment_id": "seg_d247ffda1075457b846b084a74e2acd2"
+              },
+              {
+                "exemplar_id": "ex_3e2b99528ea145f18cef38ac448fa80d",
+                "id": "ex_3e2b99528ea145f18cef38ac448fa80d",
+                "score": 0.86227,
+                "lexical_score": 0.86227,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "动作",
+                  "叙述",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "三 现代的三个哲学家",
+                "chapter": "二、柏格森",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "柏格森从这个本体、现象两界的区别上，引到知识论的两个重要观念，一个是“知识”（Intellect），一个是“直觉”（Intuition）。 这与詹姆士很有相像的地方，以知识为与人的需要和兴趣有密切的关系，以人的需要和兴趣定知识的价值。但他与实验主义不同的处，就是看不起知识，不信用知识，以为知识把“真的时间”遮住了。\n柏格森看不起知识，而主张直觉，以为人只要内省的程度到了，自然会有直觉，知道本体是继续不断的创造的。这个讲法，不消说是略带神秘的色彩的。柏格森颇受一点古代密宗（Mysticism）的影响。欧洲哲学史上凡带一点密宗意味的哲学，多半有亚洲的源起；柏格森是犹太人。基督教一二百年前，亚、非、欧三洲中间的亚历山大城很有些神秘的思想。不过他是个科学家而带神秘色彩，实在是很有趣的。\n无论如何，柏格森这种学说，一方固很带科学的意味，而一方要顾到人类满足他宗教的玄学的欲望，复带神秘的意味。他这种态度，也许是他享受大名、信徒众多的原因。他以实验主义的知识论作根据，又能满足各方面的欲望，自然有这么多的信徒、这么大的名声了。\n再把这个观念应用到最后的问题，就是宇宙是前定的还是自由的问题。柏格森以为“真的时间”的宇宙，创造进化，时时活动，时时变新，故不会前定的。人无论如何知道过去，决不能知未来的。但是空间的物界是固定的、隔断的、前定的。\n柏格森讲“真的时间”是创造发明永远不断的，可比诗人做诗，诗中从一个字一个字的分开来看，是机械的；但其神味诗兴，是创造的、独一无偶的，只有这个时候，这个地位，这首诗里[才]有的。故创造的内观的变新的真的生活是从自由的。不能做到这个地位，只是堕落到机械习惯去，那是前定的。\n上次讲演，提出柏格森的重要观念。柏格森把一切实在看作心理的存在，看作变迁，这变迁永远往前，把一切过去包在现在当中，又跳到未来，名的谓“真的时间”。他的哲学，把变迁看得非常重要，甚至不承认变迁的东西，以为变迁就是变迁自身在那里变迁，变迁以外，没有旁的东西。\n他把物质看作永远变迁的实在里面分散出来的。他承认的实在，就是永远变迁的心的存在；物质就是从此中分散出来的，堕落下来的，凝结起来的。他用进化论来解说物质怎样进化出来的学说，特为著一部书，名曰《创造的进化》。\n他想在这部书中，用他的学说解释科学家讲进化的困难问题。他举一个很容易明白的问题，达尔文当初提出生物进化三个重要的点：（一）生物的种种机能是由极微细的变迁一点一点的成功的；（二）这种微细的变迁，由于应付四周与他为难的环境，不知不觉中来的；（三）是天择：变迁以后，适合于环境的，子孙繁昌了，不能应付的，天然淘汰了，这就是天然的选择。",
+                "target_text": "柏格森从这个本体、现象两界的区别上，引到知识论的两个重要观念，一个是“知识”（Intellect），一个是“直觉”（Intuition）。 这与詹姆士很有相像的地方，以知识为与人的需要和兴趣有密切的关系——以人的需要和兴趣定知识的价值。但他与实验主义不同之处，就是看不起知识，不信用知识，以为知识把“真的时间”遮住了。\n柏格森看不起知识，而主张直觉，以为人只要内省的程度到了，自然会有直觉，知道本体是继续不断的创造的。这个讲法，不消说是略带神秘的色彩的。柏格森颇受一点古代密宗（Mysticism）的影响。欧洲哲学史上凡带一点密宗意味的哲学，多半有亚洲的源起；柏格森是犹太人。基督教一二百年前，亚、非、欧三洲中间的亚历山大城很有些神秘的思想。不过他是个科学家而带神秘色彩，实在是很有趣的。\n无论如何，柏格森这种学说，一方固很带科学的意味，而一方要顾到人类满足他宗教的玄学的欲望，复带神秘的意味。他这种态度，也许是他享受大名、信徒众多的原因。他以实验主义的知识论作根据，又能满足各方面的欲望，自然有这么多的信徒、这么大的名声了。\n再把这个观念应用到最后的问题，就是宇宙是前定的还是自由的问题。柏格森以为“真的时间”之宇宙，创造进化，时时活动，时时变新，故不会前定的。人无论如何知道过去，决不能知未来的。但是空间的物界是固定的、隔断的、前定的。\n柏格森讲“真的时间”是创造发明永远不断的，可比诗人做诗，诗中从一个字一个字的分开来看，是机械的；但其神味诗兴，是创造的、独一无偶的，只有这个时候，这个地位，这首诗里[才]有的。故创造的内观的变新的真的生活是从自由的。不能做到这个地位，只是堕落到机械习惯去，那是前定的。\n上次讲演，提出柏格森的重要观念。柏格森把一切实在看作心理的存在，看作变迁，这变迁永远往前，把一切过去包在现在当中，又跳到未来，名之谓“真的时间”。他的哲学，把变迁看得非常重要，甚至不承认变迁的东西，以为变迁就是变迁自身在那里变迁，变迁以外，没有旁的东西。\n他把物质看作永远变迁的实在里面分散出来的。他承认的实在，就是永远变迁的心的存在；物质便是从此中分散出来的，堕落下来的，凝结起来的。他用进化论来解说物质怎样进化出来的学说，特为著一部书，名曰《创造的进化》。\n他想在这部书中，用他的学说解释科学家讲进化的困难问题。他举一个很容易明白的问题，达尔文当初提出生物进化三个重要之点：（一）生物的种种机能是由极微细的变迁一点一点的成功的；（二）这种微细的变迁，由于应付四周与他为难的环境，不知不觉中来的；（三）是天择：变迁以后，适合于环境的，子孙繁昌了，不能应付的，天然淘汰了——这便是天然的选择。",
+                "source_segment_id": "seg_b84539e85692477da9dddce05dd9f105"
+              },
+              {
+                "exemplar_id": "ex_aa926d22fe19407ab1b7f1553a7368e0",
+                "id": "ex_aa926d22fe19407ab1b7f1553a7368e0",
+                "score": 0.82843,
+                "lexical_score": 0.82843,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "动作",
+                  "叙述",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "五 大学之职务",
+                "chapter": "五 大学之职务 [1]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "今天有这很好的机会，并承诸君这般欢迎的，使我借了这个机会，能和诸君来讨论，我很觉着荣幸。\n本来早就有了到此地来讲演的机会，也本应当早就来的；但因为事实上的种种困难和障碍，直到今天我快要走的时节，才得来此地和诸位讨论，很觉抱歉。\n我现在到此地，对诸君并不是一个陌生的人，当我还没有来中国的时候，就认识这里的许多学生；就是蔡校长，我也认识的，虽不幸而因为蔡先生现在患病，使不能多见面，但我们从前倒是朋友。\n在我们这种职业中的人，无论如何的不相熟悉，或是陌生，但在大学中的总是熟人。大学（University）的这个字，本来就是普遍的意思，所以凡是我们大学职业中的人，无论是大学的教授或学生，我们都不应当陌生的。\n为什么到了大学中就都成了熟人，不是陌生的呢？这个问题就是我们今天所要讨论的，讨论的结果，也就是这问题的答案。所以我们要问到底“大学的职务”（The Function of the University）是什么呢？\n大学的第一种职务：是要来供给全人类的共同的普遍的知识。如果说到政治或经济上的普遍，如经济中的共产或政治中的共同合作，但我相信这种的普遍只及于政治或经济的一隅，并不真是知识的普遍和共同。\n在受过高级教育的知识界中的人，是要乘着机会来为人类知识造一种共同的富源的，即关于思想和知识的责任，也是要他们来负担。\n再没有一种别的学说，能如科学一样的普遍。即宗教中所谓的真理，无论怎样，也只能代表宗教的一部分。如政治，也许在这个政治范围以内很适合，但要行到别的社会中去，也许是正相冲突。即以经济的方面而论，在这面能得着利益的，也许那面得不着，或者要受损失。惟有知识，要是得的多了，能得益的人也更多，这也可看出他的普遍性和共同性来。\n知识的生活（Intellectual Life）和别的生活不同的地方，是因为别种的生活是有所为而作的，而其所为，大都是为了外面的动机。如宗教，是因为要求来世的快乐和幸福。政治，是因为有了权力，就有了权力的牵制。即经济，是因为要受惠，也难免变了利己受惠的牵制。惟有科学，是没有外面的动机的，也不受外面动机的牵制。求知识的目的，其动机就是要来求得一种知识的生活。\n不但求知识时的动机是普遍的共同的，他的结果也是普遍的和共同的。如科学并不把所发明的来作专利，或以其产品来牟利。只是对于全人类的一种贡献，并不受什么牵制；也没有什么国界和人种的区别；更无所谓什么德国的科学世界，法国的科学世界，英国的科学世界……的分别。他们都是共同的，并无种族的区别，所以科学的产品才是普遍的共同的，能贡献于全人类的。这就是大学的第一种职务。\n能供给于人类的，只有科学中的共产是真可能的，并不分国界人种，但能把科学的财产供给于人类。",
+                "target_text": "今天有这很好的机会，并承诸君这般欢迎的，使我借了这个机会，能和诸君来讨论，我很觉着荣幸。\n本来早就有了到此地来讲演的机会，也本应当早就来的；但因为事实上的种种困难和障碍，直到今天我快要走的时节，才得来此地和诸位讨论，很觉抱歉。\n我现在到此地，对诸君并不是一个陌生的人，当我还没有来中国的时候，就认识这里的许多学生；就是蔡校长，我也认识的，虽不幸而因为蔡先生现在患病，使不能多见面，但我们从前却是朋友。\n在我们这种职业中的人，无论如何的不相熟悉，或是陌生，但在大学中的总是熟人。大学（University）的这个字，本来就是普遍的意思，所以凡是我们大学职业中的人，无论是大学的教授或学生，我们都不应当陌生的。\n为什么到了大学中便都成了熟人，不是陌生的呢？这个问题便是我们今天所要讨论的，讨论的结果，也就是这问题的答案。所以我们要问究竟“大学的职务”（The Function of the University）是什么呢？\n大学的第一种职务：是要来供给全人类的共同的普遍的知识。若要说到政治或经济上的普遍，如经济中的共产或政治中的共同合作，但我相信这种的普遍只及于政治或经济的一隅，并不真是知识的普遍和共同。\n在受过高级教育的知识界中的人，是要乘着机会来为人类知识造一种共同的富源的，即关于思想和知识的责任，也是要他们来负担。\n再没有一种别的学说，能如科学一样的普遍。即宗教中所谓的真理，无论怎样，也只能代表宗教的一部分。如政治，也许在这个政治范围以内很适合，但要行到别的社会中去，也许是正相冲突。即以经济的方面而论，在这面能得着利益的，也许那面得不着，或者要受损失。惟有知识，要是得的多了，能得益的人也更多，这也可看出他的普遍性和共同性来。\n知识的生活（Intellectual Life）和别的生活不同的地方，是因为别种的生活是有所为而作的，而其所为，大都是为了外面的动机。如宗教，是因为要求来世的快乐和幸福。政治，是因为有了权力，就有了权力的牵制。即经济，是因为要受惠，也难免变了利己受惠的牵制。惟有科学，是没有外面的动机的，也不受外面动机的牵制。求知识的目的，其动机就是要来求得一种知识的生活。\n不但求知识时的动机是普遍的共同的，他的结果也是普遍的和共同的。如科学并不把所发明的来作专利，或以其产品来牟利。只是对于全人类的一种贡献，并不受什么牵制；也没有什么国界和人种的区别；更无所谓什么德国的科学世界，法国的科学世界，英国的科学世界……的分别。他们都是共同的，并无种族之区别，所以科学的产品才是普遍的共同的，能贡献于全人类的。这便是大学的第一种职务。\n能供给于人类的，只有科学中的共产是真可能的，并不分国界人种，但能把科学的财产供给于人类。",
+                "source_segment_id": "seg_77f2c9d42fc649e8a4c7e184ac9cba9b"
+              },
+              {
+                "exemplar_id": "ex_be04195eca2f45a880f5cdaed218be47",
+                "id": "ex_be04195eca2f45a880f5cdaed218be47",
+                "score": 0.73261,
+                "lexical_score": 0.73261,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "动作",
+                  "叙述",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "三 现代的三个哲学家",
+                "chapter": "三、罗 素",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "近世天文学进步，不但打破从前统一宇宙的观念，就是以伦理解说宇宙的观念，也打破了。从前的人以为宇宙的中心是地，而地上又以人为最重要；人生以宗教和伦理为中心，故宗教和伦理在宇宙的进行中占一个重要位置。这是以人生为标准，适用到宇宙上去。但是天文学进步以后，知道地球不过[是]太阳系中的一小点，我们人在真世界中占一个极不重要的位置；那么人生的宗教伦理，怎能再在宇宙中占重要的位置呢？\n罗素于欧战发生以后，对于世界文化很失望的时候，在他的文章中有一段讲到人生在宇宙中的不重要，说：银河在天体中不过一小片；在这一小片当中，太阳系真是极微细的一黑点，在这极微细的黑点中，地球这行星真是要用显微镜才照得出的一小点；在这小点上，有许多炭气和水构成的污浊东西，在那里跑来跑去忙个不了，想在这很短的时间中延长他们自己的生命，努力杀害人家的生命；在太阳生命中，人的生命固然很短，但还有一个希望，就是这样互相残杀，也许灭亡得格外快一点，这是地球以外看我们地上人类的生活。\n照罗素讲，人须把人事方面的成见、私见去掉，才可以讲哲学。哲学是纯粹无所为的，属于静想的关于宇宙真际的知识。科学中只有数学最不近人事方面，而亦最近于静想而无所为，故配做哲学的基础。\n照他讲，哲学决不能从科学的结果下手，倒应从科学的方法下手。科学中只有数学最纯粹正确，故数学的方法就是哲学的方法。心理、物理等科学所应付的对象，都是万有存在的东西，心理学的对象，就是心理的存在，还是存在，数学与这些存在，完全无关的。数学所讲，只是最抽象最普遍的法式，把存在完全踢开的。故数学的方法，就是哲学的方法。\n那些心理、物理等科学，都是关于存在的个体，而不关于普遍的抽象的共相。数学则只有最普遍最抽象的法式，应用到各方面去，不受这一个体、那一个体的限制。惟用最普遍的最抽象的共相，可以讲知识的真相。\n这些共相，都关于真的存在，但自己倒没有存在的。哲学是应用于普遍方面的，故哲学的定理不能以经验的证据来证实，也不能以经验的证据来反证的，经验是物观方面的，而哲学的定理是无所用而不可的。世界无论如何变迁，哲学定理永远存在，故只有数学的定理和名学的定理配做哲学的基础。\n罗素这个主张，的确是极端的。他甚至把人生哲学上最相反的“爱”与“恨”看作可以相比的东西。他的意思，即谓在经验上无论如何有重要区别的东西，一到逻辑上、哲学上，就可以相比，而不相反了。\n罗素的哲学有一个很怪的现状：就是他的伦理的社会的一方面，很激烈的，很近于民主的；而他的理论的一方面，倒很有贵族的意味，他崇拜理性，看轻感觉，注重共相，藐视个体，以为理性比经验高得多多，很有近于理性派的主张。这是很怪的现状，哲学家中再找不出第二个人理论方面有这样贵族的态度，而实用方面这样趋向民主的。",
+                "target_text": "近世天文学进步，不但打破从前统一宇宙的观念，就是以伦理解说宇宙的观念，也打破了。从前的人以为宇宙的中心是地，而地上又以人为最重要；人生以宗教和伦理为中心，故宗教和伦理在宇宙的进行中占一个重要位置。这是以人生为标准，适用到宇宙上去。但是天文学进步以后，知道地球不过[是]太阳系中的一小点，我们人在真世界中占一个极不重要的位置；那么人生的宗教伦理，怎能再在宇宙中占重要的位置呢？\n罗素于欧战发生以后，对于世界文化很失望的时候，在他的文章中有一段讲到人生在宇宙中的不重要，说：银河在天体中不过一小片；在这一小片当中，太阳系真是极微细的一黑点，在这极微细的黑点中，地球这行星真是要用显微镜才照得出的一小点；在这小点上，有许多炭气和水构成的污浊东西，在那里跑来跑去忙个不了，想在这很短的时间中延长他们自己的生命，努力杀害人家的生命；在太阳生命中，人的生命固然很短，但还有一个希望，就是如此互相残杀，也许灭亡得格外快一点，这是地球以外看我们地上人类的生活。\n照罗素讲，人须把人事方面的成见、私见去掉，才可以讲哲学。哲学是纯粹无所为的，属于静想的关于宇宙真际的知识。科学中只有数学最不近人事方面，而亦最近于静想而无所为，故配做哲学的基础。\n照他讲，哲学决不能从科学的结果下手，却应从科学的方法下手。科学中只有数学最纯粹正确，故数学的方法便是哲学的方法。心理、物理等科学所应付的对象，都是万有存在的东西——心理学的对象，便是心理的存在，还是存在——数学与这些存在，完全无关的。数学所讲，只是最抽象最普遍的法式，把存在完全踢开的。故数学的方法，便是哲学的方法。\n那些心理、物理等科学，都是关于存在的个体，而不关于普遍的抽象的共相。数学则只有最普遍最抽象的法式，应用到各方面去，不受这一个体、那一个体的限制。惟用最普遍的最抽象的共相，可以讲知识的真相。\n这些共相，都关于真的存在，但自己却没有存在的。哲学是应用于普遍方面的，故哲学的定理不能以经验的证据来证实，也不能以经验的证据来反证的，经验是物观方面的，而哲学的定理是无所用而不可的。世界无论如何变迁，哲学定理永远存在，故只有数学的定理和名学的定理配做哲学的基础。\n罗素这个主张，的确是极端的。他甚至把人生哲学上最相反的“爱”与“恨”看作可以相比的东西。他的意思，即谓在经验上无论如何有重要区别的东西，一到逻辑上、哲学上，便可以相比，而不相反了。\n罗素的哲学有一个很怪的现状：就是他的伦理的社会的一方面，很激烈的，很近于民主的；而他的理论的一方面，却很有贵族的意味——他崇拜理性，看轻感觉，注重共相，藐视个体，以为理性比经验高得多多，很有近于理性派的主张。这是很怪的现状，哲学家中再找不出第二个人理论方面有这样贵族的态度，而实用方面这样趋向民主的。",
+                "source_segment_id": "seg_2e959760934f4625a4fcc2dfde438276"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [],
+            "scenes": [
+              "动作",
+              "景物",
+              "叙述"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "case_87774455848e463aaf97e5f9f9161092",
+      "case_index": 4,
+      "input_text": "老子曰：“常有司杀者杀。夫代司杀者杀，是谓代大匠斫。夫代大匠斫者，希有不伤其手者了。”",
+      "reference_text": "老子曰：“常有司杀者杀。夫代司杀者杀，是谓代大匠斫。夫代大匠斫者，希有不伤其手者矣。”",
+      "source_locator": {
+        "work": "大梵天",
+        "chapter": "一",
+        "page": "1",
+        "segment_id": "seg_414eac0003ac415cab20997ddade781e",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_cbe7155f41794185be0fb30abd87e472",
+          "arm": "plain",
+          "text": "老子曰：“常有司杀者杀。夫代司杀者杀，是谓代大匠斫。夫代大匠斫者，希有不伤其手者了。”",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 43,
+              "cjk_char_count": 35,
+              "sentence_count": 3,
+              "mean_sentence_length": 11.67,
+              "sentence_length_std": 2.05,
+              "punctuation_per_1000": 228.57,
+              "particle_per_1000": 257.14,
+              "modern_particle_per_1000": 28.57,
+              "classical_particle_per_1000": 142.86,
+              "four_char_per_1000": 171.43,
+              "dialogue_ratio": 0.907
+            },
+            "reference_metrics": {
+              "char_count": 43,
+              "cjk_char_count": 35,
+              "sentence_count": 3,
+              "mean_sentence_length": 11.67,
+              "sentence_length_std": 2.05,
+              "punctuation_per_1000": 228.57,
+              "particle_per_1000": 257.14,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 171.43,
+              "four_char_per_1000": 171.43,
+              "dialogue_ratio": 0.907
+            },
+            "char_bigram_f1": {
+              "precision": 0.9706,
+              "recall": 0.9706,
+              "f1": 0.9706
+            },
+            "marker_cosine_to_reference": 0.96,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 95.73,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_12900ea8030544dda5f8fe57838bea59",
+          "arm": "bare",
+          "text": "老子曰：“常有司杀者杀。夫代司杀者杀，是谓代大匠斫。夫代大匠斫者，希有不伤其手者了。”",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 43,
+              "cjk_char_count": 35,
+              "sentence_count": 3,
+              "mean_sentence_length": 11.67,
+              "sentence_length_std": 2.05,
+              "punctuation_per_1000": 228.57,
+              "particle_per_1000": 257.14,
+              "modern_particle_per_1000": 28.57,
+              "classical_particle_per_1000": 142.86,
+              "four_char_per_1000": 171.43,
+              "dialogue_ratio": 0.907
+            },
+            "reference_metrics": {
+              "char_count": 43,
+              "cjk_char_count": 35,
+              "sentence_count": 3,
+              "mean_sentence_length": 11.67,
+              "sentence_length_std": 2.05,
+              "punctuation_per_1000": 228.57,
+              "particle_per_1000": 257.14,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 171.43,
+              "four_char_per_1000": 171.43,
+              "dialogue_ratio": 0.907
+            },
+            "char_bigram_f1": {
+              "precision": 0.9706,
+              "recall": 0.9706,
+              "f1": 0.9706
+            },
+            "marker_cosine_to_reference": 0.96,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 95.73,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_5f82971392f444239e7eab792d5096a6",
+          "arm": "generic",
+          "text": "老子曰：“常有司杀者杀。夫代司杀者杀，是谓代大匠斫。夫代大匠斫者，希有不伤其手者了。”",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 43,
+              "cjk_char_count": 35,
+              "sentence_count": 3,
+              "mean_sentence_length": 11.67,
+              "sentence_length_std": 2.05,
+              "punctuation_per_1000": 228.57,
+              "particle_per_1000": 257.14,
+              "modern_particle_per_1000": 28.57,
+              "classical_particle_per_1000": 142.86,
+              "four_char_per_1000": 171.43,
+              "dialogue_ratio": 0.907
+            },
+            "reference_metrics": {
+              "char_count": 43,
+              "cjk_char_count": 35,
+              "sentence_count": 3,
+              "mean_sentence_length": 11.67,
+              "sentence_length_std": 2.05,
+              "punctuation_per_1000": 228.57,
+              "particle_per_1000": 257.14,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 171.43,
+              "four_char_per_1000": 171.43,
+              "dialogue_ratio": 0.907
+            },
+            "char_bigram_f1": {
+              "precision": 0.9706,
+              "recall": 0.9706,
+              "f1": 0.9706
+            },
+            "marker_cosine_to_reference": 0.96,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 95.73,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-generic-academic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_a27cfd023a7349dfa7cf9b5baed8ab62",
+          "arm": "pack",
+          "text": "老子曰：“常有司杀者杀。夫代司杀者杀，是谓代大匠斫。夫代大匠斫者，希有不伤其手者了。”",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 43,
+              "cjk_char_count": 35,
+              "sentence_count": 3,
+              "mean_sentence_length": 11.67,
+              "sentence_length_std": 2.05,
+              "punctuation_per_1000": 228.57,
+              "particle_per_1000": 257.14,
+              "modern_particle_per_1000": 28.57,
+              "classical_particle_per_1000": 142.86,
+              "four_char_per_1000": 171.43,
+              "dialogue_ratio": 0.907
+            },
+            "reference_metrics": {
+              "char_count": 43,
+              "cjk_char_count": 35,
+              "sentence_count": 3,
+              "mean_sentence_length": 11.67,
+              "sentence_length_std": 2.05,
+              "punctuation_per_1000": 228.57,
+              "particle_per_1000": 257.14,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 171.43,
+              "four_char_per_1000": 171.43,
+              "dialogue_ratio": 0.907
+            },
+            "char_bigram_f1": {
+              "precision": 0.9706,
+              "recall": 0.9706,
+              "f1": 0.9706
+            },
+            "marker_cosine_to_reference": 0.96,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 95.73,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_f9b946c173854b7ba868c639c1dbbebe",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-001",
+            "R-ALIGN-002",
+            "R-ALIGN-003",
+            "R-ALIGN-007",
+            "R-ALIGN-008",
+            "R-ALIGN-009"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_f56a6870978b436fa3615c5201864cdb",
+            "ex_d5f55dc38ddf4f1fa91337c5f0cf0c0a",
+            "ex_b49e1fb857694d75876c739d17ae648b",
+            "ex_093dbec4a9684c88b269b84ffb69b956",
+            "ex_b86f7bb7c2ee4984bb5795ffad122a85"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：动作。",
+                "positive_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里之内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "modern_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里的内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 19,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“这样”→“如此”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“这样”按目标语料习惯重组为“如此”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“这样”；常见场景：动作。",
+                "positive_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]如此，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "modern_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]这样，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "source": "四 学问的新问题 四 学问的新问题 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 12,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，便难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "modern_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，就难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 11,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-007",
+                "name": "表达转换：“吧”→“罢”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“吧”按目标语料习惯重组为“罢”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“吧”；常见场景：动作。",
+                "positive_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想罢。",
+                "modern_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想吧。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": false,
+                "score": 2.24
+              },
+              {
+                "rule_code": "R-ALIGN-008",
+                "name": "表达转换：“如果”→“倘”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“倘”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+                "positive_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙倘要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "modern_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙如果要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "source": "一 教育哲学 一 p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": false,
+                "score": 2.24
+              },
+              {
+                "rule_code": "R-ALIGN-009",
+                "name": "衔接/语气增补：“道”",
+                "trigger_scene": "动作",
+                "action": "可按目标语句节奏增加“道”等衔接或语气成分；不得新增人物、评价、典故或情节。",
+                "input_features": "需要补足句读、语气或衔接的动作场景。",
+                "positive_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说道：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "modern_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 4,
+                "scene_match": false,
+                "score": 2.04
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_f56a6870978b436fa3615c5201864cdb",
+                "id": "ex_f56a6870978b436fa3615c5201864cdb",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "对话"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "二 正统哲学的起原",
+                "chapter": "二 正统哲学的起原 [1]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我们可以用梭格拉底的遭遇和那些“哲人”的恶名来点出那感情化了的旧信仰和那平凡的常识的几个很可注意的不同的点：这样的比较可以表出，我们所谓科学的胜利，固然在事实常识的方面；但是旧信仰的方面倒占有社会的崇信，权威的夺人；并且因为凡能使人生意义深厚的东西无不和旧信仰有密切关系（此处约指家庭伦理和道德、宗教等事），所以他的地位更优胜了。在表面看来，自然界的实证知识似乎只占一个很有限并且很专门的范围。他的用处只限于工艺的方面，而手艺人的用处到底能有多大？可不是附属的，卑贱的吗？谁肯把鞋匠的手艺和治国的大本领相提并论呢？医生的技术总算较高等的了；然身体上的治疗如何比得上祭司僧侣在人心灵上的治疗呢？柏拉图在他的“会语”里常常提出这样的比较。鞋匠只能评论一双好鞋子，他倒说不出我们应该不应该穿鞋子，或什么时候应该穿鞋子；医生只能评量人身的健康，至于健康是否一件好事，或死去是否比活着更好，他可不知道了。这种手艺人在他的有限的专门技术问题上是当行出色的；一到了那真正重要问题上，，一到了价值的问题上，，他可全不行了。因此，这种艺术的知识是本来微贱的，必须请那种指示最后目的的高等知识来管住他，叫他安守本分。\n况且，因为柏拉图的文章富于戏剧的意味，我们在他的书里可以看出当时一些人在那传统的信仰和智识的新要求的冲突之下身受的感想。守旧的人听说兵事是可以用抽象的法则教授的，他们就大恐慌了。他们说，兵事不单是打仗，是为国家打仗；抽象的科学不能教忠教爱，也不能代替那向来表现爱国心的战术。学打仗只有一法，就是跟着那些曾为国家打仗的人，充分信仰本国的理想与礼俗；总之，就是变成希腊武术遗风的信徒。如今那班新人提倡用比较的方法，把本国的战术和敌国的战术相比较，求出抽象的法则来，这岂不是归顺了敌人的遗风和宗教了吗？岂不是不忠于本国了吗？\n我们明白了这种见解，才可以了解当日实证主义的见解和传统的信仰接触时所发生的冲突。传统的见解已在社会礼俗上植根很深了；上面密密地印着人类生活的精神上的目标和道德的训条。因此，他和人生本身有同样的重要，同样的广大，并且充满着社会生活里的热烈炙人的气焰。反过来看，那些实证的知识只能和物质的用具有关，远没有祖先崇拜和英雄崇拜所积渐崇高的种种热烈的联想。实证的知识的性质是有限的，具体的，所以人只觉得他枯寂而冷淡。",
+                "target_text": "我们可以用梭格拉底的遭遇和那些“哲人”的恶名来点出那感情化了的旧信仰和那平凡的常识的几个很可注意的不同之点：这样的比较可以表出，我们所谓科学的胜利，固然在事实常识的方面；然而旧信仰的方面却占有社会的崇信，权威的夺人；并且因为凡能使人生意义深厚的东西无不和旧信仰有密切关系（此处约指家庭伦理和道德、宗教等事），所以他的地位更优胜了。在表面看来，自然界的实证知识似乎只占一个很有限并且很专门的范围。他的用处只限于工艺的方面，而手艺人的用处究竟能有多大？可不是附属的，卑贱的吗？谁肯把鞋匠的手艺和治国的大本领相提并论呢？医生的技术总算较高等的了；然身体上的治疗如何比得上祭司僧侣在人心灵上的治疗呢？柏拉图在他的“会语”里常常提出这样的比较。鞋匠只能评论一双好鞋子，他却说不出我们应该不应该穿鞋子，或什么时候应该穿鞋子；医生只能评量人身的健康，至于健康是否一件好事，或死去是否比活着更好，他可不知道了。这种手艺人在他的有限的专门技术问题上是当行出色的；一到了那真正重要问题上，——一到了价值的问题上，——他可全不行了。因此，这种艺术的知识是本来微贱的，必须请那种指示最后目的的高等知识来管住他，叫他安守本分。\n况且，因为柏拉图的文章富于戏剧的意味，我们在他的书里可以看出当时一些人在那传统的信仰和智识的新要求的冲突之下身受的感想。守旧的人听说兵事是可以用抽象的法则教授的，他们就大恐慌了。他们说，兵事不单是打仗，是为国家打仗；抽象的科学不能教忠教爱，也不能代替那向来表现爱国心的战术。学打仗只有一法，就是跟着那些曾为国家打仗的人，充分信仰本国的理想与礼俗；总之，就是变成希腊武术遗风的信徒。如今那班新人提倡用比较的方法，把本国的战术和敌国的战术相比较，求出抽象的法则来，这岂不是归顺了敌人的遗风和宗教了吗？岂不是不忠于本国了吗？\n我们明白了这种见解，才可以了解当日实证主义的见解和传统的信仰接触时所发生的冲突。传统的见解已在社会礼俗上植根很深了；上面密密地印着人类生活的精神上的目标和道德的训条。因此，他和人生本身有同样的重要，同样的广大，并且充满着社会生活里的热烈炙人的气焰。反过来看，那些实证的知识只能和物质的用具有关，远没有祖先崇拜和英雄崇拜所积渐崇高的种种热烈的联想。实证的知识的性质是有限的，具体的，所以人只觉得他枯寂而冷淡。",
+                "source_segment_id": "seg_d8145e6a93c74887ba382ea34522a758"
+              },
+              {
+                "exemplar_id": "ex_d5f55dc38ddf4f1fa91337c5f0cf0c0a",
+                "id": "ex_d5f55dc38ddf4f1fa91337c5f0cf0c0a",
+                "score": 0.97852,
+                "lexical_score": 0.97852,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述",
+                  "对话"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "其 他",
+                "chapter": "二 生死之交 [2]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我们中国人，把朋友看得极不要紧，所以时时有那些无信无义、卑鄙龌龊的行为。咳！这也是一种极恶的习惯了。我记得外国书上有一件极可敬的事，遂把他译成白话，请这本《竞业旬报》把这事传播出去，给我们中国人做一个榜样。\n话说古时候，有一国内出了极有血性的二个少年，一个叫做别夏斯，一个叫做达蒙。这两个人，平时你推重我，我推重你，遂成了极好的朋友。\n后来别夏斯不知道为了一件什么事情，得罪了这国内的国王。那国王叫做了内西，原是一个杀人不眨眼的魔王，遂把别夏斯捉去了。如我们中国人捉拿革命党一般，也不问情由，就定了他一个死罪，先把他监在监牢里，等到那杀人的日子，就要就死了。\n别夏斯的为人，本是一个不怕死的英雄；但是他又是一个极孝顺的孝子。他在监里，虽然安心待死，有时候想起他那白发皤皤、和蔼慈祥的父母，若知道他儿子在监牢里受罪，一定要急得什么样了。所以他一闭了眼睛，就梦见他父亲在那里愁颜长叹，他母亲在那里号啕大哭。别夏斯心中真个好像刀割一般的难过，心想我父母养我一场，不曾得到分毫补报，反害他[们]这样伤心。别夏斯想到这里，那英雄的泪，就也不知不觉的滴下来了。到了第二天，就去求国王放他回去，见一见父母，就再来受死。那国王那里肯信他，反大笑说：哈哈！你想骗我放你回去你好逃走吗？别夏斯再四求他，国王只是不答应。\n那时别夏斯的极好朋友达蒙，知道别夏斯被捉，特地从远方赶来，正想设法救他，听见了这个消息，就挺身出来，对国王说：“臣与别夏斯做了半世的好朋友，不曾见他欺人一次。他此次想回家，正是他的孝心，并无他意。陛下如果相信，不如把臣押在这里，等他回来。他如果回来，陛下把臣杀了。何如？”那国王虽是残忍，听了达蒙的话，倒也颇为感动，心想天下那有这种好人，肯代朋友受罪。就把别夏斯放了，把达蒙监起来。\n光阴似箭，日月如梭，别夏斯回家去了一个多月，那达蒙就代他坐了一个多月的监牢。看看那杀人的日子已相近了，别夏斯还没有来。达蒙的心中并不望别夏斯来送死，心想别夏斯从不失信于人，这回不来，一定有别样缘故。要是他果然赶不到，我就代他一死。这可不是我的一死，倒救了他的性命么。所以他心中不但不望别夏斯来，而且望他不要来。咳！列位看官，我们中国人，不把朋友的血去换他的红顶花翎，就算有良心了，谁肯把自己的性命去换别人的性命呢。咳！\n一日一日的过去，那一日就是杀人的日子，那国王命刽子手把达蒙带到法场上。国玉对达蒙说：“你的朋友如今果然不来了，不知道他如今在那里享福，只可怜白白送了你一条性命。这也是你不识人的缘故，怪不得别人的。”达蒙听了，微微冷笑说：“我的朋友断不肯背我逃生的。这一次大约是上帝怜我的苦心，故使我的朋友赶不到这里，达了我救他的目的，正是我求的不得的了。”\n那时法场四面，看的人真个人山人海。听了达蒙的话，有的人替他可怜；有的人说他好笑；还有许多人在那里骂别夏斯，说他不应该一去不来，害达蒙受刑，这人真是禽兽不如了。",
+                "target_text": "我们中国人，把朋友看得极不要紧，所以时时有那些无信无义、卑鄙龌龊的行为。咳！这也是一种极恶的习惯了。我记得外国书上有一件极可敬的事，遂把他译成白话，请这本《竞业旬报》把这事传播出去，给我们中国人做一个榜样。\n话说古时候，有一国内出了极有血性的二个少年，一个叫做别夏斯，一个叫做达蒙。这两个人，平时你推重我，我推重你，遂成了极好的朋友。\n后来别夏斯不晓得为了一件什么事情，得罪了这国内的国王。那国王叫做了内西，原是一个杀人不眨眼的魔王，遂把别夏斯捉去了。如我们中国人捉拿革命党一般，也不问情由，便定了他一个死罪，先把他监在监牢里，等到那杀人的日子，便要就死了。\n别夏斯的为人，本是一个不怕死的英雄；然而他又是一个极孝顺的孝子。他在监里，虽然安心待死，有时候想起他那白发皤皤、和蔼慈祥的父母，若知道他儿子在监牢里受罪，一定要急得什么样了。所以他一闭了眼睛，便梦见他父亲在那里愁颜长叹，他母亲在那里号啕大哭。别夏斯心中真个好像刀割一般的难过，心想我父母养我一场，不曾得到分毫补报，反害他[们]如此伤心。别夏斯想到这里，那英雄之泪，便也不知不觉的滴下来了。到了第二天，便去求国王放他回去，见一见父母，便再来受死。那国王那里肯信他，反大笑道：哈哈！你想骗我放你回去你好逃走么？别夏斯再四求他，国王只是不答应。\n那时别夏斯的极好朋友达蒙，知道别夏斯被捉，特地从远方赶来，正想设法救他，听见了这个消息，便挺身出来，对国王道：“臣与别夏斯做了半世的好朋友，不曾见他欺人一次。他此次想回家，正是他的孝心，并无他意。陛下若不相信，不如把臣押在这里，等他回来。他若不回来，陛下把臣杀了。何如？”那国王虽是残忍，听了达蒙的话，倒也颇为感动，心想天下那有这种好人，肯代朋友受罪。便把别夏斯放了，把达蒙监起来。\n光阴似箭，日月如梭，别夏斯回家去了一个多月，那达蒙便代他坐了一个多月的监牢。看看那杀人的日子已相近了，别夏斯还没有来。达蒙的心中并不望别夏斯来送死，心想别夏斯从不失信于人，这回不来，一定有别样缘故。要是他果然赶不到，我便代他一死。这可不是我的一死，倒救了他的性命么。所以他心中不但不望别夏斯来，而且望他不要来。咳！列位看官，我们中国人，不把朋友的血去换他的红顶花翎，便算有良心了，谁肯把自己的性命去换别人的性命呢。咳！\n一日一日的过去，那一日便是杀人的日子，那国王命刽子手把达蒙带到法场上。国玉对达蒙道：“你的朋友如今果然不来了，不知道他如今在那里享福，只可怜白白送了你一条性命。这也是你不识人的缘故，怪不得别人的。”达蒙听了，微微冷笑道：“我的朋友断不肯背我逃生的。这一次大约是上帝怜我的苦心，故使我的朋友赶不到这里，达了我救他的目的，正是我求之不得的了。”\n那时法场四面，看的人真个人山人海。听了达蒙的话，有的人替他可怜；有的人说他好笑；还有许多人在那里骂别夏斯，说他不应该一去不来，害达蒙受刑，这人真是禽兽不如了。",
+                "source_segment_id": "seg_2ac060d61181494687215677b446a1a8"
+              },
+              {
+                "exemplar_id": "ex_b49e1fb857694d75876c739d17ae648b",
+                "id": "ex_b49e1fb857694d75876c739d17ae648b",
+                "score": 0.92985,
+                "lexical_score": 0.92985,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述",
+                  "对话"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "第二集 《短篇小说》",
+                "chapter": "四 洛斯奇尔的提琴 [17]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "耶可扶那老婆子进诊室，说：“您好呵！马克森尼可拉她瞿，对不住，要来麻烦您了。但是，您瞧，我的老伴病了。正是人家说的，我的终身老伴，……”\n那位助手老先生皱着花白的眉毛，一手捻着胡子，动手验看那老婆子。马华坐在一只鼓凳上，曲着背，瘦皮包着老骨头，鼻尖突出，张着嘴，很像一只将要喝水的鸟。\n助手先生慢吞吞地说：“是呵……流行[性]感冒，也许带点寒热。镇上现闹着肠窒扶斯呢。……我那能办呢？她是一个老妇人了。……多大年纪了？”\n耶可答说：“六十九岁。”\n“够老了。很是时候了。”\n“自然哪！您的话是不错的；但是，您不要怪我说一句话：虫蚁尚且贪生呵。”\n助手先生答话的神气很像是她的生死全在他手里。他说：“我教你怎么办，朋友；给她头上扎一块冷湿布，拿这点药粉去，每天服两次。再会吧。”\n耶可看那助手先生的面孔，就知道不妙，知道什么药粉也救不了马华的病，知道她不是今天，就是明天，准要死的。耶可走向前，轻轻地撞着助手先生的手腕，眨一眨眼睛，低声说：“是的，马克森尼可拉她瞿，但是请你给她放放血吧。”\n他回答说：“我没有工夫，朋友，没有工夫。带了你的老婆子走吧！”\n耶可求他说：“求你做这一点好事吧。你自己知道，这种药粉只医得肚子里的毛病；可是她是重伤风呵。向来医伤风，总是放血的。”\n那时助手先生已喊第二个病人了；一个乡下妇人抱着一个小孩应声进来。他向耶可说：“走开去！”\n耶可又求他说：“至少请你试试水蛭罢 [23] 。我将来永远向上帝替你祷告。”\n助手先生生气了，喊说：“别再开口！”\n耶可也生气了，脸也涨红了；但他不再说什么，扶了马华出去。他把她扶上车后，回头怒目望着医院，很轻蔑地骂说：“什么东西！他给有钱的人放血，没有钱的人，他连水蛭都不肯用！什么东西！”\n他们回到家里，马华扶住炉子，站了一会。她怕她若睡下了，耶可又要开始诉说他的损失了，又要骂她死睡躲懒了。耶可对她望着，心里烦闷；他想起明天是约翰洗礼者的纪念日，后天是圣尼古拉的纪念日，大后天又是礼拜日，再下去又是礼拜一，又是不好做工的。这四天都不好做工，而在这四天的中马华准会死的。她的棺材须在今天做好。他取了铁码竿，走近他老婆，量好了尺寸。量过之后，马华自去睡下，耶可用手画了十字，就动手做棺材。棺材做成了，耶可戴上眼镜，翻开他的损失账簿，写说：“马华·她凡诺夫纳的棺材，损失二卢布，四十加贝克。”写完，他叹了一口气。\n耶可做棺材的时候，马华睡在那边，闭着眼，一点也不作声。到了傍晚，天渐渐暗了，马华喊她丈夫说：“耶可，你记得吗？记得五十年前上帝给我们一个黄头发的小孩子？你和我那时候每天坐在河岸上……在那株柳树底下……唱着曲子。”她发出一声惨笑，接着说：“那孩子死了。”\n耶可说：“都是胡思乱想，……”\n过了一会，教士来了，给她行圣餐和临终膏沐的仪式。马华嘴里喃喃地说了一些听不懂的话。到快天明时，她死了。",
+                "target_text": "耶可扶那老婆子进诊室，说道：“您好呵！马克森尼可拉伊瞿，对不住，要来麻烦您了。但是，您瞧，我的老伴病了。正是人家说的，我的终身老伴，……”\n那位助手老先生皱着花白的眉毛，一手捻着胡子，动手验看那老婆子。马华坐在一只鼓凳上，曲着背，瘦皮包着老骨头，鼻尖突出，张着嘴，很像一只将要喝水的鸟。\n助手先生慢吞吞地说：“是呵……流行[性]感冒，也许带点寒热。镇上现闹着肠窒扶斯哩。……我那能办呢？她是一个老妇人了。……多大年纪了？”\n耶可答道：“六十九岁。”\n“够老了。很是时候了。”\n“自然哪！您的话是不错的；但是，您不要怪我说一句话：虫蚁尚且贪生呵。”\n助手先生答话的神气很像是她的生死全在他手里。他说：“我教你怎么办，朋友；给她头上扎一块冷湿布，拿这点药粉去，每天服两次。再会罢。”\n耶可看那助手先生的面孔，就知道不妙，知道什么药粉也救不了马华的病，知道她不是今天，就是明天，准要死的。耶可走向前，轻轻地撞着助手先生的手腕，眨一眨眼睛，低声说道：“是的，马克森尼可拉伊瞿，但是请你给她放放血罢。”\n他回答道：“我没有工夫，朋友，没有工夫。带了你的老婆子走罢！”\n耶可求他道：“求你做这一点好事罢。你自己知道，这种药粉只医得肚子里的毛病；可是她是重伤风呵。向来医伤风，总是放血的。”\n那时助手先生已喊第二个病人了；一个乡下妇人抱着一个小孩应声进来。他向耶可说：“走开去！”\n耶可又求他道：“至少请你试试水蛭罢 [23] 。我将来永远向上帝替你祷告。”\n助手先生生气了，喊道：“别再开口！”\n耶可也生气了，脸也涨红了；但他不再说什么，扶了马华出去。他把她扶上车后，回头怒目望着医院，很轻蔑地骂道：“什么东西！他给有钱的人放血，没有钱的人，他连水蛭都不肯用！什么东西！”\n他们回到家里，马华扶住炉子，站了一会。她怕她若睡下了，耶可又要开始诉说他的损失了，又要骂她死睡躲懒了。耶可对她望着，心里烦闷；他想起明天是约翰洗礼者的纪念日，后天是圣尼古拉的纪念日，大后天又是礼拜日，再下去又是礼拜一——又是不好做工的。这四天都不好做工，而在这四天之中马华准会死的。她的棺材须在今天做好。他取了铁码竿，走近他老婆，量好了尺寸。量过之后，马华自去睡下，耶可用手画了十字，就动手做棺材。棺材做成了，耶可戴上眼镜，翻开他的损失账簿，写道：“马华·伊凡诺夫纳的棺材——损失二卢布，四十加贝克。”写完，他叹了一口气。\n耶可做棺材的时候，马华睡在那边，闭着眼，一点也不作声。到了傍晚，天渐渐暗了，马华喊她丈夫道：“耶可，你记得吗？记得五十年前上帝给我们一个黄头发的小孩子？你和我那时候每天坐在河岸上……在那株柳树底下……唱着曲子。”她发出一声惨笑，接着说：“那孩子死了。”\n耶可道：“都是胡思乱想，……”\n过了一会，教士来了，给她行圣餐和临终膏沐的仪式。马华嘴里喃喃地说了一些听不懂的话。到快天明时，她死了。",
+                "source_segment_id": "seg_4ad2fa7b5a3c406b8e509e750afdb92f"
+              },
+              {
+                "exemplar_id": "ex_093dbec4a9684c88b269b84ffb69b956",
+                "id": "ex_093dbec4a9684c88b269b84ffb69b956",
+                "score": 0.90329,
+                "lexical_score": 0.90329,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述",
+                  "对话"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "一 教育哲学",
+                "chapter": "一",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我开端先要提出两个问题：第一个是为什么要有教育？进一层说，为什么教育是不可少的？第二个是为什么要有教育哲学？进一层说，为什么教育哲学是重要，是不可少？\n解答第一个问题，教育所以不可少的缘故，就是因为人类在婴孩时期，自己不能生存，要是没有父母去教育他、扶助他，就不能成人了。有许多低等动物的教育，从小到大，不过都是偏于形体一方面。人类倒不能仅注重形体一方面，还有心理、知识、道德各方面的教育也都应该注重的。因为人类的婴孩时期是个渐进的时期，什么人都要经过的。教育就是从这个婴孩时期[过]渡到成人时期的一只摆渡船。所以教育不是奢侈品，是必需品。简单说，教育所以不可少的缘故，就是因为“生”与“死”两件事。人类当生下来的时候，不能独立，必须倚靠他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙如果要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一件事，也非有教育把他的经验和知识传的子孙不可。\n解答第二个问题，我们并不是说教育哲学万不可少，不过是很重要。我们且从反面看：如果人类没有教育哲学，对于教育事业必定不去研究他、思想他，但看人家怎么教，我也怎么教，从前怎么教，现在也怎么教；或学他人的时髦，或由自己的喜欢，成一种循环的、无进步的教育。这就是没有教育学说的流弊。教育哲学就是要使人知道所以然的缘故，并指挥人去实行不务盲从、不沿习惯的教育。\n在一种保守的社会里，教育哲学是用不着的，从前的旧社会，大概都持这种态度，最近二三百年来，刚才有点进步。社会学上有个笑话，说在以前石器时代，斧头都是用石做的，后来有一个人发明了铁也可以做斧头，然后那时候的人就用他所发明的铁斧把他杀死。这虽然是个笑话，但社会的进化，的确这样，往往自己不喜欢进化，也不喜欢别人进化。\n但是另一种社会里，学说倒是不可少。这种社会不但不反对变迁，并知变迁不可没有。故能欢迎变迁的潮流，预料变迁的趋势，设法去帮助改良的人物做改良的事业。当现在变迁很快的时代，多少潮流在外面激荡，我们应该去选择那一种是对，那一种是不对；辨别那一种是重要，那一种是次要。当这时代如果没有教育哲学的指挥，一定不能从这许多互相抵触、互相冲突的里面，选出那一种是我们应该采取的潮流趋势。\n教育与长进（Growth）是很有关系的，教育就是长进。没有教育，就没有长进；教育不进步，社会也不能进步。试看：最下等的动物，其初生的婴孩，与父母大致相同，所不同者，形体的大小；等级渐高，婴孩时期也渐久。一直到最高的人类，婴孩与大人就完全不同了。我们看了这个比例觉得很奇怪，以为阶级最高的人类，产生婴孩就应该立刻变为成人，岂非可省许多事？讵知这正是人类的极大利益。因为有了这一个很长的婴孩期，正可在此期内尽量的教育他。人类的进化，全在这婴孩期的长久。",
+                "target_text": "我开端先要提出两个问题：第一个是为什么要有教育？进一层说，为什么教育是不可少的？第二个是为什么要有教育哲学？进一层说，为什么教育哲学是重要，是不可少？\n解答第一个问题，教育所以不可少的缘故，就是因为人类在婴孩时期，自己不能生存，要是没有父母去教育他、扶助他，就不能成人了。有许多低等动物的教育，从小到大，不过都是偏于形体一方面。人类却不能仅注重形体一方面，还有心理、知识、道德各方面的教育也都应该注重的。因为人类的婴孩时期是个渐进的时期，什么人都要经过的。教育就是从这个婴孩时期[过]渡到成人时期的一只摆渡船。所以教育不是奢侈品，是必需品。简单说，教育所以不可少的缘故，就是因为“生”与“死”两件事。人类当生下来的时候，不能独立，必须倚靠他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙倘要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一件事，也非有教育把他的经验和知识传之子孙不可。\n解答第二个问题，我们并不是说教育哲学万不可少，不过是很重要。我们且从反面看：倘使人类没有教育哲学，对于教育事业必定不去研究他、思想他，但看人家怎么教，我也怎么教，从前怎么教，现在也怎么教；或学他人的时髦，或由自己的喜欢，成一种循环的、无进步的教育。这就是没有教育学说的流弊。教育哲学就是要使人知道所以然的缘故，并指挥人去实行不务盲从、不沿习惯的教育。\n在一种保守的社会里，教育哲学是用不着的，从前的旧社会，大概都持这种态度，最近二三百年来，方才有点进步。社会学上有个笑话，说在以前石器时代，斧头都是用石做的，后来有一个人发明了铁也可以做斧头，于是那时候的人就用他所发明的铁斧把他杀死。这虽然是个笑话，但社会的进化，的确如此，往往自己不喜欢进化，也不喜欢别人进化。\n但是另一种社会里，学说却是不可少。这种社会不但不反对变迁，并知变迁不可没有。故能欢迎变迁的潮流，预料变迁的趋势，设法去帮助改良的人物做改良的事业。当现在变迁很快的时代，多少潮流在外面激荡，我们应该去选择那一种是对，那一种是不对；辨别那一种是重要，那一种是次要。当这时代倘没有教育哲学的指挥，一定不能从这许多互相抵触、互相冲突的里面，选出那一种是我们应该采取的潮流趋势。\n教育与长进（Growth）是很有关系的，教育就是长进。没有教育，就没有长进；教育不进步，社会也不能进步。试看：最下等的动物，其初生的婴孩，与父母大致相同，所不同者，形体之大小而已；等级渐高，婴孩时期也渐久。一直到最高的人类，婴孩与大人便完全不同了。我们看了这个比例觉得很奇怪，以为阶级最高的人类，产生婴孩便应该立刻变为成人，岂非可省许多事？讵知这正是人类的极大利益。因为有了这一个很长的婴孩期，正可在此期内尽量的教育他。人类的进化，全在这婴孩期的长久。",
+                "source_segment_id": "seg_7a59aff7d8f14b46b7404d55472c3cab"
+              },
+              {
+                "exemplar_id": "ex_b86f7bb7c2ee4984bb5795ffad122a85",
+                "id": "ex_b86f7bb7c2ee4984bb5795ffad122a85",
+                "score": 0.83616,
+                "lexical_score": 0.83616,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述",
+                  "对话"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "第二集 《短篇小说》",
+                "chapter": "一 米格儿 [1]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我们围拢在炉火边。法官先生如今恢复了他的气派了，，他站在我们面前，背向着壁炉，，把我们当作一班想象中的陪审员，他开始训话了：\n“据我看来，我们这位朋友或者是已经到了莎士比亚所谓‘叶枯而黄’的景况，或者是他的心理上同生理上害了早衰的病症，不论他是不是那米格儿，……”\n他说到这里，又被一阵子“米格儿！”“呵，米格儿！”“米格来！”“米吉！”打断了。这种喊声实在同我们在墙外听见的是一样的。\n我们彼此相望，都不免有点惊讶。法官先生觉得那声音好像正从他的肩头上发出来，他也吓的连忙退位。但一会儿我们就发现那声音的来源了，原来壁炉上方的架上站着一只喜鹊。现在他完全静默了，绝不像刚才那贫嘴的样子。但我们路上听见的喊声一定也是他的学舌，和椅子上那位朋友毫不相干。\n这时候，余八回到屋里来了，外面人影也没有一个，他不信喜鹊会开他的玩笑，所以他还觑着椅子上的人，满怀着疑心。他寻得了一间空舍，把马安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里的内没有一个人，只有他这个浑小子，他自己也知道。”\n但我们多数人的意见是不错的。余八的气话还没有说完，我们就听见门口有很快的脚步声响，还夹着湿裙子拖在门阶上的声音。门开了，一个年轻女子走进来，雪白的牙齿，晶莹的眼睛，绝无拘束而又绝无狐疑的神气，她随手关上门，喘着气，靠在门上，开口说：\n“哦，对不住，我是米格儿！”\n原来这是米格儿，这个晶莹妙目，响亮喉咙的少年女人，她的蓝粗布的湿衣服遮不住她身上的曲线美，从她头顶上漆皮男雨帽罩着的栗色头发，到她脚下男式粗靴遮着的脚和踝骨，样样都是优美的风标，这是米格儿。\n她对我们笑，轻盈地、爽快地笑。喘息还不曾定，一只手叉着腰，全不管我们一队人一时无话可答的窘状，全不管余八这时候完全被征服了的丑态，她侃侃地说：\n“孩子们，你们经过大路的时候，我离这儿足足有两里多路。我猜着你们也许到这儿来歇脚，所以我直跑回来，我知道家里没有人，只有吉梅，，那，，那，，我气还喘不过来，，那可不糟了。”\n米格儿说到这里，摘下那顶雨淋淋的漆皮帽子，一个回旋，洒了我们一阵雨点子；她伸手去摸头发，掉下了两支发针；她嫣然一笑，坐在余八的旁边，两只手交叉在衣裾上。\n法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还给它的美丽主人。\n米格儿走过去，深深地看着那病人的脸。那病人的凝静的眼睛也望着她，眼里忽然露出一种我们不曾见过的神气，就像生命和知识都挣扎着要回到那皱纹的脸上似的。米格儿又一笑，一种可以替代无限语言的一笑，仍回过她的乌黑眼睛和雪白牙齿来对着我们。\n法官先生吞吞吐吐地说：“这位有病的先生是……”\n米格儿说：“是吉梅。”\n“是你的父亲？”\n“是你的哥哥？”\n“是你的丈夫？”",
+                "target_text": "我们围拢在炉火边。法官先生如今恢复了他的气派了，——他站在我们面前，背向着壁炉，——把我们当作一班想象中的陪审员，他开始训话了：\n“据我看来，我们这位朋友或者是已经到了莎士比亚所谓‘叶枯而黄’的景况，或者是他的心理上同生理上害了早衰的病症，不论他是不是那米格儿，……”\n他说到这里，又被一阵子“米格儿！”“呵，米格儿！”“米格来！”“米吉！”打断了。这种喊声简直同我们在墙外听见的是一样的。\n我们彼此相望，都不免有点惊讶。法官先生觉得那声音好像正从他的肩头上发出来，他也吓的连忙退位。但一会儿我们就发现那声音的来源了，原来壁炉上方的架上站着一只喜鹊。现在他完全静默了，绝不像刚才那贫嘴的样子。但我们路上听见的喊声一定也是他的学舌，和椅子上那位朋友毫不相干。\n这时候，余八回到屋里来了，外面人影也没有一个，他不信喜鹊会开他的玩笑，所以他还觑着椅子上的人，满怀着疑心。他寻得了一间空舍，把马安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里之内没有一个人，只有他这个浑小子，他自己也知道。”\n但我们多数人的意见是不错的。余八的气话还没有说完，我们就听见门口有很快的脚步声响，还夹着湿裙子拖在门阶上的声音。门开了，一个年轻女子走进来——雪白的牙齿，晶莹的眼睛，绝无拘束而又绝无狐疑的神气——她随手关上门，喘着气，靠在门上，开口说：\n“哦，对不住，我是米格儿！”\n原来这是米格儿——这个晶莹妙目，响亮喉咙的少年女人，她的蓝粗布的湿衣服遮不住她身上的曲线美，从她头顶上漆皮男雨帽罩着的栗色头发，到她脚下男式粗靴遮着的脚和踝骨，样样都是优美的风标——这是米格儿。\n她对我们笑，轻盈地、爽快地笑。喘息还不曾定，一只手叉着腰，全不管我们一队人一时无话可答的窘状，全不管余八这时候完全被征服了的丑态——她侃侃地说：\n“孩子们，你们经过大路的时候，我离这儿足足有两里多路。我猜着你们也许到这儿来歇脚，所以我直跑回来，我知道家里没有人，只有吉梅，——那，——那，——我气还喘不过来，——那可不糟了。”\n米格儿说到这里，摘下那顶雨淋淋的漆皮帽子，一个回旋，洒了我们一阵雨点子；她伸手去摸头发，掉下了两支发针；她嫣然一笑，坐在余八的旁边，两只手交叉在衣裾上。\n法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说道：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还给它的美丽主人。\n米格儿走过去，深深地看着那病人的脸。那病人的凝静的眼睛也望着她，眼里忽然露出一种我们不曾见过的神气，就像生命和知识都挣扎着要回到那皱纹的脸上似的。米格儿又一笑——一种可以替代无限语言的一笑——仍回过她的乌黑眼睛和雪白牙齿来对着我们。\n法官先生吞吞吐吐地说：“这位有病的先生是……”\n米格儿说：“是吉梅。”\n“是你的父亲？”\n“是你的哥哥？”\n“是你的丈夫？”",
+                "source_segment_id": "seg_53d6e60c0bca47c18a7dbcd408342948"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [],
+            "scenes": [
+              "对话",
+              "叙述"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "case_1df9c3ff994341cebe15778853bb6816",
+      "case_index": 5,
+      "input_text": "弃我者，其为计拙。",
+      "reference_text": "弃我者，其为计拙也。",
+      "source_locator": {
+        "work": "大梵天",
+        "chapter": "三",
+        "page": "1",
+        "segment_id": "seg_8aa597d9030648348d7fc9335a5dff3d",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_0dbc87f7abf7405ebc84cdadd0282c01",
+          "arm": "plain",
+          "text": "弃我者，其为计拙。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 9,
+              "cjk_char_count": 7,
+              "sentence_count": 1,
+              "mean_sentence_length": 7.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 285.71,
+              "particle_per_1000": 428.57,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 285.71,
+              "four_char_per_1000": 142.86,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 10,
+              "cjk_char_count": 8,
+              "sentence_count": 1,
+              "mean_sentence_length": 8.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 250.0,
+              "particle_per_1000": 500.0,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 375.0,
+              "four_char_per_1000": 125.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 0.8571,
+              "f1": 0.9231
+            },
+            "marker_cosine_to_reference": 0.866,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 92.06,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_43ac5a535e3f45bbb07e9a073fab6ec7",
+          "arm": "bare",
+          "text": "弃我者，其为计拙。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 9,
+              "cjk_char_count": 7,
+              "sentence_count": 1,
+              "mean_sentence_length": 7.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 285.71,
+              "particle_per_1000": 428.57,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 285.71,
+              "four_char_per_1000": 142.86,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 10,
+              "cjk_char_count": 8,
+              "sentence_count": 1,
+              "mean_sentence_length": 8.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 250.0,
+              "particle_per_1000": 500.0,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 375.0,
+              "four_char_per_1000": 125.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 0.8571,
+              "f1": 0.9231
+            },
+            "marker_cosine_to_reference": 0.866,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 92.06,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_17e327566b3d48909e3e3c7cb9b41d61",
+          "arm": "generic",
+          "text": "弃我者，其为计拙。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 9,
+              "cjk_char_count": 7,
+              "sentence_count": 1,
+              "mean_sentence_length": 7.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 285.71,
+              "particle_per_1000": 428.57,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 285.71,
+              "four_char_per_1000": 142.86,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 10,
+              "cjk_char_count": 8,
+              "sentence_count": 1,
+              "mean_sentence_length": 8.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 250.0,
+              "particle_per_1000": 500.0,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 375.0,
+              "four_char_per_1000": 125.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 0.8571,
+              "f1": 0.9231
+            },
+            "marker_cosine_to_reference": 0.866,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 92.06,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-generic-academic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_44eb1005af9f44aca75cdefae27230b2",
+          "arm": "pack",
+          "text": "弃我者，其为计拙。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 9,
+              "cjk_char_count": 7,
+              "sentence_count": 1,
+              "mean_sentence_length": 7.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 285.71,
+              "particle_per_1000": 428.57,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 285.71,
+              "four_char_per_1000": 142.86,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 10,
+              "cjk_char_count": 8,
+              "sentence_count": 1,
+              "mean_sentence_length": 8.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 250.0,
+              "particle_per_1000": 500.0,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 375.0,
+              "four_char_per_1000": 125.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 0.8571,
+              "f1": 0.9231
+            },
+            "marker_cosine_to_reference": 0.866,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 92.06,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_f9b946c173854b7ba868c639c1dbbebe",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-001",
+            "R-ALIGN-002",
+            "R-ALIGN-003",
+            "R-ALIGN-007",
+            "R-ALIGN-008",
+            "R-ALIGN-009"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_fe63cbd57e8b4bee823bd1aa3b104bdb",
+            "ex_f4933f271c8446968c75fcd3e35c22ef",
+            "ex_2334e23dea014f03834d839b6e7d67b0",
+            "ex_6f7a0a82e5b34ec29cb7b765b55fe901",
+            "ex_2063a12974b549f8bd44fc609ac5d35b"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：动作。",
+                "positive_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里之内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "modern_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里的内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 19,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“这样”→“如此”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“这样”按目标语料习惯重组为“如此”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“这样”；常见场景：动作。",
+                "positive_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]如此，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "modern_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]这样，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "source": "四 学问的新问题 四 学问的新问题 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 12,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，便难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "modern_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，就难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 11,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-007",
+                "name": "表达转换：“吧”→“罢”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“吧”按目标语料习惯重组为“罢”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“吧”；常见场景：动作。",
+                "positive_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想罢。",
+                "modern_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想吧。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": false,
+                "score": 2.24
+              },
+              {
+                "rule_code": "R-ALIGN-008",
+                "name": "表达转换：“如果”→“倘”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“倘”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+                "positive_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙倘要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "modern_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙如果要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "source": "一 教育哲学 一 p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": false,
+                "score": 2.24
+              },
+              {
+                "rule_code": "R-ALIGN-009",
+                "name": "衔接/语气增补：“道”",
+                "trigger_scene": "动作",
+                "action": "可按目标语句节奏增加“道”等衔接或语气成分；不得新增人物、评价、典故或情节。",
+                "input_features": "需要补足句读、语气或衔接的动作场景。",
+                "positive_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说道：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "modern_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 4,
+                "scene_match": false,
+                "score": 2.04
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_fe63cbd57e8b4bee823bd1aa3b104bdb",
+                "id": "ex_fe63cbd57e8b4bee823bd1aa3b104bdb",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "三 现代的三个哲学家",
+                "chapter": "三、罗 素",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "总结起来，三个哲学家都各有贡献。詹姆士主张靠得住的将来，是活动的，可以伸缩的，由我们自由创造的。故他的主义是根本的自由主义，各人都可以自由创造一个将来的世界。这是詹姆士的贡献。柏格森的直觉，就是对于自己创造的将来有一种新的感觉，这个感觉，决不是推理计算可以得到，而在我们有一种信仰，往前奋进。这是柏格森的贡献。罗素主张广大的、普通的、不偏于个人的知识，补救直觉的不足，使人类往前奋进时有一种指示。这是罗素的贡献。\n（原编者附注）《北京大学日刊》刊载此文时，在文后有记者吴康的一段按，云：“杜威先生去国来京，行满一载。本校以先生耆年硕学，远离斯土，实属千载一时的机会。特电商纽约哥伦比亚大学（因先生为该校教授的故），请留本校再任哲学教授一年。旋得复电，已蒙允许。兹闻本校决议明年请先生任哲学讲座，专授哲学。则欲聆先生的伟论者，幸毋交臂而失之。”",
+                "target_text": "总结起来，三个哲学家都各有贡献。詹姆士主张靠得住的将来，是活动的，可以伸缩的，由我们自由创造的。故他的主义是根本的自由主义，各人都可以自由创造一个将来的世界。这是詹姆士的贡献。柏格森的直觉，就是对于自己创造的将来有一种新的感觉，这个感觉，决不是推理计算可以得到，而在我们有一种信仰，往前奋进。这是柏格森的贡献。罗素主张广大的、普通的、不偏于个人的知识，补救直觉的不足，使人类往前奋进时有一种指示。这是罗素的贡献。\n（原编者附注）《北京大学日刊》刊载此文时，在文后有记者吴康的一段按，云：“杜威先生去国来京，行满一载。本校以先生耆年硕学，远离斯土，实属千载一时之机会。特电商纽约哥伦比亚大学（因先生为该校教授之故），请留本校再任哲学教授一年。旋得复电，已蒙允许。兹闻本校决议明年请先生任哲学讲座，专授哲学。则欲聆先生之伟论者，幸毋交臂而失之也。”",
+                "source_segment_id": "seg_103d36cf3f5c403fa0889680dd0133ac"
+              },
+              {
+                "exemplar_id": "ex_f4933f271c8446968c75fcd3e35c22ef",
+                "id": "ex_f4933f271c8446968c75fcd3e35c22ef",
+                "score": 0.9838,
+                "lexical_score": 0.9838,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "三 现代教育的趋势",
+                "chapter": "一、教育的天然基础",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "大家都知道教育的范围很大，不单限于学校教育。小儿生下地来，自吃乳的时候就受他母亲的种种教育，可见人生在世，天然的本能没有一天不和社会的环境相接触的，这都是广义的教育。我此刻且不讲这种广义的教育，先讲学校的教育。学校是什么呢？学校是一种社会的制度，社会把一切过去的、现在的、将来的种种计划工具，集聚在这个机关的中，拿这些东西训练学生，使他本能的活动，变向一条路上去，和当时社会生活的精神相合，，这就是学校的定义。再简单说一句，学校就是缩小的集中的社会，把过去、现在、未来的所有计划工具，拿来教社会的幼小分子，叫他们为现在和将来社会的用。学校不但是雏形的社会，并且是模范的社会，后来社会改良都要完全靠着他。\n我本不愿意劈头就正式说明个人的教育主张。不过为简单起见，所以开口就说了。注重个人本能，本是教育的新趋势。我所以再三解说，第一要想大家明白教育一方面是拿不学而知不教而能的本能做主体，一方面是以适应社会的需要做目的的。\n这样抽象的讲法，恐怕有点不容易明白，现在且抽出小孩子学说话的一件事来，做具体的说明。我们都知道学习语言是很不容易的事，但是小孩子学讲话，居然能在很短的时间，收得很大的效果。这都是本能作用。人类天然有和别人交际的天性，有能讲话的本能，小孩子乱叫乱喊，都是天然的趋向。据心理学家的研究，当小孩子一岁半的时候，所发的音，连世界上所有的音都有了，这就是教育的基础。没有这种基础，就没有教育可言。但是一方面又有社会的需要，我们学说话是要使人懂得我的话，又要使我懂得别人的话。小孩子学话，最初有家庭间的要求，其次有社会的需要，不能不通达彼此的意思。因为有这种需要，所以小孩子不知不觉的就能说话了。但是这种社会的需要同时又能限制学话的趋向。我要人懂得我说的话，就不能不依社会上通用的规矩。在北京的人不能不依北京的发音。社会已经定了“茶”的名，我就不能叫他做“酒”，社会通用的文法是“人吃茶”，我就不能说“茶吃人”。小孩子天然的本能，受了这种限制，自然渐渐的归到一个方向去，学成一种适用的话。由此足证二者交相为用。无论何种教育能力，假使受教的没有天然的本能，那么就要教也无从教起，然无论他有多大的天然的本能，假使没有社会的需要，那么就要学也无从学起。由此更足以证明前说的教育上的三义：社交和参预事情，就是小孩子要学话的需要；使他成一个能应答的人物，就是他的目的；在他那个社会里的单字、成语、语气、文法等，就是他的材料。\n小孩子在很短的时间内能学很多很难的语言，这件事如果研究起来，可以得三种教训：\n（一）小孩子天然有说话的趋向，家庭利用他教他说话，渐渐的就能说能懂。到了学校，用了许多工夫，反不能收这样的效果，这是什么原故呢？可不是因为一是利用他的本能，一是压制他的本能，所以一方面收效很大，一方面收效很小吗？我们办教育还是应该指导利用他的本能呢？还是摧残压制他的本能呢？",
+                "target_text": "大家都知道教育的范围很大，不单限于学校教育。小儿生下地来，自吃乳的时候就受他母亲的种种教育，可见人生在世，天然的本能没有一天不和社会的环境相接触的，这都是广义的教育。我此刻且不讲这种广义的教育，先讲学校的教育。学校是什么呢？学校是一种社会的制度，社会把一切过去的、现在的、将来的种种计划工具，集聚在这个机关之中，拿这些东西训练学生，使他本能的活动，变向一条路上去，和当时社会生活的精神相合，——这就是学校的定义。再简单说一句，学校就是缩小的集中的社会，把过去、现在、未来的所有计划工具，拿来教社会的幼小分子，叫他们为现在和将来社会之用。学校不但是雏形的社会，并且是模范的社会，后来社会改良都要完全靠着他。\n我本不愿意劈头就正式说明个人的教育主张。不过为简单起见，所以开口就说了。注重个人本能，本是教育的新趋势。我所以再三解说，第一要想大家明白教育一方面是拿不学而知不教而能的本能做主体，一方面是以适应社会的需要做目的的。\n这样抽象的讲法，恐怕有点不容易明白，现在且抽出小孩子学说话的一件事来，做具体的说明。我们都知道学习语言是很不容易的事，然而小孩子学讲话，居然能在很短的时间，收得很大的效果。这都是本能作用。人类天然有和别人交际的天性，有能讲话的本能，小孩子乱叫乱喊，都是天然的趋向。据心理学家的研究，当小孩子一岁半的时候，所发的音，连世界上所有的音都有了，这就是教育的基础。没有这种基础，就没有教育可言。然而一方面又有社会的需要，我们学说话是要使人懂得我的话，又要使我懂得别人的话。小孩子学话，最初有家庭间的要求，其次有社会的需要，不能不通达彼此的意思。因为有这种需要，所以小孩子不知不觉的就能说话了。但是这种社会的需要同时又能限制学话的趋向。我要人懂得我说的话，就不能不依社会上通用的规矩。在北京的人不能不依北京的发音。社会已经定了“茶”的名，我就不能叫他做“酒”，社会通用的文法是“人吃茶”，我就不能说“茶吃人”。小孩子天然的本能，受了这种限制，自然渐渐的归到一个方向去，学成一种适用的话。由此足证二者交相为用。无论何种教育能力，假使受教的没有天然的本能，那么就要教也无从教起，然无论他有多大的天然的本能，假使没有社会的需要，那么就要学也无从学起。由此更足以证明前说的教育上的三义：社交和参预事情，就是小孩子要学话的需要；使他成一个能应答的人物，就是他的目的；在他那个社会里的单字、成语、语气、文法等，就是他的材料。\n小孩子在很短的时间内能学很多很难的语言，这件事若要研究起来，可以得三种教训：\n（一）小孩子天然有说话的趋向，家庭利用他教他说话，渐渐的就能说能懂。到了学校，用了许多工夫，反不能收这样的效果，这是什么原故呢？可不是因为一是利用他的本能，一是压制他的本能，所以一方面收效很大，一方面收效很小吗？我们办教育还是应该指导利用他的本能呢？还是摧残压制他的本能呢？",
+                "source_segment_id": "seg_f027e3b80d5e4f1ca7b9fe74df64679d"
+              },
+              {
+                "exemplar_id": "ex_2334e23dea014f03834d839b6e7d67b0",
+                "id": "ex_2334e23dea014f03834d839b6e7d67b0",
+                "score": 0.97277,
+                "lexical_score": 0.97277,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "一 教育哲学",
+                "chapter": "十六",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我布置这个十六次讲演的时候，不知不觉中有一个意思常常在脑子背后。我到中国是五月初一，正与中国学生运动同时，所以脑子背后时时有一个学生运动的影子。讲演中虽然不是处处说到，但倒处处想到。学生运动可以表示一种新觉悟：就是学校教育是社会的，他的贡献不但对于本地，对于小群；还要对于大群，对于国家。运动初起时未必有此观念，但进行之后，不知不觉中倒有此趋向。大半年来，言论上似乎有点觉悟。从前已经辜负了，此后对于社会、国家，想不会再有十分隔离的了。这好像是学生运动的意义。\n这个运动的起来，稍为有点观察的人，都可以看出几点短处：\n（一）偶然的。因为原于意外的事的发生。\n（二）感情的。因为实在愤激了，忍不住了，遂起来的。\n（三）消极的。因为是阻挡禁止一件事体，不让他做去。\n这三种短处，即无论如何热心的人也应该承认的。但是进行以后，渐渐有意识的觉悟，知道教育有社会的责任和社会的作用。我希望这个趋向逐渐前进，不枉费于缺陷：从偶然的归到根本的永久的事业上去；从感情的归到知识的思想的事业上去；从消极的归到积极的建设的事业上去。\n我们这样讲，并不说感情可以不要。感情是要的，但须受思想的支配，用到基本的问题上去，不要把感情、能力用在偶然的、消极的事故上，白白糟蹋。这才是有意识的运动，才可以把中国逐渐革新。西洋有句话：“罗马不是一天造成的。”所以问题是很复杂。语言文字普及教育，使人人受其益处。经济方面更复杂了，要有计划发展天然富源，免致贫富不均，闹出阶级战争的惨状，蹈欧、美的覆辙。这全赖诸君受高等教育的去做有恒的事业才是。\n[记者附注]杜威先生这个讲演，是北京大学、教育部、尚志学会、新学会四个团体公请的。今天是讲演的末了一次，所以四团体代表公推梁伯强先生致辞感谢，并再请北京大学代表胡适的先生翻译。辞毕以后，杜威先生答说：“我因为恐怕略有误解的地方，所以再加一句：我所讲的，并不完全根据于西方的成效，有许多也根据于西方的失败的；因为西方已经失败，已经上当，所以希望中国人将来也许可以免除这个弊病；现在乘此新造教育制度的机会，中国如果能避免西洋失败的弊病，将来成效一定比西洋为大，我可以断言的。”",
+                "target_text": "我布置这个十六次讲演的时候，不知不觉中有一个意思常常在脑子背后。我到中国是五月初一，正与中国学生运动同时，所以脑子背后时时有一个学生运动的影子。讲演中虽然不是处处说到，但却处处想到。学生运动可以表示一种新觉悟：就是学校教育是社会的，他的贡献不但对于本地，对于小群；还要对于大群，对于国家。运动初起时未必有此观念，但进行之后，不知不觉中却有此趋向。大半年来，言论上似乎有点觉悟。从前已经辜负了，此后对于社会、国家，想不会再有十分隔离的了。这好像是学生运动的意义。\n这个运动的起来，稍为有点观察的人，都可以看出几点短处：\n（一）偶然的。因为原于意外之事的发生。\n（二）感情的。因为实在愤激了，忍不住了，遂起来的。\n（三）消极的。因为是阻挡禁止一件事体，不让他做去。\n这三种短处，即无论如何热心的人也应该承认的。但是进行以后，渐渐有意识的觉悟，知道教育有社会的责任和社会的作用。我希望这个趋向逐渐前进，不枉费于缺陷：从偶然的归到根本的永久的事业上去；从感情的归到知识的思想的事业上去；从消极的归到积极的建设的事业上去。\n我们这样讲，并不说感情可以不要。感情是要的，但须受思想的支配，用到基本的问题上去，不要把感情、能力用在偶然的、消极的事故上，白白糟蹋。这才是有意识的运动，才可以把中国逐渐革新。西洋有句话：“罗马不是一天造成的。”所以问题是很复杂。语言文字普及教育，使人人受其益处。经济方面更复杂了，要有计划发展天然富源，免致贫富不均，闹出阶级战争的惨状，蹈欧、美的覆辙。这全赖诸君受高等教育的去做有恒的事业才是。\n[记者附注]杜威先生这个讲演，是北京大学、教育部、尚志学会、新学会四个团体公请的。今天是讲演的末了一次，所以四团体代表公推梁伯强先生致辞感谢，并再请北京大学代表胡适之先生翻译。辞毕以后，杜威先生答说：“我因为恐怕略有误解的地方，所以再加一句：我所讲的，并不完全根据于西方的成效，有许多也根据于西方的失败的；因为西方已经失败，已经上当，所以希望中国人将来也许可以免除这个弊病；现在乘此新造教育制度的机会，中国倘能避免西洋失败的弊病，将来成效一定比西洋为大，我可以断言的。”",
+                "source_segment_id": "seg_4325071c676a4dff93144714e50ae3d0"
+              },
+              {
+                "exemplar_id": "ex_6f7a0a82e5b34ec29cb7b765b55fe901",
+                "id": "ex_6f7a0a82e5b34ec29cb7b765b55fe901",
+                "score": 0.88229,
+                "lexical_score": 0.88229,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "第二集 《短篇小说》",
+                "chapter": "三 戒 酒 [11]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "美国短篇小说大家博德（William Sydney Porter），笔名“哦亨利“（O.Henry），生于1862年，死于1910年。他的短篇全集凡12册，此篇原名为The Rabaiyat of a Scotch High Ball，载在全集中的The Trimmed Lamp一册内。哦亨利最爱用一地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，就难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。我译此篇的志愿起于1919年2月，只译了其中的莪默的第二首诗，后收在《尝试集》中，题为《希望》。一搁笔就直到今日，10年的心愿于今方了，总算一件快心的事。\n我译小说，只希望能达意。直译可达，使用直译；直译不易懂，使婉转曲折以求达意。有时原文的语句本不关重要，而译了反更费解的，我就删去不译。此篇也删去了几句。\n巴伯·白璧德戒了酒了。\n大凡一个人清醒时如果肯承认他曾经醉过，这个人总算还有救。但是，如果一个人对你说：“我昨晚上大醉了，舒服的很。”这个人是不可救的了。你得替他祷告上帝，还得在他咖啡杯里添点威士忌酒。\n有一天傍晚，白璧德从事务所回家，路上他踱进一家他最喜欢的酒店。向来他在这里总碰得着生意场中的三四个熟人，喝几杯“高球” [12] ，闲谈几个故事，然后赶回家吃晚饭，稍晚一点，但满身感觉舒服爽快。\n这一天，他刚走进酒店，听见里面有人说：“白璧德昨晚在这儿喝够了，涨的像只清炖猫头鹰。”\n白璧德走到柜台前，抬头望见镜子里他的脸像白粉那样白。这是他第一次听见真话。向来别人总是哄着他；他自己也哄着自己。原来他已成了一个醉鬼，他自己还不知道。平日他只以为不过是偶尔高兴；到今日才知道是实实在在的贪杯烂醉。什么高谈阔论，原来是酒醉糊涂；什么诙谐风趣，原来是酒鬼装腔做戏。\n但是，再不干了！\n白璧德对掌柜的说：“一杯色尔曹泉水。”\n那班酒友都等着他加入他们一块喝酒的，听了这话，大家都愣住了。\n一个人问说：“巴伯，戒了吗？”他说话时带着几分拘束，向来在“高球”杯边不曾见过的。\n白璧德答说：“是的。”\n那班酒友的中，一个人继续说他不曾说完的笑话；柜上的人收了一个二角五的银币，找出一角五分钱来，可不带着向来欢迎主顾的笑脸。白璧德走了出去。\n白璧德有一个家，家中有他的夫人。这另是一个故事。这个故事起于沙里文县，在那高山里，许多河流发源于此，许多烦恼也发源于此。那一年的七月里，吉丝姑娘在山中旅馆里过夏，巴伯刚从大学毕业出来，有一天遇着吉丝，到九月里他们就结婚了。\n这个故事多么干脆！就像精炼的丸药，一口水就吞下去了。\n但是那忘不了的七月呵！说书的人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想吧。",
+                "target_text": "美国短篇小说大家博德（William Sydney Porter），笔名“哦亨利“（O.Henry），生于1862年，死于1910年。他的短篇全集凡12册，此篇原名为The Rabaiyat of a Scotch High Ball，载在全集中的The Trimmed Lamp一册内。哦亨利最爱用一地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，便难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。我译此篇的志愿起于1919年2月，只译了其中的莪默的第二首诗，后收在《尝试集》中，题为《希望》。一搁笔便直到今日，10年的心愿于今方了，总算一件快心的事。\n我译小说，只希望能达意。直译可达，使用直译；直译不易懂，使婉转曲折以求达意。有时原文的语句本不关重要，而译了反更费解的，我便删去不译。此篇也删去了几句。\n巴伯·白璧德戒了酒了。\n大凡一个人清醒时若不肯承认他曾经醉过，这个人总算还有救。但是，如果一个人对你说：“我昨晚上大醉了，舒服的很。”这个人是不可救的了。你得替他祷告上帝，还得在他咖啡杯里添点威士忌酒。\n有一天傍晚，白璧德从事务所回家，路上他踱进一家他最喜欢的酒店。向来他在这里总碰得着生意场中的三四个熟人，喝几杯“高球” [12] ，闲谈几个故事，然后赶回家吃晚饭——稍晚一点，但满身感觉舒服爽快。\n这一天，他刚走进酒店，听见里面有人说：“白璧德昨晚在这儿喝够了，涨的像只清炖猫头鹰。”\n白璧德走到柜台前，抬头望见镜子里他的脸像白粉那样白。这是他第一次听见真话。向来别人总是哄着他；他自己也哄着自己。原来他已成了一个醉鬼，他自己还不知道。平日他只以为不过是偶尔高兴；到今日才知道是实实在在的贪杯烂醉。什么高谈阔论，原来是酒醉糊涂；什么诙谐风趣，原来是酒鬼装腔做戏。\n但是，再不干了！\n白璧德对掌柜的说：“一杯色尔曹泉水。”\n那班酒友都等着他加入他们一块喝酒的，听了这话，大家都愣住了。\n一个人问道：“巴伯，戒了吗？”他说话时带着几分拘束，向来在“高球”杯边不曾见过的。\n白璧德答道：“是的。”\n那班酒友之中，一个人继续说他不曾说完的笑话；柜上的人收了一个二角五的银币，找出一角五分钱来，可不带着向来欢迎主顾的笑脸。白璧德走了出去。\n白璧德有一个家，家中有他的夫人。这另是一个故事。这个故事起于沙里文县，在那高山里，许多河流发源于此，许多烦恼也发源于此。那一年的七月里，吉丝姑娘在山中旅馆里过夏，巴伯刚从大学毕业出来，有一天遇着吉丝——到九月里他们便结婚了。\n这个故事多么干脆！就像精炼的丸药，一口水便吞下去了。\n但是那忘不了的七月呵！说书的人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想罢。",
+                "source_segment_id": "seg_f9c75456cfbc403cbcaeb46ac2429425"
+              },
+              {
+                "exemplar_id": "ex_2063a12974b549f8bd44fc609ac5d35b",
+                "id": "ex_2063a12974b549f8bd44fc609ac5d35b",
+                "score": 0.75124,
+                "lexical_score": 0.75124,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "一 教育哲学",
+                "chapter": "十一",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "今天继续讲演科学在教育上的用处。上次是科学方法的重要，今天是科学内容或材料在教育上的关系。\n在今天要讲的本论以先，先讲一段绪论。这就是欧洲教育史上三百余年来有一种很剧烈的争论，一方主张以语言、文字、文学、历史等人文的学问为主要教育，一方则主张以自然科学为主要教育。文艺复兴之后，知文学、历史等学科的重要，故想保存在学校的内，占其重要部分，而反对自然科学的侵入。此种争论至现在还时有所闻。\n在这长期争论的当中，两方各有见解，各有主张。文字、语言一方面的人，其理由以为这些文字、语言、历史、文学、哲学等学科，都是关于“人”的，关于人事的，故称他为“人文的学问”；科学中的酸、气、力、质、昆虫，与人有什么关系，当然是不重要。语言、文字等人文的学问，因与人事有关系，故价值最高，其美感一方面可以养成高尚的态度、行为、仪表和气概，其价值那里是讲力、质、昆虫等自然科学所能及的呢。\n他们以为文学所代表的，是人类最高的理想和希望，所记载的都是道德教训、嘉言懿行，能使读者鼓舞奋发，所以是最高文化的结晶。历史也是这样，所载都是兴亡的大道，看了也使人鼓舞奋发，所以都有价值。科学所代表的都是比人低，都是人以下的昆虫、下等动物、花木、矿物、结晶、元子、分子，决没有文学、历史那样高的价值。\n这种学者，对于自然科学，至多也不过承认他在实用上的价值，以为衣、食、住或可因此增加进步，但实用只是物质方面的，与精神毫无关系，即使有点关系，也不过训练心思知识。如算学，是一种心思的体操，能使心思格外正确。但这还不重要，到底不能及精神上、道德上的“人文的学问”的重要。\n在那一方面主张注重科学的，以为科学是真理，所知的都是实在，是真际，不是玄想。我们如能研求实在和真际，自然是最高的道德目的。人文的学问，不过是人造的、不自然的、假设的、凭人玄想的结果，未必能靠得住。所以自道德上讲，科学的训练自比文学的训练高得多。\n不但这样，文字教育的结果，使人但知注重形式虚文，成为重名轻实的习惯。语言、文字，本是代表事实的符号，文字教育倒使人忘其所代表的事实，养成虚伪的结果。科学可以使他们回到真的面目。还有文学，虽也有许多好的意思，但倒有许多坏的意思，与他互相矛盾，其间没有标准，也没有公正人为他审定。科学是大家公认的，决没有矛盾的地方。即此一层，科学又是比文学高了。\n我今天提到这历史上的长期争论，并不是也要加入，帮助那一边。不过这很可以代表引起我们研究哲学上的一个问题，到底人与自然有什么关系。刚才讲的两派，彼此互相辩论、攻击，都是代表错误的哲学。他们以为科学有人的科学，有自然的科学，把人与自然分为各各独立的东西。而教育哲学的问题，是怎样可以使学生懂得人与自然不是隔断的、绝不相容的，而是彼此互相依靠、互相联贯的。",
+                "target_text": "今天继续讲演科学在教育上的用处。上次是科学方法的重要，今天是科学内容或材料在教育上的关系。\n在今天要讲的本论以先，先讲一段绪论。这就是欧洲教育史上三百余年来有一种很剧烈的争论，一方主张以语言、文字、文学、历史等人文的学问为主要教育，一方则主张以自然科学为主要教育。文艺复兴之后，知文学、历史等学科的重要，故想保存在学校之内，占其重要部分，而反对自然科学的侵入。此种争论至现在还时有所闻。\n在这长期争论的当中，两方各有见解，各有主张。文字、语言一方面的人，其理由以为这些文字、语言、历史、文学、哲学等学科，都是关于“人”的，关于人事的，故称他为“人文的学问”；科学中的酸、气、力、质、昆虫，与人有什么关系，当然是不重要。语言、文字等人文的学问，因与人事有关系，故价值最高，其美感一方面可以养成高尚的态度、行为、仪表和气概，其价值那里是讲力、质、昆虫等自然科学所能及的呢。\n他们以为文学所代表的，是人类最高的理想和希望，所记载的都是道德教训、嘉言懿行，能使读者鼓舞奋发，所以是最高文化的结晶。历史也是如此，所载都是兴亡之大道，看了也使人鼓舞奋发，所以都有价值。科学所代表的都是比人低，都是人以下的昆虫、下等动物、花木、矿物、结晶、元子、分子，决没有文学、历史那样高的价值。\n这种学者，对于自然科学，至多也不过承认他在实用上的价值，以为衣、食、住或可因此增加进步，但实用只是物质方面的，与精神毫无关系，即使有点关系，也不过训练心思知识。如算学，是一种心思的体操，能使心思格外正确。但这还不重要，究竟不能及精神上、道德上的“人文的学问”的重要。\n在那一方面主张注重科学的，以为科学是真理，所知的都是实在，是真际，不是玄想。我们如能研求实在和真际，自然是最高的道德目的。人文的学问，不过是人造的、不自然的、假设的、凭人玄想的结果，未必能靠得住。所以自道德上讲，科学的训练自比文学的训练高得多。\n不但如此，文字教育的结果，使人但知注重形式虚文，成为重名轻实的习惯。语言、文字，本是代表事实的符号，文字教育却使人忘其所代表的事实，养成虚伪的结果。科学可以使他们回到真的面目。还有文学，虽也有许多好的意思，但却有许多坏的意思，与他互相矛盾，其间没有标准，也没有公正人为他审定。科学是大家公认的，决没有矛盾的地方。即此一层，科学又是比文学高了。\n我今天提到这历史上的长期争论，并不是也要加入，帮助那一边。不过这很可以代表引起我们研究哲学上的一个问题，究竟人与自然有什么关系。刚才讲的两派，彼此互相辩论、攻击，都是代表错误的哲学。他们以为科学有人的科学，有自然的科学，把人与自然分为各各独立的东西。而教育哲学的问题，是怎样可以使学生懂得人与自然不是隔断的、绝不相容的，而是彼此互相依靠、互相联贯的。",
+                "source_segment_id": "seg_b56cc481953042689c88f14e55fe38c7"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [],
+            "scenes": [
+              "叙述"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "case_06510eaf2ac4435b8a2a93f2ae5435e6",
+      "case_index": 6,
+      "input_text": "背我而高飞者，不知我即其高飞的翼。",
+      "reference_text": "背我而高飞者，不知我即其高飞之翼也。",
+      "source_locator": {
+        "work": "大梵天",
+        "chapter": "三",
+        "page": "1",
+        "segment_id": "seg_8d28397447204dc8aa87d4467c3c3231",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_2d04d37b9be1487aad1f3b78425bc1f5",
+          "arm": "plain",
+          "text": "背我而高飞者，不知我即其高飞的翼。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 17,
+              "cjk_char_count": 15,
+              "sentence_count": 1,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 266.67,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 133.33,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 312.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 250.0,
+              "four_char_per_1000": 187.5,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8571,
+              "recall": 0.8,
+              "f1": 0.8276
+            },
+            "marker_cosine_to_reference": 0.6708,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "第二集 《短篇小说》 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 1,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 84.49,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_89a69ad4ab054000a66b1f2233ba7833",
+          "arm": "bare",
+          "text": "背我而高飞者，不知我即其高飞的翼。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 17,
+              "cjk_char_count": 15,
+              "sentence_count": 1,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 266.67,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 133.33,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 312.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 250.0,
+              "four_char_per_1000": 187.5,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8571,
+              "recall": 0.8,
+              "f1": 0.8276
+            },
+            "marker_cosine_to_reference": 0.6708,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "第二集 《短篇小说》 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 1,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 84.49,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_ad4bb482d68c473c8c436b6f1611f7d9",
+          "arm": "generic",
+          "text": "背我而高飞者，不知我即其高飞的翼。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 17,
+              "cjk_char_count": 15,
+              "sentence_count": 1,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 266.67,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 133.33,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 312.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 250.0,
+              "four_char_per_1000": 187.5,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8571,
+              "recall": 0.8,
+              "f1": 0.8276
+            },
+            "marker_cosine_to_reference": 0.6708,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "第二集 《短篇小说》 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 1,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 84.49,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-hushi-generic-academic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_62b88931ab8f4a998ba218c7b93609b2",
+          "arm": "pack",
+          "text": "背我而高飞者，不知我即其高飞的翼。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 17,
+              "cjk_char_count": 15,
+              "sentence_count": 1,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 266.67,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 133.33,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 18,
+              "cjk_char_count": 16,
+              "sentence_count": 1,
+              "mean_sentence_length": 16.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 312.5,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 250.0,
+              "four_char_per_1000": 187.5,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8571,
+              "recall": 0.8,
+              "f1": 0.8276
+            },
+            "marker_cosine_to_reference": 0.6708,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "第二集 《短篇小说》 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 1,
+              "non_lexical_rules": 6,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 84.49,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_f9b946c173854b7ba868c639c1dbbebe",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-001",
+            "R-ALIGN-002",
+            "R-ALIGN-003",
+            "R-ALIGN-007",
+            "R-ALIGN-008",
+            "R-ALIGN-009"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_ea53b799da204a78b390ec4c633b712e",
+            "ex_2334e23dea014f03834d839b6e7d67b0",
+            "ex_2063a12974b549f8bd44fc609ac5d35b",
+            "ex_aa926d22fe19407ab1b7f1553a7368e0",
+            "ex_d5f55dc38ddf4f1fa91337c5f0cf0c0a"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：动作。",
+                "positive_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里之内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "modern_example": "安放停当了，走进来时，一身淋的透湿，满脸的不相信。他说：“这屋子周围十里的内没有一个人，只有他这个浑小子，他自己也知道。” 但我们多数人的意见是不",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 19,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“这样”→“如此”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“这样”按目标语料习惯重组为“如此”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“这样”；常见场景：动作。",
+                "positive_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]如此，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "modern_example": "如何？影响人类的道德如何？影响一切的美术、历史、实业、宗教如何？必[须]这样，方可以求到新知识、新学问。 今日社会上有一种历史的观念，以为文化是不会",
+                "source": "四 学问的新问题 四 学问的新问题 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 12,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，便难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "modern_example": "地的土话和一时的习语。土话是跟着地方变的，习语是跟着时代变的，时变境迁，就难懂得。字典又多不载这种土话熟语。故外国人读他的作品往往感觉很大的困难。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 11,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-007",
+                "name": "表达转换：“吧”→“罢”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“吧”按目标语料习惯重组为“罢”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“吧”；常见场景：动作。",
+                "positive_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想罢。",
+                "modern_example": "人一枝拙笔，描摹不出那种神仙生活，只好用一个惊叹符号（！），让你们去猜想吧。",
+                "source": "第二集 《短篇小说》 三 戒 酒 [11] p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": false,
+                "score": 2.24
+              },
+              {
+                "rule_code": "R-ALIGN-008",
+                "name": "表达转换：“如果”→“倘”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“倘”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+                "positive_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙倘要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "modern_example": "他人，所以有赖于教育；死去的时候，把生前的一切经验和知识都丢了，后世子孙如果要再去从头研究，岂非太不经济，甚至文化或可因此断绝，所以因为人类有死的一",
+                "source": "一 教育哲学 一 p.1",
+                "confidence": 0.82,
+                "support_count": 5,
+                "scene_match": false,
+                "score": 2.24
+              },
+              {
+                "rule_code": "R-ALIGN-009",
+                "name": "衔接/语气增补：“道”",
+                "trigger_scene": "动作",
+                "action": "可按目标语句节奏增加“道”等衔接或语气成分；不得新增人物、评价、典故或情节。",
+                "input_features": "需要补足句读、语气或衔接的动作场景。",
+                "positive_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说道：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "modern_example": "上。 法官先生第一个回复原状，他正要开口说一番大大的恭维的话。她只正色说：“对不起，哪一位给我拾起那支头发针。”五六只手都伸下去，发针捡起了，还",
+                "source": "第二集 《短篇小说》 一 米格儿 [1] p.1",
+                "confidence": 0.82,
+                "support_count": 4,
+                "scene_match": false,
+                "score": 2.04
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_ea53b799da204a78b390ec4c633b712e",
+                "id": "ex_ea53b799da204a78b390ec4c633b712e",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [],
+                "backend": "local_lexical_v1",
+                "work_title": "一 教育哲学",
+                "chapter": "三",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "最后举一个例，五月里我初到南京的时候，南京高等师范的附属幼稚园正在养蚕。他们从选择蚕子和保存蚕子做起，渐渐用桑叶饲养，让他作茧；待我到时，已是在抽丝的时候了。这种层次渐进的训练，如果抽象的看来，不过很有趣味，其实在知识上有极大的价值。小孩子从蚕子看起，进而幼虫，再进而作茧，变为飞蛾，几个礼拜以内看出生物的全套变迁，一定能得到许多生物学上的知识。再讲实业方面，从选择蚕子入手，一直到丝的价值，绸的好坏，都可以使儿童知道。蚕丝为中国南方出产大宗，儿童从这里得到这许多顺序渐进的知识，都可在社会应用。这种灌输知识的价值还不大吗？",
+                "target_text": "最后举一个例，五月里我初到南京的时候，南京高等师范的附属幼稚园正在养蚕。他们从选择蚕子和保存蚕子做起，渐渐用桑叶饲养，让他作茧；待我到时，已是在抽丝的时候了。这种层次渐进的训练，倘抽象的看来，不过很有趣味罢了，其实在知识上有极大的价值。小孩子从蚕子看起，进而幼虫，再进而作茧，变为飞蛾，几个礼拜以内看出生物的全套变迁，一定能得到许多生物学上的知识。再讲实业方面，从选择蚕子入手，一直到丝的价值，绸的好坏，都可以使儿童知道。蚕丝为中国南方出产大宗，儿童从这里得到这许多顺序渐进的知识，都可在社会应用。这种灌输知识的价值还不大吗？",
+                "source_segment_id": "seg_c0fcff32d56743b591ef3212e6c49c86"
+              },
+              {
+                "exemplar_id": "ex_2334e23dea014f03834d839b6e7d67b0",
+                "id": "ex_2334e23dea014f03834d839b6e7d67b0",
+                "score": 0.97007,
+                "lexical_score": 0.97007,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "不知"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "一 教育哲学",
+                "chapter": "十六",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我布置这个十六次讲演的时候，不知不觉中有一个意思常常在脑子背后。我到中国是五月初一，正与中国学生运动同时，所以脑子背后时时有一个学生运动的影子。讲演中虽然不是处处说到，但倒处处想到。学生运动可以表示一种新觉悟：就是学校教育是社会的，他的贡献不但对于本地，对于小群；还要对于大群，对于国家。运动初起时未必有此观念，但进行之后，不知不觉中倒有此趋向。大半年来，言论上似乎有点觉悟。从前已经辜负了，此后对于社会、国家，想不会再有十分隔离的了。这好像是学生运动的意义。\n这个运动的起来，稍为有点观察的人，都可以看出几点短处：\n（一）偶然的。因为原于意外的事的发生。\n（二）感情的。因为实在愤激了，忍不住了，遂起来的。\n（三）消极的。因为是阻挡禁止一件事体，不让他做去。\n这三种短处，即无论如何热心的人也应该承认的。但是进行以后，渐渐有意识的觉悟，知道教育有社会的责任和社会的作用。我希望这个趋向逐渐前进，不枉费于缺陷：从偶然的归到根本的永久的事业上去；从感情的归到知识的思想的事业上去；从消极的归到积极的建设的事业上去。\n我们这样讲，并不说感情可以不要。感情是要的，但须受思想的支配，用到基本的问题上去，不要把感情、能力用在偶然的、消极的事故上，白白糟蹋。这才是有意识的运动，才可以把中国逐渐革新。西洋有句话：“罗马不是一天造成的。”所以问题是很复杂。语言文字普及教育，使人人受其益处。经济方面更复杂了，要有计划发展天然富源，免致贫富不均，闹出阶级战争的惨状，蹈欧、美的覆辙。这全赖诸君受高等教育的去做有恒的事业才是。\n[记者附注]杜威先生这个讲演，是北京大学、教育部、尚志学会、新学会四个团体公请的。今天是讲演的末了一次，所以四团体代表公推梁伯强先生致辞感谢，并再请北京大学代表胡适的先生翻译。辞毕以后，杜威先生答说：“我因为恐怕略有误解的地方，所以再加一句：我所讲的，并不完全根据于西方的成效，有许多也根据于西方的失败的；因为西方已经失败，已经上当，所以希望中国人将来也许可以免除这个弊病；现在乘此新造教育制度的机会，中国如果能避免西洋失败的弊病，将来成效一定比西洋为大，我可以断言的。”",
+                "target_text": "我布置这个十六次讲演的时候，不知不觉中有一个意思常常在脑子背后。我到中国是五月初一，正与中国学生运动同时，所以脑子背后时时有一个学生运动的影子。讲演中虽然不是处处说到，但却处处想到。学生运动可以表示一种新觉悟：就是学校教育是社会的，他的贡献不但对于本地，对于小群；还要对于大群，对于国家。运动初起时未必有此观念，但进行之后，不知不觉中却有此趋向。大半年来，言论上似乎有点觉悟。从前已经辜负了，此后对于社会、国家，想不会再有十分隔离的了。这好像是学生运动的意义。\n这个运动的起来，稍为有点观察的人，都可以看出几点短处：\n（一）偶然的。因为原于意外之事的发生。\n（二）感情的。因为实在愤激了，忍不住了，遂起来的。\n（三）消极的。因为是阻挡禁止一件事体，不让他做去。\n这三种短处，即无论如何热心的人也应该承认的。但是进行以后，渐渐有意识的觉悟，知道教育有社会的责任和社会的作用。我希望这个趋向逐渐前进，不枉费于缺陷：从偶然的归到根本的永久的事业上去；从感情的归到知识的思想的事业上去；从消极的归到积极的建设的事业上去。\n我们这样讲，并不说感情可以不要。感情是要的，但须受思想的支配，用到基本的问题上去，不要把感情、能力用在偶然的、消极的事故上，白白糟蹋。这才是有意识的运动，才可以把中国逐渐革新。西洋有句话：“罗马不是一天造成的。”所以问题是很复杂。语言文字普及教育，使人人受其益处。经济方面更复杂了，要有计划发展天然富源，免致贫富不均，闹出阶级战争的惨状，蹈欧、美的覆辙。这全赖诸君受高等教育的去做有恒的事业才是。\n[记者附注]杜威先生这个讲演，是北京大学、教育部、尚志学会、新学会四个团体公请的。今天是讲演的末了一次，所以四团体代表公推梁伯强先生致辞感谢，并再请北京大学代表胡适之先生翻译。辞毕以后，杜威先生答说：“我因为恐怕略有误解的地方，所以再加一句：我所讲的，并不完全根据于西方的成效，有许多也根据于西方的失败的；因为西方已经失败，已经上当，所以希望中国人将来也许可以免除这个弊病；现在乘此新造教育制度的机会，中国倘能避免西洋失败的弊病，将来成效一定比西洋为大，我可以断言的。”",
+                "source_segment_id": "seg_4325071c676a4dff93144714e50ae3d0"
+              },
+              {
+                "exemplar_id": "ex_2063a12974b549f8bd44fc609ac5d35b",
+                "id": "ex_2063a12974b549f8bd44fc609ac5d35b",
+                "score": 0.88241,
+                "lexical_score": 0.88241,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "一 教育哲学",
+                "chapter": "十一",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "今天继续讲演科学在教育上的用处。上次是科学方法的重要，今天是科学内容或材料在教育上的关系。\n在今天要讲的本论以先，先讲一段绪论。这就是欧洲教育史上三百余年来有一种很剧烈的争论，一方主张以语言、文字、文学、历史等人文的学问为主要教育，一方则主张以自然科学为主要教育。文艺复兴之后，知文学、历史等学科的重要，故想保存在学校的内，占其重要部分，而反对自然科学的侵入。此种争论至现在还时有所闻。\n在这长期争论的当中，两方各有见解，各有主张。文字、语言一方面的人，其理由以为这些文字、语言、历史、文学、哲学等学科，都是关于“人”的，关于人事的，故称他为“人文的学问”；科学中的酸、气、力、质、昆虫，与人有什么关系，当然是不重要。语言、文字等人文的学问，因与人事有关系，故价值最高，其美感一方面可以养成高尚的态度、行为、仪表和气概，其价值那里是讲力、质、昆虫等自然科学所能及的呢。\n他们以为文学所代表的，是人类最高的理想和希望，所记载的都是道德教训、嘉言懿行，能使读者鼓舞奋发，所以是最高文化的结晶。历史也是这样，所载都是兴亡的大道，看了也使人鼓舞奋发，所以都有价值。科学所代表的都是比人低，都是人以下的昆虫、下等动物、花木、矿物、结晶、元子、分子，决没有文学、历史那样高的价值。\n这种学者，对于自然科学，至多也不过承认他在实用上的价值，以为衣、食、住或可因此增加进步，但实用只是物质方面的，与精神毫无关系，即使有点关系，也不过训练心思知识。如算学，是一种心思的体操，能使心思格外正确。但这还不重要，到底不能及精神上、道德上的“人文的学问”的重要。\n在那一方面主张注重科学的，以为科学是真理，所知的都是实在，是真际，不是玄想。我们如能研求实在和真际，自然是最高的道德目的。人文的学问，不过是人造的、不自然的、假设的、凭人玄想的结果，未必能靠得住。所以自道德上讲，科学的训练自比文学的训练高得多。\n不但这样，文字教育的结果，使人但知注重形式虚文，成为重名轻实的习惯。语言、文字，本是代表事实的符号，文字教育倒使人忘其所代表的事实，养成虚伪的结果。科学可以使他们回到真的面目。还有文学，虽也有许多好的意思，但倒有许多坏的意思，与他互相矛盾，其间没有标准，也没有公正人为他审定。科学是大家公认的，决没有矛盾的地方。即此一层，科学又是比文学高了。\n我今天提到这历史上的长期争论，并不是也要加入，帮助那一边。不过这很可以代表引起我们研究哲学上的一个问题，到底人与自然有什么关系。刚才讲的两派，彼此互相辩论、攻击，都是代表错误的哲学。他们以为科学有人的科学，有自然的科学，把人与自然分为各各独立的东西。而教育哲学的问题，是怎样可以使学生懂得人与自然不是隔断的、绝不相容的，而是彼此互相依靠、互相联贯的。",
+                "target_text": "今天继续讲演科学在教育上的用处。上次是科学方法的重要，今天是科学内容或材料在教育上的关系。\n在今天要讲的本论以先，先讲一段绪论。这就是欧洲教育史上三百余年来有一种很剧烈的争论，一方主张以语言、文字、文学、历史等人文的学问为主要教育，一方则主张以自然科学为主要教育。文艺复兴之后，知文学、历史等学科的重要，故想保存在学校之内，占其重要部分，而反对自然科学的侵入。此种争论至现在还时有所闻。\n在这长期争论的当中，两方各有见解，各有主张。文字、语言一方面的人，其理由以为这些文字、语言、历史、文学、哲学等学科，都是关于“人”的，关于人事的，故称他为“人文的学问”；科学中的酸、气、力、质、昆虫，与人有什么关系，当然是不重要。语言、文字等人文的学问，因与人事有关系，故价值最高，其美感一方面可以养成高尚的态度、行为、仪表和气概，其价值那里是讲力、质、昆虫等自然科学所能及的呢。\n他们以为文学所代表的，是人类最高的理想和希望，所记载的都是道德教训、嘉言懿行，能使读者鼓舞奋发，所以是最高文化的结晶。历史也是如此，所载都是兴亡之大道，看了也使人鼓舞奋发，所以都有价值。科学所代表的都是比人低，都是人以下的昆虫、下等动物、花木、矿物、结晶、元子、分子，决没有文学、历史那样高的价值。\n这种学者，对于自然科学，至多也不过承认他在实用上的价值，以为衣、食、住或可因此增加进步，但实用只是物质方面的，与精神毫无关系，即使有点关系，也不过训练心思知识。如算学，是一种心思的体操，能使心思格外正确。但这还不重要，究竟不能及精神上、道德上的“人文的学问”的重要。\n在那一方面主张注重科学的，以为科学是真理，所知的都是实在，是真际，不是玄想。我们如能研求实在和真际，自然是最高的道德目的。人文的学问，不过是人造的、不自然的、假设的、凭人玄想的结果，未必能靠得住。所以自道德上讲，科学的训练自比文学的训练高得多。\n不但如此，文字教育的结果，使人但知注重形式虚文，成为重名轻实的习惯。语言、文字，本是代表事实的符号，文字教育却使人忘其所代表的事实，养成虚伪的结果。科学可以使他们回到真的面目。还有文学，虽也有许多好的意思，但却有许多坏的意思，与他互相矛盾，其间没有标准，也没有公正人为他审定。科学是大家公认的，决没有矛盾的地方。即此一层，科学又是比文学高了。\n我今天提到这历史上的长期争论，并不是也要加入，帮助那一边。不过这很可以代表引起我们研究哲学上的一个问题，究竟人与自然有什么关系。刚才讲的两派，彼此互相辩论、攻击，都是代表错误的哲学。他们以为科学有人的科学，有自然的科学，把人与自然分为各各独立的东西。而教育哲学的问题，是怎样可以使学生懂得人与自然不是隔断的、绝不相容的，而是彼此互相依靠、互相联贯的。",
+                "source_segment_id": "seg_b56cc481953042689c88f14e55fe38c7"
+              },
+              {
+                "exemplar_id": "ex_aa926d22fe19407ab1b7f1553a7368e0",
+                "id": "ex_aa926d22fe19407ab1b7f1553a7368e0",
+                "score": 0.78256,
+                "lexical_score": 0.78256,
+                "vector_score": 0.0,
+                "matched_terms": [],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "五 大学之职务",
+                "chapter": "五 大学之职务 [1]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "今天有这很好的机会，并承诸君这般欢迎的，使我借了这个机会，能和诸君来讨论，我很觉着荣幸。\n本来早就有了到此地来讲演的机会，也本应当早就来的；但因为事实上的种种困难和障碍，直到今天我快要走的时节，才得来此地和诸位讨论，很觉抱歉。\n我现在到此地，对诸君并不是一个陌生的人，当我还没有来中国的时候，就认识这里的许多学生；就是蔡校长，我也认识的，虽不幸而因为蔡先生现在患病，使不能多见面，但我们从前倒是朋友。\n在我们这种职业中的人，无论如何的不相熟悉，或是陌生，但在大学中的总是熟人。大学（University）的这个字，本来就是普遍的意思，所以凡是我们大学职业中的人，无论是大学的教授或学生，我们都不应当陌生的。\n为什么到了大学中就都成了熟人，不是陌生的呢？这个问题就是我们今天所要讨论的，讨论的结果，也就是这问题的答案。所以我们要问到底“大学的职务”（The Function of the University）是什么呢？\n大学的第一种职务：是要来供给全人类的共同的普遍的知识。如果说到政治或经济上的普遍，如经济中的共产或政治中的共同合作，但我相信这种的普遍只及于政治或经济的一隅，并不真是知识的普遍和共同。\n在受过高级教育的知识界中的人，是要乘着机会来为人类知识造一种共同的富源的，即关于思想和知识的责任，也是要他们来负担。\n再没有一种别的学说，能如科学一样的普遍。即宗教中所谓的真理，无论怎样，也只能代表宗教的一部分。如政治，也许在这个政治范围以内很适合，但要行到别的社会中去，也许是正相冲突。即以经济的方面而论，在这面能得着利益的，也许那面得不着，或者要受损失。惟有知识，要是得的多了，能得益的人也更多，这也可看出他的普遍性和共同性来。\n知识的生活（Intellectual Life）和别的生活不同的地方，是因为别种的生活是有所为而作的，而其所为，大都是为了外面的动机。如宗教，是因为要求来世的快乐和幸福。政治，是因为有了权力，就有了权力的牵制。即经济，是因为要受惠，也难免变了利己受惠的牵制。惟有科学，是没有外面的动机的，也不受外面动机的牵制。求知识的目的，其动机就是要来求得一种知识的生活。\n不但求知识时的动机是普遍的共同的，他的结果也是普遍的和共同的。如科学并不把所发明的来作专利，或以其产品来牟利。只是对于全人类的一种贡献，并不受什么牵制；也没有什么国界和人种的区别；更无所谓什么德国的科学世界，法国的科学世界，英国的科学世界……的分别。他们都是共同的，并无种族的区别，所以科学的产品才是普遍的共同的，能贡献于全人类的。这就是大学的第一种职务。\n能供给于人类的，只有科学中的共产是真可能的，并不分国界人种，但能把科学的财产供给于人类。",
+                "target_text": "今天有这很好的机会，并承诸君这般欢迎的，使我借了这个机会，能和诸君来讨论，我很觉着荣幸。\n本来早就有了到此地来讲演的机会，也本应当早就来的；但因为事实上的种种困难和障碍，直到今天我快要走的时节，才得来此地和诸位讨论，很觉抱歉。\n我现在到此地，对诸君并不是一个陌生的人，当我还没有来中国的时候，就认识这里的许多学生；就是蔡校长，我也认识的，虽不幸而因为蔡先生现在患病，使不能多见面，但我们从前却是朋友。\n在我们这种职业中的人，无论如何的不相熟悉，或是陌生，但在大学中的总是熟人。大学（University）的这个字，本来就是普遍的意思，所以凡是我们大学职业中的人，无论是大学的教授或学生，我们都不应当陌生的。\n为什么到了大学中便都成了熟人，不是陌生的呢？这个问题便是我们今天所要讨论的，讨论的结果，也就是这问题的答案。所以我们要问究竟“大学的职务”（The Function of the University）是什么呢？\n大学的第一种职务：是要来供给全人类的共同的普遍的知识。若要说到政治或经济上的普遍，如经济中的共产或政治中的共同合作，但我相信这种的普遍只及于政治或经济的一隅，并不真是知识的普遍和共同。\n在受过高级教育的知识界中的人，是要乘着机会来为人类知识造一种共同的富源的，即关于思想和知识的责任，也是要他们来负担。\n再没有一种别的学说，能如科学一样的普遍。即宗教中所谓的真理，无论怎样，也只能代表宗教的一部分。如政治，也许在这个政治范围以内很适合，但要行到别的社会中去，也许是正相冲突。即以经济的方面而论，在这面能得着利益的，也许那面得不着，或者要受损失。惟有知识，要是得的多了，能得益的人也更多，这也可看出他的普遍性和共同性来。\n知识的生活（Intellectual Life）和别的生活不同的地方，是因为别种的生活是有所为而作的，而其所为，大都是为了外面的动机。如宗教，是因为要求来世的快乐和幸福。政治，是因为有了权力，就有了权力的牵制。即经济，是因为要受惠，也难免变了利己受惠的牵制。惟有科学，是没有外面的动机的，也不受外面动机的牵制。求知识的目的，其动机就是要来求得一种知识的生活。\n不但求知识时的动机是普遍的共同的，他的结果也是普遍的和共同的。如科学并不把所发明的来作专利，或以其产品来牟利。只是对于全人类的一种贡献，并不受什么牵制；也没有什么国界和人种的区别；更无所谓什么德国的科学世界，法国的科学世界，英国的科学世界……的分别。他们都是共同的，并无种族之区别，所以科学的产品才是普遍的共同的，能贡献于全人类的。这便是大学的第一种职务。\n能供给于人类的，只有科学中的共产是真可能的，并不分国界人种，但能把科学的财产供给于人类。",
+                "source_segment_id": "seg_77f2c9d42fc649e8a4c7e184ac9cba9b"
+              },
+              {
+                "exemplar_id": "ex_d5f55dc38ddf4f1fa91337c5f0cf0c0a",
+                "id": "ex_d5f55dc38ddf4f1fa91337c5f0cf0c0a",
+                "score": 0.71833,
+                "lexical_score": 0.71833,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "背我",
+                  "不知"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "其 他",
+                "chapter": "二 生死之交 [2]",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我们中国人，把朋友看得极不要紧，所以时时有那些无信无义、卑鄙龌龊的行为。咳！这也是一种极恶的习惯了。我记得外国书上有一件极可敬的事，遂把他译成白话，请这本《竞业旬报》把这事传播出去，给我们中国人做一个榜样。\n话说古时候，有一国内出了极有血性的二个少年，一个叫做别夏斯，一个叫做达蒙。这两个人，平时你推重我，我推重你，遂成了极好的朋友。\n后来别夏斯不知道为了一件什么事情，得罪了这国内的国王。那国王叫做了内西，原是一个杀人不眨眼的魔王，遂把别夏斯捉去了。如我们中国人捉拿革命党一般，也不问情由，就定了他一个死罪，先把他监在监牢里，等到那杀人的日子，就要就死了。\n别夏斯的为人，本是一个不怕死的英雄；但是他又是一个极孝顺的孝子。他在监里，虽然安心待死，有时候想起他那白发皤皤、和蔼慈祥的父母，若知道他儿子在监牢里受罪，一定要急得什么样了。所以他一闭了眼睛，就梦见他父亲在那里愁颜长叹，他母亲在那里号啕大哭。别夏斯心中真个好像刀割一般的难过，心想我父母养我一场，不曾得到分毫补报，反害他[们]这样伤心。别夏斯想到这里，那英雄的泪，就也不知不觉的滴下来了。到了第二天，就去求国王放他回去，见一见父母，就再来受死。那国王那里肯信他，反大笑说：哈哈！你想骗我放你回去你好逃走吗？别夏斯再四求他，国王只是不答应。\n那时别夏斯的极好朋友达蒙，知道别夏斯被捉，特地从远方赶来，正想设法救他，听见了这个消息，就挺身出来，对国王说：“臣与别夏斯做了半世的好朋友，不曾见他欺人一次。他此次想回家，正是他的孝心，并无他意。陛下如果相信，不如把臣押在这里，等他回来。他如果回来，陛下把臣杀了。何如？”那国王虽是残忍，听了达蒙的话，倒也颇为感动，心想天下那有这种好人，肯代朋友受罪。就把别夏斯放了，把达蒙监起来。\n光阴似箭，日月如梭，别夏斯回家去了一个多月，那达蒙就代他坐了一个多月的监牢。看看那杀人的日子已相近了，别夏斯还没有来。达蒙的心中并不望别夏斯来送死，心想别夏斯从不失信于人，这回不来，一定有别样缘故。要是他果然赶不到，我就代他一死。这可不是我的一死，倒救了他的性命么。所以他心中不但不望别夏斯来，而且望他不要来。咳！列位看官，我们中国人，不把朋友的血去换他的红顶花翎，就算有良心了，谁肯把自己的性命去换别人的性命呢。咳！\n一日一日的过去，那一日就是杀人的日子，那国王命刽子手把达蒙带到法场上。国玉对达蒙说：“你的朋友如今果然不来了，不知道他如今在那里享福，只可怜白白送了你一条性命。这也是你不识人的缘故，怪不得别人的。”达蒙听了，微微冷笑说：“我的朋友断不肯背我逃生的。这一次大约是上帝怜我的苦心，故使我的朋友赶不到这里，达了我救他的目的，正是我求的不得的了。”\n那时法场四面，看的人真个人山人海。听了达蒙的话，有的人替他可怜；有的人说他好笑；还有许多人在那里骂别夏斯，说他不应该一去不来，害达蒙受刑，这人真是禽兽不如了。",
+                "target_text": "我们中国人，把朋友看得极不要紧，所以时时有那些无信无义、卑鄙龌龊的行为。咳！这也是一种极恶的习惯了。我记得外国书上有一件极可敬的事，遂把他译成白话，请这本《竞业旬报》把这事传播出去，给我们中国人做一个榜样。\n话说古时候，有一国内出了极有血性的二个少年，一个叫做别夏斯，一个叫做达蒙。这两个人，平时你推重我，我推重你，遂成了极好的朋友。\n后来别夏斯不晓得为了一件什么事情，得罪了这国内的国王。那国王叫做了内西，原是一个杀人不眨眼的魔王，遂把别夏斯捉去了。如我们中国人捉拿革命党一般，也不问情由，便定了他一个死罪，先把他监在监牢里，等到那杀人的日子，便要就死了。\n别夏斯的为人，本是一个不怕死的英雄；然而他又是一个极孝顺的孝子。他在监里，虽然安心待死，有时候想起他那白发皤皤、和蔼慈祥的父母，若知道他儿子在监牢里受罪，一定要急得什么样了。所以他一闭了眼睛，便梦见他父亲在那里愁颜长叹，他母亲在那里号啕大哭。别夏斯心中真个好像刀割一般的难过，心想我父母养我一场，不曾得到分毫补报，反害他[们]如此伤心。别夏斯想到这里，那英雄之泪，便也不知不觉的滴下来了。到了第二天，便去求国王放他回去，见一见父母，便再来受死。那国王那里肯信他，反大笑道：哈哈！你想骗我放你回去你好逃走么？别夏斯再四求他，国王只是不答应。\n那时别夏斯的极好朋友达蒙，知道别夏斯被捉，特地从远方赶来，正想设法救他，听见了这个消息，便挺身出来，对国王道：“臣与别夏斯做了半世的好朋友，不曾见他欺人一次。他此次想回家，正是他的孝心，并无他意。陛下若不相信，不如把臣押在这里，等他回来。他若不回来，陛下把臣杀了。何如？”那国王虽是残忍，听了达蒙的话，倒也颇为感动，心想天下那有这种好人，肯代朋友受罪。便把别夏斯放了，把达蒙监起来。\n光阴似箭，日月如梭，别夏斯回家去了一个多月，那达蒙便代他坐了一个多月的监牢。看看那杀人的日子已相近了，别夏斯还没有来。达蒙的心中并不望别夏斯来送死，心想别夏斯从不失信于人，这回不来，一定有别样缘故。要是他果然赶不到，我便代他一死。这可不是我的一死，倒救了他的性命么。所以他心中不但不望别夏斯来，而且望他不要来。咳！列位看官，我们中国人，不把朋友的血去换他的红顶花翎，便算有良心了，谁肯把自己的性命去换别人的性命呢。咳！\n一日一日的过去，那一日便是杀人的日子，那国王命刽子手把达蒙带到法场上。国玉对达蒙道：“你的朋友如今果然不来了，不知道他如今在那里享福，只可怜白白送了你一条性命。这也是你不识人的缘故，怪不得别人的。”达蒙听了，微微冷笑道：“我的朋友断不肯背我逃生的。这一次大约是上帝怜我的苦心，故使我的朋友赶不到这里，达了我救他的目的，正是我求之不得的了。”\n那时法场四面，看的人真个人山人海。听了达蒙的话，有的人替他可怜；有的人说他好笑；还有许多人在那里骂别夏斯，说他不应该一去不来，害达蒙受刑，这人真是禽兽不如了。",
+                "source_segment_id": "seg_2ac060d61181494687215677b446a1a8"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [],
+            "scenes": [
+              "叙述"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    }
+  ],
+  "failure_cases": [],
+  "methodology": {
+    "plain": "普通中文中间文本/无风格包基线",
+    "bare": "裸模型直接模仿作家，不加载规则与样例",
+    "generic": "通用文学化/浅文言改写，不使用作家证据",
+    "pack": "加载指定版本风格包，执行场景检索、规则选择与反面约束",
+    "other_pack": "可选：其他作家风格包对照，检查泛化古典腔/文艺腔",
+    "metrics": "字符 bigram F1、标记分布余弦、长度比、内容保留、规则词形证据、禁用模式；均为辅助指标。"
+  }
+}

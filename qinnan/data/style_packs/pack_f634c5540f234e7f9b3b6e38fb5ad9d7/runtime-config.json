@@ -1,0 +1,9 @@
+{
+  "flow_type": "two_stage_required",
+  "goal_type": "translator",
+  "retrieval_top_k": 5,
+  "rule_limit": 6,
+  "rule_min_confidence": 0.55,
+  "requires_stage1_for_lin": true,
+  "selection_note": "运行时按场景、置信度和检索分数选择规则与样例，不全量塞入上下文。"
+}

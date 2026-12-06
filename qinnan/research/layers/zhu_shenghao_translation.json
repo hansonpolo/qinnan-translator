@@ -1,0 +1,116 @@
+{
+  "layer_id": "zhu_trans_editorial_preface_v1",
+  "writer_key": "zhu_shenghao_translation",
+  "writer_name": "朱生豪译文",
+  "version": "1.0.0-research-v1",
+  "generated_at": "2026-11-21T02:17:20",
+  "primary_research_article": "《中华翻译家代表性译文库·朱生豪卷》前言（含罗新璋评价转引）",
+  "source_file": "02_前_言.md",
+  "source_hierarchy_policy": [
+    "前言为编者/研究性文字；其中转引罗新璋等学者评价时保留转引层级。",
+    "无外文原文，不做句级忠实度/BLEU 结论。",
+    "与情书包物理和规则隔离。"
+  ],
+  "rules": [
+    {
+      "rule_id": "ZT-RR-01",
+      "writer_key": "zhu_shenghao_translation",
+      "layer": "research_guidance",
+      "kind": "style_aim",
+      "name": "流畅华赡与莎剧气派（研究评价层）",
+      "source": {
+        "researcher": "朱生豪卷《前言》（编者/研究者文字；其中转引罗新璋评价需分层）",
+        "article": "《朱生豪卷》前言",
+        "article_section": "朱译莎剧成就、版本与风格评价",
+        "source_file": "02_前_言.md",
+        "source_line_range": "?",
+        "source_kind": "editorial_research_introduction"
+      },
+      "trigger": "戏剧译文第二阶段风格化；处理对白、独白和抒情段。",
+      "action": "以流畅、明爽、富有戏剧气派为目标，注意节奏和人物身份；但不得每句排比、每段抒情或堆砌辞藻。该条来自前言转引罗新璋等研究评价，不声称本次完成了原文对齐验证。",
+      "scope": "朱生豪译文包；中文译笔风格，不证明翻译忠实度。",
+      "do_not_apply": "短篇小说译文和舞台说明应更克制；情书模式不得借用戏剧台词规则。",
+      "counterexample": "把所有角色都写成华丽诗朗诵，会破坏喜剧机锋、散文小说口语和舞台提示的简短性。",
+      "evidence_quotes": [
+        {
+          "quote": "朱生豪译笔流畅，文辞华赡，善于保持原作的神韵，传达莎剧的气派",
+          "source_file": "02_前_言.md",
+          "line_start": 61,
+          "line_end": 61,
+          "source_type": "研究性导言原文（编者/研究者）"
+        }
+      ],
+      "evidence_level": "research_evaluation_transcribed_in_preface",
+      "formal_generation_allowed": true,
+      "default_enabled_in": "faithful_translation",
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "ZT-RR-02",
+      "writer_key": "zhu_shenghao_translation",
+      "layer": "research_guidance",
+      "kind": "genre_contrast",
+      "name": "喜剧节奏中嵌入悲剧性格的文类对照",
+      "source": {
+        "researcher": "朱生豪卷《前言》（编者/研究者文字；其中转引罗新璋评价需分层）",
+        "article": "《朱生豪卷》前言",
+        "article_section": "朱译莎剧成就、版本与风格评价",
+        "source_file": "02_前_言.md",
+        "source_line_range": "?",
+        "source_kind": "editorial_research_introduction"
+      },
+      "trigger": "《威尼斯商人》等悲喜交织场景，或其他喜剧/悲剧风格转换处。",
+      "action": "保留轻快明朗的喜剧节奏与悲剧性格/冲突之间的反差；对白机锋、抒情独白和舞台说明分层处理，不压成同一种“华丽翻译腔”。",
+      "scope": "戏剧译文内部的文类/场景差异。",
+      "do_not_apply": "不得把喜剧规则用于情书；不得凭空创造双关或典故。",
+      "counterexample": "将夏洛克段落纯化为轻松笑话，或把喜剧对白全部写成悲剧独白，都会破坏文类张力。",
+      "evidence_quotes": [
+        {
+          "quote": "在轻快明朗的喜剧节奏里，插入了犹太人夏洛克这一个悲剧的性格，格外加强了戏剧的效果。",
+          "source_file": "02_前_言.md",
+          "line_start": 71,
+          "line_end": 71,
+          "source_type": "研究性导言原文（编者/研究者）"
+        }
+      ],
+      "evidence_level": "editorial_research_summary",
+      "formal_generation_allowed": true,
+      "default_enabled_in": "faithful_translation",
+      "confidence": 0.66
+    },
+    {
+      "rule_id": "ZT-RR-03",
+      "writer_key": "zhu_shenghao_translation",
+      "layer": "research_guidance",
+      "kind": "edition_version_caution",
+      "name": "版本修订与异文需分层记录",
+      "source": {
+        "researcher": "朱生豪卷《前言》（编者/研究者文字；其中转引罗新璋评价需分层）",
+        "article": "《朱生豪卷》前言",
+        "article_section": "朱译莎剧成就、版本与风格评价",
+        "source_file": "02_前_言.md",
+        "source_line_range": "?",
+        "source_kind": "editorial_research_introduction"
+      },
+      "trigger": "引用朱译版本、译名、校订或后续补译内容时。",
+      "action": "区分朱生豪原译、世界书局版、后来校订/补译版和本轮 EPUB 所选文本；不得把后世修订或补译文字当作朱生豪原译证据。",
+      "scope": "语料治理、规则出处和报告引用。",
+      "do_not_apply": "不用于生成时改写人物情节；不得声称有外文原文对齐。",
+      "counterexample": "把 1954/1978 年后校订补译本的措辞与本轮 EPUB 文本混为同一版本。",
+      "evidence_quotes": [
+        {
+          "quote": "20世纪60年代，人民文学出版社组织了一批专家对朱译莎剧进行了全面“校订”并补译了朱生豪未及译出的6个剧本和莎士比亚的全部诗作",
+          "source_file": "02_前_言.md",
+          "line_start": 53,
+          "line_end": 53,
+          "source_type": "研究性导言原文（编者/研究者）"
+        }
+      ],
+      "evidence_level": "edition_history_research",
+      "formal_generation_allowed": true,
+      "default_enabled_in": "all",
+      "confidence": 0.72
+    }
+  ],
+  "rule_count": 3
+}

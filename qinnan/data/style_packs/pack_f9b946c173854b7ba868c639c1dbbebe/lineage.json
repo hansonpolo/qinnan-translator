@@ -1,0 +1,480 @@
+{
+  "training_job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+  "parent_pack_id": "",
+  "created_at": "2026-11-20T14:25:35+00:00",
+  "training_method": "语料治理、统计、伪平行样本、规则挖掘/模型提取、检索索引与提示词包；不包含模型权重微调。",
+  "fine_tuning_performed": false,
+  "model_calls": [],
+  "job_config_without_secrets": {
+    "goal_type": "original",
+    "flow_choice": "direct",
+    "flow_explanation": "原创写作风格可直接进行中文风格迁移；若源文献为外文，仍建议使用两阶段流程。",
+    "split_ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "pair_chunk_chars": 1200,
+    "rule_batch_size": 20,
+    "top_k": 5,
+    "rule_limit": 6,
+    "rule_min_confidence": 0.55,
+    "validation_case_limit": 6,
+    "final_case_limit": 6,
+    "max_pairs": 36,
+    "max_exemplars": 80,
+    "max_rules": 16,
+    "offline_agent_generation": true,
+    "work_metadata": {},
+    "include_auxiliary": false,
+    "allow_local_normalizer": true,
+    "allow_local_only_training": true,
+    "reference_file_ids": [],
+    "other_pack_id": "",
+    "test_mode": false,
+    "applicable_scope": "中性白话/议论散文与译文集；直接中文迁移。",
+    "notes": "",
+    "model_config_ids": {}
+  },
+  "steps": [
+    {
+      "step_key": "snapshot_clean",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "segments.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/01_snapshot_clean/segments.jsonl",
+        "corpus-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/01_snapshot_clean/corpus-report.json",
+        "corpus-report.md": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/01_snapshot_clean/corpus-report.md"
+      },
+      "started_at": "2026-11-20T14:14:49+00:00",
+      "finished_at": "2026-11-20T14:17:01+00:00"
+    },
+    {
+      "step_key": "split_leakage",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "dataset-split.json": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/02_split_leakage/dataset-split.json",
+        "leakage-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/02_split_leakage/leakage-report.json",
+        "dataset-report.md": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/02_split_leakage/dataset-report.md"
+      },
+      "started_at": "2026-11-20T14:17:07+00:00",
+      "finished_at": "2026-11-20T14:17:24+00:00"
+    },
+    {
+      "step_key": "statistics",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "style-statistics.json": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/03_statistics/style-statistics.json",
+        "style-statistics.md": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/03_statistics/style-statistics.md"
+      },
+      "started_at": "2026-11-20T14:17:31+00:00",
+      "finished_at": "2026-11-20T14:17:44+00:00"
+    },
+    {
+      "step_key": "pseudo_pairs",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {
+        "generated": 36,
+        "total": 36
+      },
+      "artifacts": {
+        "pairs.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/04_pseudo_pairs/pairs.jsonl",
+        "pair-qc-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/04_pseudo_pairs/pair-qc-report.json"
+      },
+      "started_at": "2026-11-20T14:17:50+00:00",
+      "finished_at": "2026-11-20T14:21:27+00:00"
+    },
+    {
+      "step_key": "rule_extraction",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "candidate-rules.json": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/05_rule_extraction/candidate-rules.json"
+      },
+      "started_at": "2026-11-20T14:21:33+00:00",
+      "finished_at": "2026-11-20T14:21:46+00:00"
+    },
+    {
+      "step_key": "rule_verification",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "verified-rules.json": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/06_rule_verification/verified-rules.json",
+        "rule-verification-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/06_rule_verification/rule-verification-report.json",
+        "rule-verification-report.md": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/06_rule_verification/rule-verification-report.md"
+      },
+      "started_at": "2026-11-20T14:21:52+00:00",
+      "finished_at": "2026-11-20T14:22:53+00:00"
+    },
+    {
+      "step_key": "exemplar_index",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "retrieval-index.json": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/07_exemplar_index/retrieval-index.json",
+        "exemplars.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_fce3d9e699ee4f39b93e092b8e006246/07_exemplar_index/exemplars.jsonl"
+      },
+      "started_at": "2026-11-20T14:22:58+00:00",
+      "finished_at": "2026-11-20T14:25:22+00:00"
+    },
+    {
+      "step_key": "pack_generation",
+      "status": "running",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {},
+      "started_at": "2026-11-20T14:25:27+00:00",
+      "finished_at": ""
+    },
+    {
+      "step_key": "validation_calibration",
+      "status": "pending",
+      "attempts": 0,
+      "stats": {},
+      "artifacts": {},
+      "started_at": "",
+      "finished_at": ""
+    },
+    {
+      "step_key": "final_test",
+      "status": "pending",
+      "attempts": 0,
+      "stats": {},
+      "artifacts": {},
+      "started_at": "",
+      "finished_at": ""
+    }
+  ],
+  "test_locked": false,
+  "test_used_for_tuning": false,
+  "source_files": [
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_0257374745be4f14b576284fb2e39e51",
+      "original_name": "17_老洛伯.md",
+      "sha256": "ff4cd9d4b25c654cee07b9ac9b8ac08f71dc3172aba7ce8bd2705e16296d8b93",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_0f9916f13c8044e4823cd87f6f7c939b",
+      "original_name": "05_第二集_《短篇小说》.md",
+      "sha256": "fcdb573e1a78725005040af59f93ef388d53dacec406b508e19f3e9a11b41508",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_143b0275d7944f82a8c6002b5e3c9fb6",
+      "original_name": "32_五_大学之职务.md",
+      "sha256": "643e8661d1b5bebb1816f77b77e0ca0df813ee8f8ae8f5aefca687b74d5f6655",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_16dc35a81484468a924c47a103bbceae",
+      "original_name": "22_月光里.md",
+      "sha256": "69e495ad1b752753dd8288a517f496c4ee9dd2824e6f9505f56a17e3cbdf47f5",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_1c3ae4e2c13249bcac0a37ae4b947f87",
+      "original_name": "31_四_学问的新问题.md",
+      "sha256": "074f1c4d5437880312ba9222d694bd6137331ef894f92ce16a29f42ece0bb8ae",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_1d2d874045314c6fa30c78045a19afad",
+      "original_name": "16_大梵天.md",
+      "sha256": "6602f1f2a0652e2d78bbf68cec1d918369f67f7503ecba053fbb97b3c5b53e01",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_25b72b2e544341148e69535ac3764a7c",
+      "original_name": "13_乐观主义.md",
+      "sha256": "ce0291865f56ad55ea70e9dab275bee4d8f76535aaae59dd8adfb6f62f54ba95",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_2df7d96856724fa6b5650b0bd6b5b7d9",
+      "original_name": "25_一_教育哲学.md",
+      "sha256": "596eb9414bb0de78c659d9c4becf2dcd41416f9635f5078a0cae2c5fc1d562b0",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_32260ce2a58e45fbb35a6db0f0380b6b",
+      "original_name": "20_米_桑.md",
+      "sha256": "14210a40e66fc92287b927745d3f637ccbd842592182b1298f7117f41399964d",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_3298b77d575c4d4c9768f9f8b788c959",
+      "original_name": "07_六百男儿行.md",
+      "sha256": "aeb2128730338c25a1743dfc2241694ea412ece7173eab2b790cb2f866a61d7c",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_339a67cab4ee403da51cda148e118694",
+      "original_name": "04_第一集_《短篇小说》.md",
+      "sha256": "289d3d70f6a09dfe7debcce0c87ba41b6f783d6667b5b8ce4c606255e592679f",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_69f62f9e5d5e416e901cc68b25e45e39",
+      "original_name": "10_惊涛篇.md",
+      "sha256": "78c6b7c07e06ea79763a2295262549a99077badb2d19dd4c5b6e3ff7542d6ace",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_7599da5b064e4c83a7f2edaf429a92da",
+      "original_name": "14_裴伦《哀希腊歌》.md",
+      "sha256": "21daa7aaa65030a76d23809ba3a42c22c716a4d24cc6c9ff8a332b7f506c5897",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_787346e8147741e9bf3b04daf3cc3391",
+      "original_name": "08_缝衣歌.md",
+      "sha256": "9592d0f8341ef05d2c263d93e4ce50c7a6651d6f1eb26c0b9ec262042d16243d",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_7ccf5a9dc2da47b7acc8a60e6a33b1bd",
+      "original_name": "15_康可歌.md",
+      "sha256": "bd2c454dd062f0051cdbce425e59de23397b926215cb1a4ed97d5dc0ddc67026",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_886a4bf02d594276b5029b8d3891d71a",
+      "original_name": "18_关不住了！.md",
+      "sha256": "2471ce4001655b05ec5a661abe2a765068374cce34d70bacfd282f4fc774bb58",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_8a3e09c566064d188a4662ef6f566f1f",
+      "original_name": "12_译德国诗人亥纳诗一章.md",
+      "sha256": "b723678a24dba66a74138373816f94be244d01b08687be8f95ead74eeeda32b8",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_8dd516434e2d40b8be5cd47b53bee3d0",
+      "original_name": "30_三_现代教育的趋势.md",
+      "sha256": "b16ad5dc28fd45d31dd62e3e67aa6b92cbe2f80497e9eaf6833e8ea96bf8a418",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_94f3a3aba9f242c7881aa4a051543b73",
+      "original_name": "21_你总有爱我的一天.md",
+      "sha256": "2c81754d4d006ee09e749dbed8855e8c908e69be57c095ffda48a05fd8678ce8",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_97348ebe21474aa68d0021b9f7fb1995",
+      "original_name": "29_二_正统哲学的起原.md",
+      "sha256": "a92781ea0b8afe3431eadf5dc8f94402528716ea49c6de4c7c051be2004cda93",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_9b08a552f9ec4c648098758e358e990b",
+      "original_name": "11_晨风篇.md",
+      "sha256": "b44fad3cb58c0dece780aca9538716eb342c6322de3a7ef6ac6063b44377960d",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_9fe6d2e16c2e4fdd8f06547e0793d9b8",
+      "original_name": "24_娜拉（第三幕）.md",
+      "sha256": "456a95d019bab0b3434823b62edf2ca0f4fee42a2cb4200b0963082693387227",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_a82b2340e3254d5983c3c2a47c41dd35",
+      "original_name": "28_一_政治与民意.md",
+      "sha256": "27297eebe2e4fba99195c263969a6a47c0540f683c28ae51daa3ee106a7f76e1",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_ae04f6b252604594be7977f5c07705fe",
+      "original_name": "23_一枝箭，一只曲子.md",
+      "sha256": "fff07581ae5237bb1c4b32dca7d9d67c45065256ae94dfe871dbeb9cc319bbaf",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_b2b3ca04564b4e748c13f8e9c8216755",
+      "original_name": "06_其_他.md",
+      "sha256": "f308c427759b871587e159c38eeb5dee2a5165baf58c5dca38011dfb1b985a22",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_d0a106f2f35c4d209c6ed29ec852e952",
+      "original_name": "19_奏乐的小孩.md",
+      "sha256": "202aae224cdc612c6b0de878a4a1e008f01fb381f3349a81e3c3e44fa6248a1a",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_d922102814e649e9ad732d22b5373351",
+      "original_name": "09_军人梦.md",
+      "sha256": "4004c9f617f67a341b38a63deb07ca6d5ec0a48ab18dfcae029d488402b1fb1e",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_ecb3ec181a454934b4a0c898902b2c6d",
+      "original_name": "26_二_思想之派别.md",
+      "sha256": "fd86764111e82580a499edc2af391bf27a76a037eeb58198926d5ffee86b0160",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_fce3d9e699ee4f39b93e092b8e006246",
+      "file_id": "file_fbb163f045ea4d85adafa3d102f07597",
+      "original_name": "27_三_现代的三个哲学家.md",
+      "sha256": "d95e4f3e9a8bd369022317df2dc3e14a53f86197fb3465b7b2543cd4ff372a3f",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    }
+  ]
+}

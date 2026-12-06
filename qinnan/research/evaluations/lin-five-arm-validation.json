@@ -1,0 +1,3712 @@
+{
+  "run_id": "eval_linres_20261121021103",
+  "summary": {
+    "kind": "validation_research",
+    "split": "val",
+    "case_count": 6,
+    "arm_count": 5,
+    "arm_stats": {
+      "plain": {
+        "case_count": 6,
+        "successful_count": 6,
+        "mean_automated_score": 85.917,
+        "mean_char_bigram_f1": 0.878,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 1.0
+      },
+      "bare": {
+        "case_count": 6,
+        "successful_count": 6,
+        "mean_automated_score": 85.602,
+        "mean_char_bigram_f1": 0.881,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 0.991
+      },
+      "generic": {
+        "case_count": 6,
+        "successful_count": 6,
+        "mean_automated_score": 96.172,
+        "mean_char_bigram_f1": 0.958,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 0.994
+      },
+      "pack": {
+        "case_count": 6,
+        "successful_count": 6,
+        "mean_automated_score": 94.937,
+        "mean_char_bigram_f1": 0.938,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 0.991
+      },
+      "research": {
+        "case_count": 6,
+        "successful_count": 6,
+        "mean_automated_score": 91.722,
+        "mean_char_bigram_f1": 0.757,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 1.122
+      }
+    },
+    "failure_case_count": 3,
+    "failure_cases": [
+      {
+        "case_index": 4,
+        "reason": "输入片段在“我无”处截断；研究臂保留残字并加缺失标记，不能验证完整篇章风格。"
+      },
+      {
+        "case_index": 6,
+        "reason": "“不你”等 OCR/早期白话疑难点无法确解；研究臂标记存疑，未沿用机械替换生成的“弗汝”。"
+      },
+      {
+        "case_index": 1,
+        "reason": "研究臂新增评点句属于演述模式操作，需人工判断是否越出忠实翻译边界；不能用自动分数证明文学质量。"
+      }
+    ],
+    "research_layer": "lin_shu_research_qian_zheng_v1",
+    "research_rules_enabled_modes": {
+      "faithful_translation": 5,
+      "lin_adaptive_retelling": 10,
+      "strict_faithful": 5
+    },
+    "evaluation_model_configured": false,
+    "independent_session": "同源自测：研究臂由当前代理直接撰写，四基线为本地规则代理输出；不是独立模型或人工盲评。",
+    "test_used_for_tuning": false,
+    "final_test_rerun": false,
+    "research_calibration_only": true,
+    "isolation": {
+      "exemplar_count": 100,
+      "rule_count": 88,
+      "research_rules": 10,
+      "validation_only": true,
+      "test_set_used": false
+    },
+    "generated_at": "2026-11-21T02:11:03",
+    "run_id": "eval_linres_20261121021103",
+    "pack_id": "pack_f634c5540f234e7f9b3b6e38fb5ad9d7",
+    "component_note": "研究层为冻结包外的新增审计/校准层；未改写原 rc1 终测 run。"
+  },
+  "cases": [
+    {
+      "case_index": 1,
+      "source_locator": {
+        "work": "拊掌录",
+        "chapter": "李迫大梦",
+        "page": "1",
+        "segment_id": "seg_f2bc9fde25e645a98ae7a213b7898144",
+        "chunk_index": 0
+      },
+      "arms": {
+        "plain": {
+          "model": "local-rule-normalizer-v1",
+          "text": "凡人苟渡黑逞河者，与言加齿几而山，必能忆之。\n山为亚巴拉姜山的分支，耸然矗河的西岸，其高际天，实为河上的镇山。\n四时代谢，及旦晚阴晴，山容辄随物候而变，因的村庄中承家的妇恒视这山若寒暑表。\n若在晴稳时，则山色青紫驳露，接于蔚蓝的中，空翠爽肌；或天淡无云，则峰尖如被云巾，蓊然作白气，斜日倒烛，则片云直幻为圆光，周转岩顶，如仙人的现其圆明者。\n山趺的下，村人炊烟缕缕而上，树阴辄出楼角及瓦缝，隐隐若画。\n是村古了，方美洲新立，荷兰人曾于这殖民；年代既久，村人于是就不专属荷兰，然荷人遗宅犹有存者。\n宅的墙墉，均砌小砖，砖盖得诸荷兰。\n窗眼作木格，古制触目。\n屋角四翘，屋顶置箭羽，乘信风而转，用表风色。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 292,
+              "cjk_char_count": 251,
+              "sentence_count": 11,
+              "mean_sentence_length": 22.82,
+              "sentence_length_std": 8.87,
+              "punctuation_per_1000": 163.35,
+              "particle_per_1000": 167.33,
+              "modern_particle_per_1000": 39.84,
+              "classical_particle_per_1000": 35.86,
+              "four_char_per_1000": 215.14,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 292,
+              "cjk_char_count": 251,
+              "sentence_count": 11,
+              "mean_sentence_length": 22.82,
+              "sentence_length_std": 9.2,
+              "punctuation_per_1000": 163.35,
+              "particle_per_1000": 159.36,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 79.68,
+              "four_char_per_1000": 215.14,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.88,
+              "recall": 0.88,
+              "f1": 0.88
+            },
+            "marker_cosine_to_reference": 0.4915,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "expected_evidence": "遂",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-064",
+                  "trigger": "于是就不",
+                  "expected_evidence": "遂弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 1,
+              "miss_count": 8,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 80.62,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "bare": {
+          "model": "offline-agent-direct-v1",
+          "text": "凡人苟渡黑逞河者，与言加齿几而山，必能忆之。\n山为亚巴拉姜山的分支，耸然矗河的西岸，其高际天，实为河上的镇山。\n四时代谢，及旦晚阴晴，山容辄随物候而变，因的村庄中承家的妇恒视此山若寒暑表。\n若在晴稳时，则山色青紫驳露，接于蔚蓝的中，空翠爽肌；或天淡无云，则峰尖如被云巾，蓊然作白气，斜日倒烛，则片云直幻为圆光，周转岩顶，如仙人的现其圆明者。\n山趺的下，村人炊烟缕缕而上，树阴辄出楼角及瓦缝，隐隐若画。\n是村古了，方美洲新立，荷兰人曾于此殖民；年代既久，村人遂不专属荷兰，然荷人遗宅犹有存者。\n宅的墙墉，均砌小砖，砖盖得诸荷兰。\n窗眼作木格，古制触目。\n屋角四翘，屋顶置箭羽，乘信风而转，用表风色。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 290,
+              "cjk_char_count": 249,
+              "sentence_count": 11,
+              "mean_sentence_length": 22.64,
+              "sentence_length_std": 8.89,
+              "punctuation_per_1000": 164.66,
+              "particle_per_1000": 152.61,
+              "modern_particle_per_1000": 40.16,
+              "classical_particle_per_1000": 32.13,
+              "four_char_per_1000": 216.87,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 292,
+              "cjk_char_count": 251,
+              "sentence_count": 11,
+              "mean_sentence_length": 22.82,
+              "sentence_length_std": 9.2,
+              "punctuation_per_1000": 163.35,
+              "particle_per_1000": 159.36,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 79.68,
+              "four_char_per_1000": 215.14,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9032,
+              "recall": 0.896,
+              "f1": 0.8996
+            },
+            "marker_cosine_to_reference": 0.4921,
+            "length_ratio_to_input": 0.993,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "evidence": "遂"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "evidence": "此"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-064",
+                  "trigger": "于是就不",
+                  "expected_evidence": "遂弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 3,
+              "miss_count": 6,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 80.98,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "generic": {
+          "model": "offline-agent-generic-v1",
+          "text": "凡人苟渡黑逞河者，与言加齿几而山，必能忆之。\n山为亚巴拉姜山之分支，耸然矗河之西岸，其高际天，实为河上之镇山。\n四时代谢，及旦晚阴晴，山容辄随物候而变，因之村庄中承家之妇恒视斯山若寒暑表。\n若在晴稳时，则山色青紫驳露，接于蔚蓝之中，空翠爽肌；或天淡无云，则峰尖如被云巾，蓊然作白气，斜日倒烛，则片云直幻为圆光，周转岩顶，如仙人之现其圆明者。\n山趺之下，村人炊烟缕缕而上，树阴辄出楼角及瓦缝，隐隐若画。\n是村古矣，方美洲新立，荷兰人曾于斯殖民；年代既久，村人遂不专属荷兰，然荷人遗宅犹有存者。\n宅之墙墉，均砌小砖，砖盖得诸荷兰。\n窗眼作木格，古制触目。\n屋角四翘，屋顶置箭羽，乘信风而转，用表风色。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 290,
+              "cjk_char_count": 249,
+              "sentence_count": 11,
+              "mean_sentence_length": 22.64,
+              "sentence_length_std": 8.89,
+              "punctuation_per_1000": 164.66,
+              "particle_per_1000": 152.61,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 72.29,
+              "four_char_per_1000": 216.87,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 292,
+              "cjk_char_count": 251,
+              "sentence_count": 11,
+              "mean_sentence_length": 22.82,
+              "sentence_length_std": 9.2,
+              "punctuation_per_1000": 163.35,
+              "particle_per_1000": 159.36,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 79.68,
+              "four_char_per_1000": 215.14,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9677,
+              "recall": 0.96,
+              "f1": 0.9639
+            },
+            "marker_cosine_to_reference": 0.983,
+            "length_ratio_to_input": 0.993,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "evidence": "遂"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "evidence": "斯"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "evidence": "矣"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-064",
+                  "trigger": "于是就不",
+                  "expected_evidence": "遂弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 4,
+              "miss_count": 5,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 96.14,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "pack": {
+          "model": "offline-agent-rule-v1",
+          "text": "凡人苟渡黑逞河者，与言加齿几而山，必能忆之。\n山为亚巴拉姜山之分支，耸然矗河之西岸，其高际天，实为河上之镇山。\n四时代谢，及旦晚阴晴，山容辄随物候而变，因之村庄中承家之妇恒视斯山若寒暑表。\n若在晴稳时，则山色青紫驳露，接于蔚蓝之中，空翠爽肌；或天淡无云，则峰尖如被云巾，蓊然作白气，斜日倒烛，则片云直幻为圆光，周转岩顶，如仙人之现其圆明者。\n山趺之下，村人炊烟缕缕而上，树阴辄出楼角及瓦缝，隐隐若画。\n是村古了，方美洲新立，荷兰人曾于斯殖民；年代既久，村人遂弗专属荷兰，然荷人遗宅犹有存者。\n宅之墙墉，均砌小砖，砖盖得诸荷兰。\n窗眼作木格，古制触目。\n屋角四翘，屋顶置箭羽，乘信风而转，用表风色。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 290,
+              "cjk_char_count": 249,
+              "sentence_count": 11,
+              "mean_sentence_length": 22.64,
+              "sentence_length_std": 8.89,
+              "punctuation_per_1000": 164.66,
+              "particle_per_1000": 156.63,
+              "modern_particle_per_1000": 4.02,
+              "classical_particle_per_1000": 72.29,
+              "four_char_per_1000": 216.87,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 292,
+              "cjk_char_count": 251,
+              "sentence_count": 11,
+              "mean_sentence_length": 22.82,
+              "sentence_length_std": 9.2,
+              "punctuation_per_1000": 163.35,
+              "particle_per_1000": 159.36,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 79.68,
+              "four_char_per_1000": 215.14,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9556,
+              "recall": 0.948,
+              "f1": 0.9518
+            },
+            "marker_cosine_to_reference": 0.9745,
+            "length_ratio_to_input": 0.993,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "evidence": "遂"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "evidence": "弗"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "evidence": "斯"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-064",
+                  "trigger": "于是就不",
+                  "evidence": "遂弗"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 5,
+              "miss_count": 4,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 95.64,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "research": {
+          "model": "current-agent-research-guided-v1",
+          "text": "凡渡黑逞河者，与言加齿几而山，必能忆之。山为亚巴拉姜山之分支，矗然峙于河西，其高际天，实为河上镇山。四时代谢，旦晚阴晴，山容辄随物候而变；因之村中承家之妇，恒视此山若寒暑表焉。若晴稳时，则山色青紫驳露，接于蔚蓝之中，空翠爽肌；或天淡无云，则峰尖如被云巾，蓊然吐白气；斜日倒烛，片云幻为圆光，周转岩顶，恍如仙人现其圆明之相。山趺之下，村烟缕缕而上，树阴中辄露楼角瓦缝，隐隐若画。是村古矣，方美洲新立时，荷兰人尝殖民于此；年代既久，村人遂不尽为荷兰种，然荷人遗宅犹有存者。宅墙均砌小砖，砖盖得诸荷兰；窗眼作木格，古制触目。屋角四翘，屋顶置箭羽，随风信而转，用以表风色。外史氏曰：山能候气，屋能候风；村之古趣，正在此不言之表。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 310,
+              "cjk_char_count": 264,
+              "sentence_count": 15,
+              "mean_sentence_length": 17.6,
+              "sentence_length_std": 4.88,
+              "punctuation_per_1000": 174.24,
+              "particle_per_1000": 147.73,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 71.97,
+              "four_char_per_1000": 208.33,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 292,
+              "cjk_char_count": 251,
+              "sentence_count": 11,
+              "mean_sentence_length": 22.82,
+              "sentence_length_std": 9.2,
+              "punctuation_per_1000": 163.35,
+              "particle_per_1000": 159.36,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 79.68,
+              "four_char_per_1000": 215.14,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.7262,
+              "recall": 0.764,
+              "f1": 0.7446
+            },
+            "marker_cosine_to_reference": 0.9328,
+            "length_ratio_to_input": 1.033,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "evidence": "遂"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "evidence": "此"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "evidence": "矣"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-064",
+                  "trigger": "于是就不",
+                  "expected_evidence": "遂弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 4,
+              "miss_count": 5,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 90.41,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。",
+            "research_audit": [
+              {
+                "rule_id": "RR-LIN-04",
+                "type": "narrator_commentary",
+                "scope": "段末新增一句评点式收束，未新增人物、事件或事实。"
+              },
+              {
+                "rule_id": "RR-LIN-07",
+                "type": "surface_rhythm",
+                "scope": "虚词、语序与四字节奏调整，不作逐字文言替换。"
+              }
+            ],
+            "generation_method": "current_agent_authored_research_guided_calibration",
+            "research_layer": "lin_shu_research_qian_zheng_v1"
+          },
+          "research_rule_ids": [
+            "RR-LIN-03",
+            "RR-LIN-04",
+            "RR-LIN-07"
+          ],
+          "audit": [
+            {
+              "rule_id": "RR-LIN-04",
+              "type": "narrator_commentary",
+              "scope": "段末新增一句评点式收束，未新增人物、事件或事实。"
+            },
+            {
+              "rule_id": "RR-LIN-07",
+              "type": "surface_rhythm",
+              "scope": "虚词、语序与四字节奏调整，不作逐字文言替换。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 2,
+      "source_locator": {
+        "work": "拊掌录",
+        "chapter": "李迫大梦",
+        "page": "1",
+        "segment_id": "seg_57ca6f8640f94d84a36811b233a93dc2",
+        "chunk_index": 0
+      },
+      "arms": {
+        "plain": {
+          "model": "local-rule-normalizer-v1",
+          "text": "村中有李迫·樊·温格耳者，温驯而寡过，旧望也。\n先烈恒以武功著，而先烈勇质于是就不附诸其人的身。\n其人匪特温驯已也，且睦邻而善事其妻，唯其惧内，于是村中的主妇咸谓李迫忠能事妇人，礼重如长者。\n天下人苟得阃教检束，无不扶服如鼠猬了；其处外接物，安能长王其气？是犹铁质锻的烈火，长短随锻人所命耳。\n可知密帐温帏中的教养，较诸牧师的演说，变化气质，为倍十也。\n由这观之，家有悍妻，转为男子的福；是果名为福也，则李迫的福已殊异于常人了。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 209,
+              "cjk_char_count": 182,
+              "sentence_count": 9,
+              "mean_sentence_length": 20.22,
+              "sentence_length_std": 8.3,
+              "punctuation_per_1000": 148.35,
+              "particle_per_1000": 247.25,
+              "modern_particle_per_1000": 49.45,
+              "classical_particle_per_1000": 93.41,
+              "four_char_per_1000": 214.29,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 207,
+              "cjk_char_count": 180,
+              "sentence_count": 9,
+              "mean_sentence_length": 20.0,
+              "sentence_length_std": 8.27,
+              "punctuation_per_1000": 150.0,
+              "particle_per_1000": 233.33,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 138.89,
+              "four_char_per_1000": 216.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8729,
+              "recall": 0.8827,
+              "f1": 0.8778
+            },
+            "marker_cosine_to_reference": 0.6783,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "expected_evidence": "遂",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-050",
+                  "trigger": "说",
+                  "expected_evidence": "曰",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-064",
+                  "trigger": "于是就不",
+                  "expected_evidence": "遂弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 1,
+              "miss_count": 9,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 85.8,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "bare": {
+          "model": "offline-agent-direct-v1",
+          "text": "村中有李迫·樊·温格耳者，温驯而寡过，旧望也。\n先烈恒以武功著，而先烈勇质遂不附诸其人的身。\n其人匪特温驯已也，且睦邻而善事其妻，唯其惧内，遂村中的主妇咸谓李迫忠能事妇人，礼重如长者。\n天下人苟得阃教检束，无不扶服如鼠猬了；其处外接物，安能长王其气？是犹铁质锻的烈火，长短随锻人所命耳。\n可知密帐温帏中的教养，较诸牧师的演曰，变化气质，为倍十也。\n由此观之，家有悍妻，转为男子的福；是果名为福也，则李迫的福已殊异于常人了。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 206,
+              "cjk_char_count": 179,
+              "sentence_count": 9,
+              "mean_sentence_length": 19.89,
+              "sentence_length_std": 7.99,
+              "punctuation_per_1000": 150.84,
+              "particle_per_1000": 229.05,
+              "modern_particle_per_1000": 50.28,
+              "classical_particle_per_1000": 83.8,
+              "four_char_per_1000": 212.29,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 207,
+              "cjk_char_count": 180,
+              "sentence_count": 9,
+              "mean_sentence_length": 20.0,
+              "sentence_length_std": 8.27,
+              "punctuation_per_1000": 150.0,
+              "particle_per_1000": 233.33,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 138.89,
+              "four_char_per_1000": 216.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8708,
+              "recall": 0.8659,
+              "f1": 0.8683
+            },
+            "marker_cosine_to_reference": 0.6555,
+            "length_ratio_to_input": 0.986,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "evidence": "遂"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "evidence": "此"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-050",
+                  "trigger": "说",
+                  "evidence": "曰"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-064",
+                  "trigger": "于是就不",
+                  "expected_evidence": "遂弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 4,
+              "miss_count": 6,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 84.78,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "generic": {
+          "model": "offline-agent-generic-v1",
+          "text": "村中有李迫·樊·温格耳者，温驯而寡过，旧望也。\n先烈恒以武功著，而先烈勇质遂不附诸其人之身。\n其人匪特温驯已也，且睦邻而善事其妻，唯其惧内，于是村中之主妇咸谓李迫忠能事妇人，礼重如长者。\n天下人苟得阃教检束，无不扶服如鼠猬矣；其处外接物，安能长王其气？是犹铁质锻之烈火，长短随锻人所命耳。\n可知密帐温帏中之教养，较诸牧师之演言，变化气质，为倍十也。\n由斯观之，家有悍妻，转为男子之福；是果名为福也，则李迫之福已殊异于常人矣。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 207,
+              "cjk_char_count": 180,
+              "sentence_count": 9,
+              "mean_sentence_length": 20.0,
+              "sentence_length_std": 8.27,
+              "punctuation_per_1000": 150.0,
+              "particle_per_1000": 233.33,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 138.89,
+              "four_char_per_1000": 216.67,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 207,
+              "cjk_char_count": 180,
+              "sentence_count": 9,
+              "mean_sentence_length": 20.0,
+              "sentence_length_std": 8.27,
+              "punctuation_per_1000": 150.0,
+              "particle_per_1000": 233.33,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 138.89,
+              "four_char_per_1000": 216.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9665,
+              "recall": 0.9665,
+              "f1": 0.9665
+            },
+            "marker_cosine_to_reference": 0.9942,
+            "length_ratio_to_input": 0.991,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "evidence": "遂"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "evidence": "斯"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "evidence": "矣"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-050",
+                  "trigger": "说",
+                  "expected_evidence": "曰",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-064",
+                  "trigger": "于是就不",
+                  "expected_evidence": "遂弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 4,
+              "miss_count": 6,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 96.49,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "pack": {
+          "model": "offline-agent-rule-v1",
+          "text": "村中有李迫·樊·温格耳者，温驯而寡过，旧望也。\n先烈恒以武功著，而先烈勇质遂弗附诸其人之身。\n其人匪特温驯已也，且睦邻而善事其妻，唯其惧内，遂村中之主妇咸谓李迫忠能事妇人，礼重如长者。\n天下人苟得阃教检束，无弗扶服如鼠猬了；其处外接物，安能长王其气？是犹铁质锻之烈火，长短随锻人所命耳。\n可知密帐温帏中之教养，较诸牧师之演曰，变化气质，为倍十也。\n由斯观之，家有悍妻，转为男子之福；是果名为福也，则李迫之福已殊异于常人了。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 206,
+              "cjk_char_count": 179,
+              "sentence_count": 9,
+              "mean_sentence_length": 19.89,
+              "sentence_length_std": 7.99,
+              "punctuation_per_1000": 150.84,
+              "particle_per_1000": 240.22,
+              "modern_particle_per_1000": 11.17,
+              "classical_particle_per_1000": 134.08,
+              "four_char_per_1000": 212.29,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 207,
+              "cjk_char_count": 180,
+              "sentence_count": 9,
+              "mean_sentence_length": 20.0,
+              "sentence_length_std": 8.27,
+              "punctuation_per_1000": 150.0,
+              "particle_per_1000": 233.33,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 138.89,
+              "four_char_per_1000": 216.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9213,
+              "recall": 0.9162,
+              "f1": 0.9188
+            },
+            "marker_cosine_to_reference": 0.9449,
+            "length_ratio_to_input": 0.986,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "evidence": "遂"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "evidence": "弗"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "evidence": "斯"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-050",
+                  "trigger": "说",
+                  "evidence": "曰"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-064",
+                  "trigger": "于是就不",
+                  "evidence": "遂弗"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 6,
+              "miss_count": 4,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 94.0,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "research": {
+          "model": "current-agent-research-guided-v1",
+          "text": "村中有李迫·樊·温格耳者，温驯而寡过，旧家子也。先烈恒以武功著，而勇质独不附于其身。其人匪特温驯已也，且睦邻而善事其妻；唯其惧内，故村中主妇咸谓李迫忠能事妇人，礼重如长者。天下人苟得阃教检束，无不扶服如鼠猬者；其出外接物，安能长王其气？是犹铁质入于洪炉，长短刚柔，一随锻者之命耳。可知密帐温帏中之教养，较之牧师之演说，其变化气质，为倍十也。由是观之，家有悍妻，转为男子之福；是果名福，则李迫之福，固已特异于常人矣。外史氏曰：阃令之严，甚于炉火；李迫之柔，亦适以成其福耳。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 235,
+              "cjk_char_count": 201,
+              "sentence_count": 12,
+              "mean_sentence_length": 16.75,
+              "sentence_length_std": 4.4,
+              "punctuation_per_1000": 169.15,
+              "particle_per_1000": 238.81,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 154.23,
+              "four_char_per_1000": 213.93,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 207,
+              "cjk_char_count": 180,
+              "sentence_count": 9,
+              "mean_sentence_length": 20.0,
+              "sentence_length_std": 8.27,
+              "punctuation_per_1000": 150.0,
+              "particle_per_1000": 233.33,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 138.89,
+              "four_char_per_1000": 216.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.685,
+              "recall": 0.7654,
+              "f1": 0.723
+            },
+            "marker_cosine_to_reference": 0.953,
+            "length_ratio_to_input": 1.098,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-050",
+                  "trigger": "说",
+                  "evidence": "曰"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "evidence": "矣"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "expected_evidence": "遂",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-064",
+                  "trigger": "于是就不",
+                  "expected_evidence": "遂弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 3,
+              "miss_count": 7,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 91.32,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。",
+            "research_audit": [
+              {
+                "rule_id": "RR-LIN-01",
+                "type": "comic_irony_intensification",
+                "scope": "强化既有惧内反讽，不改变人物关系。"
+              },
+              {
+                "rule_id": "RR-LIN-04",
+                "type": "narrator_commentary",
+                "scope": "段末评点句，与叙事事实分层。"
+              }
+            ],
+            "generation_method": "current_agent_authored_research_guided_calibration",
+            "research_layer": "lin_shu_research_qian_zheng_v1"
+          },
+          "research_rule_ids": [
+            "RR-LIN-01",
+            "RR-LIN-04",
+            "RR-LIN-07"
+          ],
+          "audit": [
+            {
+              "rule_id": "RR-LIN-01",
+              "type": "comic_irony_intensification",
+              "scope": "强化既有惧内反讽，不改变人物关系。"
+            },
+            {
+              "rule_id": "RR-LIN-04",
+              "type": "narrator_commentary",
+              "scope": "段末评点句，与叙事事实分层。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 3,
+      "source_locator": {
+        "work": "拊掌录",
+        "chapter": "李迫大梦",
+        "page": "1",
+        "segment_id": "seg_5f581017f63747ee9f1300f18d78b5b2",
+        "chunk_index": 0
+      },
+      "arms": {
+        "plain": {
+          "model": "local-rule-normalizer-v1",
+          "text": "李迫每出，遇邻妇，辄呜呜自鸣其苦趣；于是邻妇怜之，偶聚，亦诮其妻为过举。\n其村中小儿见李迫驯而不忤，辄噪随其后，与的调诙。\n李迫的处儿中，亦水乳，百窘不见忤状，且助的戏，告以古红人的事迹，小儿听者津津然。\n于是李迫每出，则群儿引襟而行，履迹相续，或直趣其背，拈其须，虽狎不怒。\n至于狞狗见之，亦噤而不吠，似悦的也。\n李迫的见重于村人如这，而独惰于治生。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 171,
+              "cjk_char_count": 145,
+              "sentence_count": 7,
+              "mean_sentence_length": 20.71,
+              "sentence_length_std": 7.23,
+              "punctuation_per_1000": 179.31,
+              "particle_per_1000": 234.48,
+              "modern_particle_per_1000": 41.38,
+              "classical_particle_per_1000": 110.34,
+              "four_char_per_1000": 186.21,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 171,
+              "cjk_char_count": 145,
+              "sentence_count": 7,
+              "mean_sentence_length": 20.71,
+              "sentence_length_std": 7.23,
+              "punctuation_per_1000": 179.31,
+              "particle_per_1000": 241.38,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 165.52,
+              "four_char_per_1000": 186.21,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.875,
+              "recall": 0.875,
+              "f1": 0.875
+            },
+            "marker_cosine_to_reference": 0.7368,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 1,
+              "miss_count": 4,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 87.38,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "bare": {
+          "model": "offline-agent-direct-v1",
+          "text": "李迫每出，遇邻妇，辄呜呜自鸣其苦趣；遂邻妇怜之，偶聚，亦诮其妻为过举。\n其村中小儿见李迫驯而不忤，辄噪随其后，与的调诙。\n李迫的处儿中，亦水乳，百窘不见忤状，且助的戏，告以古红人的事迹，小儿听者津津然。\n遂李迫每出，则群儿引襟而行，履迹相续，或直趣其背，拈其须，虽狎不怒。\n至于狞狗见之，亦噤而不吠，似悦的也。\n李迫的见重于村人如此，而独惰于治生。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 169,
+              "cjk_char_count": 143,
+              "sentence_count": 7,
+              "mean_sentence_length": 20.43,
+              "sentence_length_std": 7.19,
+              "punctuation_per_1000": 181.82,
+              "particle_per_1000": 216.78,
+              "modern_particle_per_1000": 41.96,
+              "classical_particle_per_1000": 97.9,
+              "four_char_per_1000": 188.81,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 171,
+              "cjk_char_count": 145,
+              "sentence_count": 7,
+              "mean_sentence_length": 20.71,
+              "sentence_length_std": 7.23,
+              "punctuation_per_1000": 179.31,
+              "particle_per_1000": 241.38,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 165.52,
+              "four_char_per_1000": 186.21,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8592,
+              "recall": 0.8472,
+              "f1": 0.8531
+            },
+            "marker_cosine_to_reference": 0.6855,
+            "length_ratio_to_input": 0.989,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "evidence": "此"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 2,
+              "miss_count": 3,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 85.32,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "generic": {
+          "model": "offline-agent-generic-v1",
+          "text": "李迫每出，遇邻妇，辄呜呜自鸣其苦趣；于是邻妇怜之，偶聚，亦诮其妻为过举。\n其村中小儿见李迫驯而不忤，辄噪随其后，与之调诙。\n李迫之处儿中，亦水乳，百窘不见忤状，且助之戏，告以古红人之事迹，小儿听者津津然。\n于是李迫每出，则群儿引襟而行，履迹相续，或直趣其背，拈其须，虽狎不怒。\n至于狞狗见之，亦噤而不吠，似悦之也。\n李迫之见重于村人如斯，而独惰于治生。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 171,
+              "cjk_char_count": 145,
+              "sentence_count": 7,
+              "mean_sentence_length": 20.71,
+              "sentence_length_std": 7.23,
+              "punctuation_per_1000": 179.31,
+              "particle_per_1000": 227.59,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 151.72,
+              "four_char_per_1000": 186.21,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 171,
+              "cjk_char_count": 145,
+              "sentence_count": 7,
+              "mean_sentence_length": 20.71,
+              "sentence_length_std": 7.23,
+              "punctuation_per_1000": 179.31,
+              "particle_per_1000": 241.38,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 165.52,
+              "four_char_per_1000": 186.21,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9583,
+              "recall": 0.9583,
+              "f1": 0.9583
+            },
+            "marker_cosine_to_reference": 0.9873,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "evidence": "斯"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 2,
+              "miss_count": 3,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 96.23,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "pack": {
+          "model": "offline-agent-rule-v1",
+          "text": "李迫每出，遇邻妇，辄呜呜自鸣其苦趣；遂邻妇怜之，偶聚，亦诮其妻为过举。\n其村中小儿见李迫驯而弗忤，辄噪随其后，与之调诙。\n李迫之处儿中，亦水乳，百窘弗见忤状，且助之戏，告以古红人之事迹，小儿听者津津然。\n遂李迫每出，则群儿引襟而行，履迹相续，或直趣其背，拈其须，虽狎弗怒。\n至于狞狗见之，亦噤而弗吠，似悦之也。\n李迫之见重于村人如斯，而独惰于治生。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 169,
+              "cjk_char_count": 143,
+              "sentence_count": 7,
+              "mean_sentence_length": 20.43,
+              "sentence_length_std": 7.19,
+              "punctuation_per_1000": 181.82,
+              "particle_per_1000": 244.76,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 167.83,
+              "four_char_per_1000": 188.81,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 171,
+              "cjk_char_count": 145,
+              "sentence_count": 7,
+              "mean_sentence_length": 20.71,
+              "sentence_length_std": 7.23,
+              "punctuation_per_1000": 179.31,
+              "particle_per_1000": 241.38,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 165.52,
+              "four_char_per_1000": 186.21,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9296,
+              "recall": 0.9167,
+              "f1": 0.9231
+            },
+            "marker_cosine_to_reference": 0.9488,
+            "length_ratio_to_input": 0.989,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "evidence": "弗"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "evidence": "斯"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 3,
+              "miss_count": 2,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 94.24,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "research": {
+          "model": "current-agent-research-guided-v1",
+          "text": "李迫每出，遇邻妇，辄呜呜自鸣其苦趣；邻妇怜之，偶聚，亦诮其妻为过举。村中群儿见李迫驯而不忤，辄噪随其后，与之调诙。李迫之处儿曹中，亦水乳相融，百窘不见忤色；且助之戏，告以古红人事迹，小儿听者津津然。于是李迫每出，群儿即引襟随行，履迹相续；或直前趣其背，拈其须，虽狎之而不怒。至于狞狗见之，亦噤而不吠，似悦之者。儿曹益大喜，狗亦摇尾不去。李迫见重于村人如此，而独惰于治生。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 185,
+              "cjk_char_count": 157,
+              "sentence_count": 10,
+              "mean_sentence_length": 15.7,
+              "sentence_length_std": 2.49,
+              "punctuation_per_1000": 178.34,
+              "particle_per_1000": 178.34,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 121.02,
+              "four_char_per_1000": 178.34,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 171,
+              "cjk_char_count": 145,
+              "sentence_count": 7,
+              "mean_sentence_length": 20.71,
+              "sentence_length_std": 7.23,
+              "punctuation_per_1000": 179.31,
+              "particle_per_1000": 241.38,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 165.52,
+              "four_char_per_1000": 186.21,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.75,
+              "recall": 0.8125,
+              "f1": 0.78
+            },
+            "marker_cosine_to_reference": 0.9535,
+            "length_ratio_to_input": 1.051,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "evidence": "此"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 2,
+              "miss_count": 3,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 92.0,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。",
+            "research_audit": [
+              {
+                "rule_id": "RR-LIN-01",
+                "type": "scene_liveliness",
+                "scope": "在既有儿童追随、狞狗不吠的情节内补一句群儿与狗的反应，不新增事件。"
+              },
+              {
+                "rule_id": "RR-LIN-02",
+                "type": "reaction_balance",
+                "scope": "以短反应平衡群像场面。"
+              }
+            ],
+            "generation_method": "current_agent_authored_research_guided_calibration",
+            "research_layer": "lin_shu_research_qian_zheng_v1"
+          },
+          "research_rule_ids": [
+            "RR-LIN-01",
+            "RR-LIN-02",
+            "RR-LIN-07"
+          ],
+          "audit": [
+            {
+              "rule_id": "RR-LIN-01",
+              "type": "scene_liveliness",
+              "scope": "在既有儿童追随、狞狗不吠的情节内补一句群儿与狗的反应，不新增事件。"
+            },
+            {
+              "rule_id": "RR-LIN-02",
+              "type": "reaction_balance",
+              "scope": "以短反应平衡群像场面。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 4,
+      "source_locator": {
+        "work": "拊掌录",
+        "chapter": "李迫大梦",
+        "page": "1",
+        "segment_id": "seg_7cc8fd2317d54e8795d6666ab9fa2a5b",
+        "chunk_index": 0
+      },
+      "arms": {
+        "plain": {
+          "model": "local-rule-normalizer-v1",
+          "text": "李迫的为人，固非惰，譬如垂竿钓鱼，竟日不得一鱼，李迫亦夷然无忤；有时荷枪登峰入谷，穷日至晚，得数松鼠，即以为足，我无",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 58,
+              "cjk_char_count": 49,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.5,
+              "sentence_length_std": 2.5,
+              "punctuation_per_1000": 183.67,
+              "particle_per_1000": 102.04,
+              "modern_particle_per_1000": 20.41,
+              "classical_particle_per_1000": 20.41,
+              "four_char_per_1000": 183.67,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 58,
+              "cjk_char_count": 49,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.5,
+              "sentence_length_std": 2.5,
+              "punctuation_per_1000": 183.67,
+              "particle_per_1000": 102.04,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 40.82,
+              "four_char_per_1000": 183.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9167,
+              "recall": 0.9167,
+              "f1": 0.9167
+            },
+            "marker_cosine_to_reference": 0.875,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-020",
+                  "trigger": "我",
+                  "expected_evidence": "余",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-051",
+                  "trigger": "我",
+                  "expected_evidence": "吾",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-074",
+                  "trigger": "我",
+                  "expected_evidence": "吾焉",
+                  "source": "黑奴吁天录 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 6,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 92.17,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "bare": {
+          "model": "offline-agent-direct-v1",
+          "text": "李迫的为人，固非惰，譬如垂竿钓鱼，竟日不得一鱼，李迫亦夷然无忤；有时荷枪登峰入谷，穷日至晚，得数松鼠，即以为足，我无",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 58,
+              "cjk_char_count": 49,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.5,
+              "sentence_length_std": 2.5,
+              "punctuation_per_1000": 183.67,
+              "particle_per_1000": 102.04,
+              "modern_particle_per_1000": 20.41,
+              "classical_particle_per_1000": 20.41,
+              "four_char_per_1000": 183.67,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 58,
+              "cjk_char_count": 49,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.5,
+              "sentence_length_std": 2.5,
+              "punctuation_per_1000": 183.67,
+              "particle_per_1000": 102.04,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 40.82,
+              "four_char_per_1000": 183.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9167,
+              "recall": 0.9167,
+              "f1": 0.9167
+            },
+            "marker_cosine_to_reference": 0.875,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-020",
+                  "trigger": "我",
+                  "expected_evidence": "余",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-051",
+                  "trigger": "我",
+                  "expected_evidence": "吾",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-074",
+                  "trigger": "我",
+                  "expected_evidence": "吾焉",
+                  "source": "黑奴吁天录 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 6,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 92.17,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "generic": {
+          "model": "offline-agent-generic-v1",
+          "text": "李迫之为人，固非惰，譬如垂竿钓鱼，竟日不得一鱼，李迫亦夷然无忤；有时荷枪登峰入谷，穷日至晚，得数松鼠，即以为足，我无",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 58,
+              "cjk_char_count": 49,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.5,
+              "sentence_length_std": 2.5,
+              "punctuation_per_1000": 183.67,
+              "particle_per_1000": 102.04,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 40.82,
+              "four_char_per_1000": 183.67,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 58,
+              "cjk_char_count": 49,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.5,
+              "sentence_length_std": 2.5,
+              "punctuation_per_1000": 183.67,
+              "particle_per_1000": 102.04,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 40.82,
+              "four_char_per_1000": 183.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9583,
+              "recall": 0.9583,
+              "f1": 0.9583
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-020",
+                  "trigger": "我",
+                  "expected_evidence": "余",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-051",
+                  "trigger": "我",
+                  "expected_evidence": "吾",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-074",
+                  "trigger": "我",
+                  "expected_evidence": "吾焉",
+                  "source": "黑奴吁天录 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 1,
+              "miss_count": 5,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 96.58,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "pack": {
+          "model": "offline-agent-rule-v1",
+          "text": "李迫之为人，固非惰，譬如垂竿钓鱼，竟日弗得一鱼，李迫亦夷然无忤；有时荷枪登峰入谷，穷日至晚，得数松鼠，即以为足，余无",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 58,
+              "cjk_char_count": 49,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.5,
+              "sentence_length_std": 2.5,
+              "punctuation_per_1000": 183.67,
+              "particle_per_1000": 122.45,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 61.22,
+              "four_char_per_1000": 183.67,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 58,
+              "cjk_char_count": 49,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.5,
+              "sentence_length_std": 2.5,
+              "punctuation_per_1000": 183.67,
+              "particle_per_1000": 102.04,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 40.82,
+              "four_char_per_1000": 183.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9583,
+              "recall": 0.9583,
+              "f1": 0.9583
+            },
+            "marker_cosine_to_reference": 0.9428,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "evidence": "弗"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-020",
+                  "trigger": "我",
+                  "evidence": "余"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-051",
+                  "trigger": "我",
+                  "expected_evidence": "吾",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-074",
+                  "trigger": "我",
+                  "expected_evidence": "吾焉",
+                  "source": "黑奴吁天录 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 3,
+              "miss_count": 3,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 94.98,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "research": {
+          "model": "current-agent-research-guided-v1",
+          "text": "李迫之为人，固非惰。譬如垂竿钓鱼，竟日不得一鱼，李迫亦夷然无忤；有时荷枪登峰入谷，穷日至晚，得数松鼠，即以为足。我无〔输入片段至此中断；缺字不补，不代为续写〕",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 79,
+              "cjk_char_count": 66,
+              "sentence_count": 5,
+              "mean_sentence_length": 13.2,
+              "sentence_length_std": 5.19,
+              "punctuation_per_1000": 196.97,
+              "particle_per_1000": 90.91,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 30.3,
+              "four_char_per_1000": 196.97,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 58,
+              "cjk_char_count": 49,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.5,
+              "sentence_length_std": 2.5,
+              "punctuation_per_1000": 183.67,
+              "particle_per_1000": 102.04,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 40.82,
+              "four_char_per_1000": 183.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.7077,
+              "recall": 0.9583,
+              "f1": 0.8142
+            },
+            "marker_cosine_to_reference": 0.9723,
+            "length_ratio_to_input": 1.362,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-020",
+                  "trigger": "我",
+                  "expected_evidence": "余",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-051",
+                  "trigger": "我",
+                  "expected_evidence": "吾",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-074",
+                  "trigger": "我",
+                  "expected_evidence": "吾焉",
+                  "source": "黑奴吁天录 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 1,
+              "miss_count": 5,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 95.14,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。",
+            "research_audit": [
+              {
+                "rule_id": "RR-LIN-09",
+                "type": "truncation_marker",
+                "scope": "输入在“我无”处截断；保留残字并加缺失标记，不猜测缺文。"
+              }
+            ],
+            "generation_method": "current_agent_authored_research_guided_calibration",
+            "research_layer": "lin_shu_research_qian_zheng_v1"
+          },
+          "research_rule_ids": [
+            "RR-LIN-07",
+            "RR-LIN-09"
+          ],
+          "audit": [
+            {
+              "rule_id": "RR-LIN-09",
+              "type": "truncation_marker",
+              "scope": "输入在“我无”处截断；保留残字并加缺失标记，不猜测缺文。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 5,
+      "source_locator": {
+        "work": "拊掌录",
+        "chapter": "李迫大梦",
+        "page": "1",
+        "segment_id": "seg_137d731980de4941b33ed2154adfcde3",
+        "chunk_index": 0
+      },
+      "arms": {
+        "plain": {
+          "model": "local-rule-normalizer-v1",
+          "text": "冀也。\n若邻居有事，则悉力助之，虽秽恶的役及打稻编篱，均踊跃勉趋其事，无有所却。\n妇人苟授以笺柬，那即为邮，凡其夫所不屑为，苟授李迫，李迫咸诺。\n总言之：盖李迫忠于为人，而惰于为己的。\n苟自行其田，则推却退衄以为苦，自云：“我田硗，举村田殆我田为至硗，即使力耕，岁获亦否。\n”因的己田的篱委于泥滓，所畜牛即自啮其园蔬，李迫无恤也。\n盖李迫的田，稂莠的长，如得人培植的力，日值增高。\n李迫有时亦奋迅将行田，而天雨又适至了。\n因的广田都荒，独留二亩莳秣及薯蓣而已。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 222,
+              "cjk_char_count": 188,
+              "sentence_count": 9,
+              "mean_sentence_length": 20.89,
+              "sentence_length_std": 9.12,
+              "punctuation_per_1000": 180.85,
+              "particle_per_1000": 228.72,
+              "modern_particle_per_1000": 47.87,
+              "classical_particle_per_1000": 69.15,
+              "four_char_per_1000": 186.17,
+              "dialogue_ratio": 0.122
+            },
+            "reference_metrics": {
+              "char_count": 223,
+              "cjk_char_count": 189,
+              "sentence_count": 9,
+              "mean_sentence_length": 21.0,
+              "sentence_length_std": 9.07,
+              "punctuation_per_1000": 179.89,
+              "particle_per_1000": 227.51,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 121.69,
+              "four_char_per_1000": 185.19,
+              "dialogue_ratio": 0.117
+            },
+            "char_bigram_f1": {
+              "precision": 0.861,
+              "recall": 0.8564,
+              "f1": 0.8587
+            },
+            "marker_cosine_to_reference": 0.6675,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-001",
+                  "trigger": "都",
+                  "expected_evidence": "皆",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-008",
+                  "trigger": "那",
+                  "expected_evidence": "彼",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-020",
+                  "trigger": "我",
+                  "expected_evidence": "余",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-051",
+                  "trigger": "我",
+                  "expected_evidence": "吾",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-074",
+                  "trigger": "我",
+                  "expected_evidence": "吾焉",
+                  "source": "黑奴吁天录 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 1,
+              "miss_count": 8,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 85.08,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "bare": {
+          "model": "offline-agent-direct-v1",
+          "text": "冀也。\n若邻居有事，则悉力助之，虽秽恶的役及打稻编篱，均踊跃勉趋其事，无有所却。\n妇人苟授以笺柬，彼即为邮，凡其夫所不屑为，苟授李迫，李迫咸诺。\n总言之：盖李迫忠于为人，而惰于为己的。\n苟自行其田，则推却退衄以为苦，自云：“我田硗，举村田殆我田为至硗，即使力耕，岁获亦否。\n”因的己田的篱委于泥滓，所畜牛即自啮其园蔬，李迫无恤也。\n盖李迫的田，稂莠的长，如得人培植的力，日值增高。\n李迫有时亦奋迅将行田，而天雨又适至了。\n因的广田都荒，独留二亩莳秣及薯蓣而已。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 222,
+              "cjk_char_count": 188,
+              "sentence_count": 9,
+              "mean_sentence_length": 20.89,
+              "sentence_length_std": 9.12,
+              "punctuation_per_1000": 180.85,
+              "particle_per_1000": 223.4,
+              "modern_particle_per_1000": 47.87,
+              "classical_particle_per_1000": 69.15,
+              "four_char_per_1000": 186.17,
+              "dialogue_ratio": 0.122
+            },
+            "reference_metrics": {
+              "char_count": 223,
+              "cjk_char_count": 189,
+              "sentence_count": 9,
+              "mean_sentence_length": 21.0,
+              "sentence_length_std": 9.07,
+              "punctuation_per_1000": 179.89,
+              "particle_per_1000": 227.51,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 121.69,
+              "four_char_per_1000": 185.19,
+              "dialogue_ratio": 0.117
+            },
+            "char_bigram_f1": {
+              "precision": 0.8717,
+              "recall": 0.867,
+              "f1": 0.8693
+            },
+            "marker_cosine_to_reference": 0.6695,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-008",
+                  "trigger": "那",
+                  "evidence": "彼"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-001",
+                  "trigger": "都",
+                  "expected_evidence": "皆",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-020",
+                  "trigger": "我",
+                  "expected_evidence": "余",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-051",
+                  "trigger": "我",
+                  "expected_evidence": "吾",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-074",
+                  "trigger": "我",
+                  "expected_evidence": "吾焉",
+                  "source": "黑奴吁天录 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 2,
+              "miss_count": 7,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 85.37,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "generic": {
+          "model": "offline-agent-generic-v1",
+          "text": "冀也。\n若邻居有事，则悉力助之，虽秽恶之役及打稻编篱，均踊跃勉趋其事，无有所却。\n妇人苟授以笺柬，彼即为邮，凡其夫所不屑为，苟授李迫，李迫咸诺。\n总言之：盖李迫忠于为人，而惰于为己之。\n苟自行其田，则推却退衄以为苦，自云：“我田硗，举村田殆我田为至硗，即使力耕，岁获亦否。\n”因之己田之篱委于泥滓，所畜牛即自啮其园蔬，李迫无恤也。\n盖李迫之田，稂莠之长，如得人培植之力，日值增高。\n李迫有时亦奋迅将行田，而天雨又适至矣。\n因之广田都荒，独留二亩莳秣及薯蓣而已。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 222,
+              "cjk_char_count": 188,
+              "sentence_count": 9,
+              "mean_sentence_length": 20.89,
+              "sentence_length_std": 9.12,
+              "punctuation_per_1000": 180.85,
+              "particle_per_1000": 223.4,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 117.02,
+              "four_char_per_1000": 186.17,
+              "dialogue_ratio": 0.122
+            },
+            "reference_metrics": {
+              "char_count": 223,
+              "cjk_char_count": 189,
+              "sentence_count": 9,
+              "mean_sentence_length": 21.0,
+              "sentence_length_std": 9.07,
+              "punctuation_per_1000": 179.89,
+              "particle_per_1000": 227.51,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 121.69,
+              "four_char_per_1000": 185.19,
+              "dialogue_ratio": 0.117
+            },
+            "char_bigram_f1": {
+              "precision": 0.9572,
+              "recall": 0.9521,
+              "f1": 0.9547
+            },
+            "marker_cosine_to_reference": 0.9878,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-008",
+                  "trigger": "那",
+                  "evidence": "彼"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "evidence": "矣"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-001",
+                  "trigger": "都",
+                  "expected_evidence": "皆",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-020",
+                  "trigger": "我",
+                  "expected_evidence": "余",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-051",
+                  "trigger": "我",
+                  "expected_evidence": "吾",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-074",
+                  "trigger": "我",
+                  "expected_evidence": "吾焉",
+                  "source": "黑奴吁天录 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 3,
+              "miss_count": 6,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 96.16,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "pack": {
+          "model": "offline-agent-rule-v1",
+          "text": "冀也。\n若邻居有事，则悉力助之，虽秽恶之役及打稻编篱，均踊跃勉趋其事，无有所却。\n妇人苟授以笺柬，彼即为邮，凡其夫所弗屑为，苟授李迫，李迫咸诺。\n总言之：盖李迫忠于为人，而惰于为己之。\n苟自行其田，则推却退衄以为苦，自云：“余田硗，举村田殆余田为至硗，即使力耕，岁获亦否。\n”因之己田之篱委于泥滓，所畜牛即自啮其园蔬，李迫无恤也。\n盖李迫之田，稂莠之长，如得人培植之力，日值增高。\n李迫有时亦奋迅将行田，而天雨又适至了。\n因之广田皆荒，独留二亩莳秣及薯蓣而已。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 222,
+              "cjk_char_count": 188,
+              "sentence_count": 9,
+              "mean_sentence_length": 20.89,
+              "sentence_length_std": 9.12,
+              "punctuation_per_1000": 180.85,
+              "particle_per_1000": 228.72,
+              "modern_particle_per_1000": 5.32,
+              "classical_particle_per_1000": 117.02,
+              "four_char_per_1000": 186.17,
+              "dialogue_ratio": 0.122
+            },
+            "reference_metrics": {
+              "char_count": 223,
+              "cjk_char_count": 189,
+              "sentence_count": 9,
+              "mean_sentence_length": 21.0,
+              "sentence_length_std": 9.07,
+              "punctuation_per_1000": 179.89,
+              "particle_per_1000": 227.51,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 121.69,
+              "four_char_per_1000": 185.19,
+              "dialogue_ratio": 0.117
+            },
+            "char_bigram_f1": {
+              "precision": 0.9465,
+              "recall": 0.9415,
+              "f1": 0.944
+            },
+            "marker_cosine_to_reference": 0.9853,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-001",
+                  "trigger": "都",
+                  "evidence": "皆"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-008",
+                  "trigger": "那",
+                  "evidence": "彼"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "evidence": "弗"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-020",
+                  "trigger": "我",
+                  "evidence": "余"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-051",
+                  "trigger": "我",
+                  "expected_evidence": "吾",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-074",
+                  "trigger": "我",
+                  "expected_evidence": "吾焉",
+                  "source": "黑奴吁天录 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 5,
+              "miss_count": 4,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 95.86,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "research": {
+          "model": "current-agent-research-guided-v1",
+          "text": "冀也。若邻居有事，则悉力助之；虽秽恶之役，及打稻编篱，均踊跃勉趋其事，无有所却。妇人苟授以笺柬，彼即为邮；凡其夫所不屑为者，苟以属李迫，李迫咸诺。要而言之，李迫忠于为人，而惰于为己。苟使自治其田，则推却退衄，引为大苦，自云：“我田硗瘠，举村田殆无逾我田者；虽力耕，岁获亦薄。”以故己田之篱，委于泥滓；所畜牛即自啮其园蔬，李迫无恤也。盖李迫之田，稂莠之长，若得人培植，日可增高。李迫有时亦奋迅将行田，而天雨适至，遂复中止。因之广田都荒，唯留二亩莳秣及薯蓣而已。外史氏曰：宁为他人竭力，不肯为己田一顾；李迫之惰，非不能也，意不在也。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 264,
+              "cjk_char_count": 220,
+              "sentence_count": 15,
+              "mean_sentence_length": 14.67,
+              "sentence_length_std": 6.35,
+              "punctuation_per_1000": 200.0,
+              "particle_per_1000": 222.73,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 109.09,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.098
+            },
+            "reference_metrics": {
+              "char_count": 223,
+              "cjk_char_count": 189,
+              "sentence_count": 9,
+              "mean_sentence_length": 21.0,
+              "sentence_length_std": 9.07,
+              "punctuation_per_1000": 179.89,
+              "particle_per_1000": 227.51,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 121.69,
+              "four_char_per_1000": 185.19,
+              "dialogue_ratio": 0.117
+            },
+            "char_bigram_f1": {
+              "precision": 0.6484,
+              "recall": 0.7553,
+              "f1": 0.6978
+            },
+            "marker_cosine_to_reference": 0.9082,
+            "length_ratio_to_input": 1.148,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-008",
+                  "trigger": "那",
+                  "evidence": "彼"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-001",
+                  "trigger": "都",
+                  "expected_evidence": "皆",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-020",
+                  "trigger": "我",
+                  "expected_evidence": "余",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-051",
+                  "trigger": "我",
+                  "expected_evidence": "吾",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-074",
+                  "trigger": "我",
+                  "expected_evidence": "吾焉",
+                  "source": "黑奴吁天录 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-018",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 2,
+              "miss_count": 7,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 90.13,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。",
+            "research_audit": [
+              {
+                "rule_id": "RR-LIN-04",
+                "type": "narrator_commentary",
+                "scope": "段末评点收束，仅就本段助人而惰于治己的事实引申。"
+              }
+            ],
+            "generation_method": "current_agent_authored_research_guided_calibration",
+            "research_layer": "lin_shu_research_qian_zheng_v1"
+          },
+          "research_rule_ids": [
+            "RR-LIN-04",
+            "RR-LIN-07"
+          ],
+          "audit": [
+            {
+              "rule_id": "RR-LIN-04",
+              "type": "narrator_commentary",
+              "scope": "段末评点收束，仅就本段助人而惰于治己的事实引申。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_index": 6,
+      "source_locator": {
+        "work": "拊掌录",
+        "chapter": "李迫大梦",
+        "page": "1",
+        "segment_id": "seg_43426743acb440c5a591fbbc8b5ea434",
+        "chunk_index": 0
+      },
+      "arms": {
+        "plain": {
+          "model": "local-rule-normalizer-v1",
+          "text": "李迫的子，褴缕如孤露。\n子说小李迫，性质于是就酷肖其父，袭其父的旧衣，宛然一李迫也。\n出辄随母的跟，服其父的敝裤，裤巨，则以手引之，犹贵妇人在雨中的自引其裙裾然。\n然李迫者，乐天人也，长日汶汶，似机轴的上濡膏满之，溃不能动；自谓人生度这时世，平安无忧患事也。\n食辄不检，遇其贱而易得者即需为日食，意受一辨尼的馁甘也，若力一金镑的工，则为惫。\n长日摇首噫气，悠悠然心安而理得，设非其妻日呶呶用力攻其耳，则李迫于人间初无忧烦的事。\n李迫一举一动，其妻必丑诋之，习为常事而已。\n方其受诋时，李迫则耸肩举目，摇首而他顾，久于是就成为恒性。\n然尚巧藏而诡笑，不你，亦得詈责。\n久的无术，于是就潜出舍外而避之。\n所云舍外，盖直万古怕妇的人乐土也。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 307,
+              "cjk_char_count": 266,
+              "sentence_count": 12,
+              "mean_sentence_length": 22.17,
+              "sentence_length_std": 9.16,
+              "punctuation_per_1000": 154.14,
+              "particle_per_1000": 240.6,
+              "modern_particle_per_1000": 41.35,
+              "classical_particle_per_1000": 93.98,
+              "four_char_per_1000": 203.01,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 301,
+              "cjk_char_count": 260,
+              "sentence_count": 12,
+              "mean_sentence_length": 21.67,
+              "sentence_length_std": 9.23,
+              "punctuation_per_1000": 157.69,
+              "particle_per_1000": 219.23,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 126.92,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8491,
+              "recall": 0.8687,
+              "f1": 0.8588
+            },
+            "marker_cosine_to_reference": 0.6449,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "expected_evidence": "遂",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-013",
+                  "trigger": "你",
+                  "expected_evidence": "汝",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-021",
+                  "trigger": "你",
+                  "expected_evidence": "尔",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-050",
+                  "trigger": "说",
+                  "expected_evidence": "曰",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 1,
+              "miss_count": 9,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 84.45,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "bare": {
+          "model": "offline-agent-direct-v1",
+          "text": "李迫的子，褴缕如孤露。\n子曰小李迫，性质遂酷肖其父，袭其父的旧衣，宛然一李迫也。\n出辄随母的跟，服其父的敝裤，裤巨，则以手引之，犹贵妇人在雨中的自引其裙裾然。\n然李迫者，乐天人也，长日汶汶，似机轴的上濡膏满之，溃不能动；自谓人生度此时世，平安无忧患事也。\n食辄不检，遇其贱而易得者即需为日食，意受一辨尼的馁甘也，若力一金镑的工，则为惫。\n长日摇首噫气，悠悠然心安而理得，设非其妻日呶呶用力攻其耳，则李迫于人间初无忧烦的事。\n李迫一举一动，其妻必丑诋之，习为常事而已。\n方其受诋时，李迫则耸肩举目，摇首而彼顾，久遂成为恒性。\n然尚巧藏而诡笑，不你，亦得詈责。\n久的无术，遂潜出舍外而避之。\n所云舍外，盖直万古怕妇的人乐土也。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 301,
+              "cjk_char_count": 260,
+              "sentence_count": 12,
+              "mean_sentence_length": 21.67,
+              "sentence_length_std": 9.23,
+              "punctuation_per_1000": 157.69,
+              "particle_per_1000": 215.38,
+              "modern_particle_per_1000": 42.31,
+              "classical_particle_per_1000": 84.62,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 301,
+              "cjk_char_count": 260,
+              "sentence_count": 12,
+              "mean_sentence_length": 21.67,
+              "sentence_length_std": 9.23,
+              "punctuation_per_1000": 157.69,
+              "particle_per_1000": 219.23,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 126.92,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8764,
+              "recall": 0.8764,
+              "f1": 0.8764
+            },
+            "marker_cosine_to_reference": 0.6589,
+            "length_ratio_to_input": 0.981,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "evidence": "遂"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "evidence": "此"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-050",
+                  "trigger": "说",
+                  "evidence": "曰"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-013",
+                  "trigger": "你",
+                  "expected_evidence": "汝",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-021",
+                  "trigger": "你",
+                  "expected_evidence": "尔",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 4,
+              "miss_count": 6,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 84.99,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "generic": {
+          "model": "offline-agent-generic-v1",
+          "text": "李迫之子，褴缕如孤露。\n子言小李迫，性质遂酷肖其父，袭其父之旧衣，宛然一李迫也。\n出辄随母之跟，服其父之敝裤，裤巨，则以手引之，犹贵妇人在雨中之自引其裙裾然。\n然李迫者，乐天人也，长日汶汶，似机轴之上濡膏满之，溃不能动；自谓人生度斯时世，平安无忧患事也。\n食辄不检，遇其贱而易得者即需为日食，意受一辨尼之馁甘也，若力一金镑之工，则为惫。\n长日摇首噫气，悠悠然心安而理得，设非其妻日呶呶用力攻其耳，则李迫于人间初无忧烦之事。\n李迫一举一动，其妻必丑诋之，习为常事而已。\n方其受诋时，李迫则耸肩举目，摇首而其顾，久遂成为恒性。\n然尚巧藏而诡笑，不你，亦得詈责。\n久之无术，遂潜出舍外而避之。\n所云舍外，盖直万古怕妇之人乐土也。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 301,
+              "cjk_char_count": 260,
+              "sentence_count": 12,
+              "mean_sentence_length": 21.67,
+              "sentence_length_std": 9.23,
+              "punctuation_per_1000": 157.69,
+              "particle_per_1000": 219.23,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 130.77,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 301,
+              "cjk_char_count": 260,
+              "sentence_count": 12,
+              "mean_sentence_length": 21.67,
+              "sentence_length_std": 9.23,
+              "punctuation_per_1000": 157.69,
+              "particle_per_1000": 219.23,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 126.92,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9459,
+              "recall": 0.9459,
+              "f1": 0.9459
+            },
+            "marker_cosine_to_reference": 0.977,
+            "length_ratio_to_input": 0.981,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "evidence": "遂"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "evidence": "斯"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-013",
+                  "trigger": "你",
+                  "expected_evidence": "汝",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-021",
+                  "trigger": "你",
+                  "expected_evidence": "尔",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-050",
+                  "trigger": "说",
+                  "expected_evidence": "曰",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 3,
+              "miss_count": 7,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 95.43,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "pack": {
+          "model": "offline-agent-rule-v1",
+          "text": "李迫之子，褴缕如孤露。\n子曰小李迫，性质遂酷肖其父，袭其父之旧衣，宛然一李迫也。\n出辄随母之跟，服其父之敝裤，裤巨，则以手引之，犹贵妇人在雨中之自引其裙裾然。\n然李迫者，乐天人也，长日汶汶，似机轴之上濡膏满之，溃弗能动；自谓人生度斯时世，平安无忧患事也。\n食辄弗检，遇其贱而易得者即需为日食，意受一辨尼之馁甘也，若力一金镑之工，则为惫。\n长日摇首噫气，悠悠然心安而理得，设非其妻日呶呶用力攻其耳，则李迫于人间初无忧烦之事。\n李迫一举一动，其妻必丑诋之，习为常事而已。\n方其受诋时，李迫则耸肩举目，摇首而彼顾，久遂成为恒性。\n然尚巧藏而诡笑，弗汝，亦得詈责。\n久之无术，遂潜出舍外而避之。\n所云舍外，盖直万古怕妇之人乐土也。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 301,
+              "cjk_char_count": 260,
+              "sentence_count": 12,
+              "mean_sentence_length": 21.67,
+              "sentence_length_std": 9.23,
+              "punctuation_per_1000": 157.69,
+              "particle_per_1000": 226.92,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 138.46,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 301,
+              "cjk_char_count": 260,
+              "sentence_count": 12,
+              "mean_sentence_length": 21.67,
+              "sentence_length_std": 9.23,
+              "punctuation_per_1000": 157.69,
+              "particle_per_1000": 219.23,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 126.92,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9344,
+              "recall": 0.9344,
+              "f1": 0.9344
+            },
+            "marker_cosine_to_reference": 0.9672,
+            "length_ratio_to_input": 0.981,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "evidence": "遂"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-013",
+                  "trigger": "你",
+                  "evidence": "汝"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "evidence": "弗"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "evidence": "斯"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-050",
+                  "trigger": "说",
+                  "evidence": "曰"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-021",
+                  "trigger": "你",
+                  "expected_evidence": "尔",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "expected_evidence": "此",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 6,
+              "miss_count": 4,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 94.9,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          }
+        },
+        "research": {
+          "model": "current-agent-research-guided-v1",
+          "text": "李迫之子，褴缕如孤露。子曰小李迫，性质酷肖其父；袭其父之旧衣，宛然一李迫也。出辄随母之跟，服其父之敝裤；裤巨，则以手引之，犹贵妇人在雨中自引裙裾然。然李迫者，乐天人也，长日汶汶，似机轴上濡膏满溢，溃不能动；自谓人生度此世，平安即无患苦事。食辄不检，遇其贱而易得者，即取为日食；意谓受一辨尼之馁亦甘，若力一金镑之工，则惫甚矣。长日摇首噫气，悠悠然心安而理得；设非其妻日呶呶攻其耳，则李迫于人间初无忧烦之事。一举一动，其妻必丑诋之，习为故常。方其受诋时，李迫则耸肩举目，摇首而他顾，久遂成为恒性。然尚巧藏而诡笑；“不你”一语疑有讹脱，〔存疑，不擅改〕，亦时遭詈责。久之无术，遂潜出舍外而避之。所云舍外，盖直万古怕妇人之乐土也。才离户闼，已如赦囚出柙，耳目为之一宽。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 330,
+              "cjk_char_count": 279,
+              "sentence_count": 18,
+              "mean_sentence_length": 15.5,
+              "sentence_length_std": 4.71,
+              "punctuation_per_1000": 182.8,
+              "particle_per_1000": 197.13,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 103.94,
+              "four_char_per_1000": 193.55,
+              "dialogue_ratio": 0.012
+            },
+            "reference_metrics": {
+              "char_count": 301,
+              "cjk_char_count": 260,
+              "sentence_count": 12,
+              "mean_sentence_length": 21.67,
+              "sentence_length_std": 9.23,
+              "punctuation_per_1000": 157.69,
+              "particle_per_1000": 219.23,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 126.92,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.7554,
+              "recall": 0.8108,
+              "f1": 0.7821
+            },
+            "marker_cosine_to_reference": 0.9326,
+            "length_ratio_to_input": 1.041,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "LIN-ALIGN-002",
+                  "trigger": "于是就",
+                  "evidence": "遂"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-032",
+                  "trigger": "这",
+                  "evidence": "此"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-039",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-050",
+                  "trigger": "说",
+                  "evidence": "曰"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "LIN-ALIGN-013",
+                  "trigger": "你",
+                  "expected_evidence": "汝",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-015",
+                  "trigger": "不",
+                  "expected_evidence": "弗",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-021",
+                  "trigger": "你",
+                  "expected_evidence": "尔",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-027",
+                  "trigger": "这",
+                  "expected_evidence": "斯",
+                  "source": "离恨天 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-033",
+                  "trigger": "于是就",
+                  "expected_evidence": "乃",
+                  "source": "吟边燕语 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "LIN-ALIGN-052",
+                  "trigger": "的",
+                  "expected_evidence": "者也",
+                  "source": "闷葫芦 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 4,
+              "miss_count": 6,
+              "non_lexical_rules": 12,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 91.33,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。",
+            "research_audit": [
+              {
+                "rule_id": "RR-LIN-03",
+                "type": "metaphor_extension",
+                "scope": "就原文“乐土”与避妻出门之意延展“赦囚出柙”比喻，不新增情节。"
+              },
+              {
+                "rule_id": "RR-LIN-09",
+                "type": "ocr_uncertainty_marker",
+                "scope": "“不你”语义不完整，标记存疑，不沿用机械替换后的“弗汝”作为确定原文。"
+              }
+            ],
+            "generation_method": "current_agent_authored_research_guided_calibration",
+            "research_layer": "lin_shu_research_qian_zheng_v1"
+          },
+          "research_rule_ids": [
+            "RR-LIN-01",
+            "RR-LIN-03",
+            "RR-LIN-09"
+          ],
+          "audit": [
+            {
+              "rule_id": "RR-LIN-03",
+              "type": "metaphor_extension",
+              "scope": "就原文“乐土”与避妻出门之意延展“赦囚出柙”比喻，不新增情节。"
+            },
+            {
+              "rule_id": "RR-LIN-09",
+              "type": "ocr_uncertainty_marker",
+              "scope": "“不你”语义不完整，标记存疑，不沿用机械替换后的“弗汝”作为确定原文。"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

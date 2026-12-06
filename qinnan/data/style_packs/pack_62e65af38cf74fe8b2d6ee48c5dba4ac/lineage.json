@@ -1,0 +1,353 @@
+{
+  "training_job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+  "parent_pack_id": "pack_a1872dc51b4f40b996f8546523f233a8",
+  "created_at": "2026-11-20T14:51:10+00:00",
+  "training_method": "语料治理、统计、伪平行样本、规则挖掘/模型提取、检索索引与提示词包；不包含模型权重微调。",
+  "fine_tuning_performed": false,
+  "model_calls": [],
+  "job_config_without_secrets": {
+    "goal_type": "translator",
+    "flow_choice": "two_stage",
+    "flow_explanation": "翻译家风格默认采用“外文→普通中文→译者风格”两阶段；林纾模式强制两阶段，不能用一次直接模仿调用替代。",
+    "split_ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "pair_chunk_chars": 1200,
+    "rule_batch_size": 20,
+    "top_k": 5,
+    "rule_limit": 6,
+    "rule_min_confidence": 0.55,
+    "validation_case_limit": 6,
+    "final_case_limit": 6,
+    "max_pairs": 36,
+    "max_exemplars": 80,
+    "max_rules": 16,
+    "offline_agent_generation": true,
+    "work_metadata": {},
+    "include_auxiliary": false,
+    "allow_local_normalizer": true,
+    "allow_local_only_training": true,
+    "reference_file_ids": [],
+    "other_pack_id": "",
+    "test_mode": false,
+    "applicable_scope": "中文译笔风格；无外文原文对齐，不声称翻译忠实度。",
+    "notes": "",
+    "model_config_ids": {}
+  },
+  "steps": [
+    {
+      "step_key": "snapshot_clean",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "segments.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/01_snapshot_clean/segments.jsonl",
+        "corpus-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/01_snapshot_clean/corpus-report.json",
+        "corpus-report.md": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/01_snapshot_clean/corpus-report.md"
+      },
+      "started_at": "2026-11-20T14:28:19+00:00",
+      "finished_at": "2026-11-20T14:29:38+00:00"
+    },
+    {
+      "step_key": "split_leakage",
+      "status": "completed",
+      "attempts": 2,
+      "stats": {
+        "traceback": "Traceback (most recent call last):\n  File \"/mnt/tos/workspace/qinnan/app/training/runner.py\", line 1397, in run_pipeline\n    result = function(job_id) or {}\n  File \"/mnt/tos/workspace/qinnan/app/training/runner.py\", line 416, in step_split_leakage\n    raise RuntimeError(\"数据隔离后仍存在跨集近重复/泄漏风险；请更换或重新划分作品/章节后再生成规则与索引。详见 leakage-report.json。\")\nRuntimeError: 数据隔离后仍存在跨集近重复/泄漏风险；请更换或重新划分作品/章节后再生成规则与索引。详见 leakage-report.json。\n"
+      },
+      "artifacts": {
+        "dataset-split.json": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/02_split_leakage/dataset-split.json",
+        "leakage-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/02_split_leakage/leakage-report.json",
+        "dataset-report.md": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/02_split_leakage/dataset-report.md"
+      },
+      "started_at": "2026-11-20T14:29:45+00:00",
+      "finished_at": "2026-11-20T14:39:33+00:00"
+    },
+    {
+      "step_key": "statistics",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "style-statistics.json": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/03_statistics/style-statistics.json",
+        "style-statistics.md": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/03_statistics/style-statistics.md"
+      },
+      "started_at": "2026-11-20T14:39:37+00:00",
+      "finished_at": "2026-11-20T14:39:48+00:00"
+    },
+    {
+      "step_key": "pseudo_pairs",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {
+        "generated": 36,
+        "total": 36
+      },
+      "artifacts": {
+        "pairs.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/04_pseudo_pairs/pairs.jsonl",
+        "pair-qc-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/04_pseudo_pairs/pair-qc-report.json"
+      },
+      "started_at": "2026-11-20T14:39:53+00:00",
+      "finished_at": "2026-11-20T14:42:24+00:00"
+    },
+    {
+      "step_key": "rule_extraction",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "candidate-rules.json": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/05_rule_extraction/candidate-rules.json"
+      },
+      "started_at": "2026-11-20T14:42:29+00:00",
+      "finished_at": "2026-11-20T14:42:43+00:00"
+    },
+    {
+      "step_key": "rule_verification",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "verified-rules.json": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/06_rule_verification/verified-rules.json",
+        "rule-verification-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/06_rule_verification/rule-verification-report.json",
+        "rule-verification-report.md": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/06_rule_verification/rule-verification-report.md"
+      },
+      "started_at": "2026-11-20T14:42:47+00:00",
+      "finished_at": "2026-11-20T14:43:35+00:00"
+    },
+    {
+      "step_key": "exemplar_index",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "retrieval-index.json": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/07_exemplar_index/retrieval-index.json",
+        "exemplars.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/07_exemplar_index/exemplars.jsonl"
+      },
+      "started_at": "2026-11-20T14:43:42+00:00",
+      "finished_at": "2026-11-20T14:46:20+00:00"
+    },
+    {
+      "step_key": "pack_generation",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {},
+      "started_at": "2026-11-20T14:46:26+00:00",
+      "finished_at": "2026-11-20T14:46:42+00:00"
+    },
+    {
+      "step_key": "validation_calibration",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {
+        "cases_done": 6,
+        "cases_total": 6,
+        "run_id": "eval_0a78b3169e474a0c80772b6b0e36f3e0"
+      },
+      "artifacts": {
+        "validation-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/09_validation_calibration/validation-report.json",
+        "validation-cases.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/09_validation_calibration/validation-cases.jsonl"
+      },
+      "started_at": "2026-11-20T14:46:49+00:00",
+      "finished_at": "2026-11-20T14:48:02+00:00"
+    },
+    {
+      "step_key": "final_test",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {
+        "cases_done": 6,
+        "cases_total": 6,
+        "run_id": "eval_2d7cc2b5e8d7459fa245fa49c34821bf"
+      },
+      "artifacts": {
+        "final-test-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/10_final_test/final-test-report.json",
+        "final-test-cases.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_9e35940c99254d62b6a9161e67a1e844/10_final_test/final-test-cases.jsonl"
+      },
+      "started_at": "2026-11-20T14:50:04+00:00",
+      "finished_at": "2026-11-20T14:51:01+00:00"
+    }
+  ],
+  "test_locked": true,
+  "test_used_for_tuning": false,
+  "source_files": [
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_0f05e1a531ef4a94be45f1f7aee30d8d",
+      "original_name": "10_二_晚安，睡睡吧.md",
+      "sha256": "af4eddc36842bd234956809b2b1b6c23cbae03c5204e0e7add0142d8a57cc63a",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_2063937cf11c40d38af8f6f2d0a4763c",
+      "original_name": "13_六_挽_诗.md",
+      "sha256": "50b5ebb098a72e001cd21b4128767e369321a56f11cfb6eda93b0ca9af8f260d",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_232f0f136e0c49aaa0d94c98fe982050",
+      "original_name": "12_五_杨柳歌.md",
+      "sha256": "9c5f5fe40b64fcbfce95657a4da810b230bb8998d71dc466aaad2b622b7558e0",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_2b36b01f5e514a00a29a9ba36a9d4fee",
+      "original_name": "04_一_暴风雨.md",
+      "sha256": "d9499f06ea17d05eb1cdb9dce0e69d3a2a22d4be6e0b88da2529b323c0cb9b5c",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_4130c9a486bd4f51856b2262e75b6704",
+      "original_name": "17_一_如汤沃雪.md",
+      "sha256": "db312f7f59b872cb2029184e5f429d86a9e0ef454ba6503ce66bc8a3214bfeec",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_5236ed8535674e55bf70f5d48da8d23b",
+      "original_name": "15_八_众鸟嘤鸣.md",
+      "sha256": "d6123d1f804aaafc5b900b9a1a23b36457b5f2da052b1f8dba4e96f60ee6d688",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_55ef9574ae8c4ccd8016b68b2d6536d7",
+      "original_name": "16_九_为爱忘畛域.md",
+      "sha256": "87124d2bcdbd83e39fec1196b94afe3b26f66afe4aceadf8025932b7b877615e",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_8f563624088f468da12dc6cd93ce87d3",
+      "original_name": "18_二_夜间的裁判.md",
+      "sha256": "3fdde28273b35b891b1c1eccea46f1897c9a653b5b7d92237a28c8a6afe95f2a",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_99f76e0bce1a442da1c44db2734564a2",
+      "original_name": "09_一_茴香盛开的水滩.md",
+      "sha256": "ff9feb9bf12555bc5246e121de4126281c11d1e85d19e3ed7f0244945c060757",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_a6d39c82b89244b386c363c24d441104",
+      "original_name": "06_三_罗密欧与朱丽叶.md",
+      "sha256": "f689bf4243cc422029f170635d55b2a9be900e2c7b243d4baa498baa7ce4fc5e",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_aa372a6d15304c1fa8ead92bff393843",
+      "original_name": "11_四_罗瑟琳颂.md",
+      "sha256": "c23b7fcb3aa9309648046fd0b11e7c0aa4dd7c20815892db5e78454022ecf260",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_c2b18e7efbd64f839ea55819b47b2cd3",
+      "original_name": "19_三_一个教师所说的故事.md",
+      "sha256": "e4d853e84a9ef669109f07d08e45c6412a4fb6cf86f5de47acd43bd612cc5ddd",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_c892ea63ff7c4a498770483a05140042",
+      "original_name": "07_四_汉姆莱脱.md",
+      "sha256": "5c191ba11b53db10b96fbfcaf176fe63b2bbb6a810b5a44e2a0b1d1912a1a04f",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_dae8c90448154642ac3ec802f1339ec1",
+      "original_name": "08_五_理查二世的悲剧.md",
+      "sha256": "a2192476cc6592ed64090f185dbcb40d17218652fb35648aeb87bd7ec1f1667f",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_e9af54e13151422296ec67ccfffad43b",
+      "original_name": "14_七_弄人的诗.md",
+      "sha256": "2b7c0ff6c40cdc7d2879d78f551daa10949bc7bd9bdf7a9b730f374f06f12cf9",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+      "file_id": "file_f0cc1c426a0c4617aea4653311e6c8fe",
+      "original_name": "05_二_威尼斯商人.md",
+      "sha256": "2960052a79b8785424e49181a1769268dd7067a49d86abea24525727c97d7790",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    }
+  ]
+}

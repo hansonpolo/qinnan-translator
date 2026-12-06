@@ -1,0 +1,3885 @@
+{
+  "summary": {
+    "kind": "validation",
+    "split": "val",
+    "case_count": 6,
+    "arm_stats": {
+      "plain": {
+        "case_count": 6,
+        "successful_count": 6,
+        "error_count": 0,
+        "mean_automated_score": 90.742,
+        "mean_marker_cosine_to_reference": 0.987,
+        "mean_char_bigram_f1": 0.976,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.5,
+        "mean_length_ratio": 1.0,
+        "rule_evidence_hits": 1,
+        "rule_evidence_misses": 13,
+        "models": [
+          "local-rule-normalizer-v1"
+        ],
+        "pack_versions": [
+          "0.1.0"
+        ],
+        "top_retrieved_rules": {},
+        "retrieved_exemplar_count": 0
+      },
+      "bare": {
+        "case_count": 6,
+        "successful_count": 6,
+        "error_count": 0,
+        "mean_automated_score": 90.298,
+        "mean_marker_cosine_to_reference": 0.978,
+        "mean_char_bigram_f1": 0.967,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.5,
+        "mean_length_ratio": 1.0,
+        "rule_evidence_hits": 4,
+        "rule_evidence_misses": 10,
+        "models": [
+          "offline-agent-letters-direct-v1"
+        ],
+        "pack_versions": [
+          "0.1.0"
+        ],
+        "top_retrieved_rules": {},
+        "retrieved_exemplar_count": 0
+      },
+      "generic": {
+        "case_count": 6,
+        "successful_count": 6,
+        "error_count": 0,
+        "mean_automated_score": 88.12,
+        "mean_marker_cosine_to_reference": 0.945,
+        "mean_char_bigram_f1": 0.915,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.5,
+        "mean_length_ratio": 0.994,
+        "rule_evidence_hits": 5,
+        "rule_evidence_misses": 9,
+        "models": [
+          "offline-agent-letters-generic-v1"
+        ],
+        "pack_versions": [
+          "0.1.0"
+        ],
+        "top_retrieved_rules": {},
+        "retrieved_exemplar_count": 0
+      },
+      "pack": {
+        "case_count": 6,
+        "successful_count": 6,
+        "error_count": 0,
+        "mean_automated_score": 91.187,
+        "mean_marker_cosine_to_reference": 0.994,
+        "mean_char_bigram_f1": 0.988,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.5,
+        "mean_length_ratio": 1.0,
+        "rule_evidence_hits": 6,
+        "rule_evidence_misses": 8,
+        "models": [
+          "offline-agent-rule-v1"
+        ],
+        "pack_versions": [
+          "0.1.0"
+        ],
+        "top_retrieved_rules": {
+          "R-ALIGN-001": 6,
+          "R-ALIGN-002": 6,
+          "R-ALIGN-003": 6,
+          "R-SCENE-DIALOGUE": 6,
+          "R-ALIGN-004": 6
+        },
+        "retrieved_exemplar_count": 21
+      }
+    },
+    "deltas": {
+      "pack_minus_plain": 0.445,
+      "pack_minus_bare": 0.889,
+      "pack_minus_generic": 3.067
+    },
+    "failure_case_count": 3,
+    "isolation": {
+      "checked_segments": 408,
+      "exemplar_count": 80,
+      "rule_count": 20,
+      "exemplar_leaks": [],
+      "rule_leaks": []
+    },
+    "evaluation_model_configured": false,
+    "independent_session": "所有生成/评价请求均为无共享聊天历史的独立 API 调用；可另配评价模型。",
+    "human_blind_review_required": true,
+    "auto_metrics_note": "自动指标仅用于辅助筛查，不能作为唯一评估或发布依据；必须保留人工盲评与失败案例复核。",
+    "test_set_reuse_warning": "验证集可用于迭代校准；不得将最终测试集用于规则生成或参数调整。",
+    "test_used_for_tuning": false,
+    "pack_id": "pack_78be89f7aa0047b09db45798e2d1d8ff",
+    "pack_version": "0.1.0",
+    "component_hash": "0f7817e800c3d9022a999fff78b0ac8f194ff76d83486baec7e2e883069e34ac",
+    "run_id": "eval_86a52636a38a439fb22d9fdea24d513b",
+    "generated_at": "2026-11-20T14:40:52+00:00"
+  },
+  "cases": [
+    {
+      "case_id": "case_0b1962ef8e054691a3eab84964af04ad",
+      "case_index": 1,
+      "input_text": "昨夜我实在想怨命，开始是因为今天明天有两天假放，日子无法过去，后来是怨恨你，我说我一定要变成恶鬼和你缠绕，世上没有比你更可恨的人。",
+      "reference_text": "昨夜我简直想怨命，开始是因为今天明天有两天假放，日子无法过去，后来是怨恨你，我说我一定要变成恶鬼和你缠绕，世上没有比你更可恨的人。",
+      "source_locator": {
+        "work": "【第柒卷】知心交心",
+        "chapter": "第［132］封 诚意",
+        "page": "1",
+        "segment_id": "seg_a63b160cc7ca4a8e8965a4726503255e",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_bf411d95a6734b7ca925414765832257",
+          "arm": "plain",
+          "text": "昨夜我实在想怨命，开始是因为今天明天有两天假放，日子无法过去，后来是怨恨你，我说我一定要变成恶鬼和你缠绕，世上没有比你更可恨的人。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 65,
+              "cjk_char_count": 59,
+              "sentence_count": 1,
+              "mean_sentence_length": 59.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 101.69,
+              "particle_per_1000": 135.59,
+              "modern_particle_per_1000": 16.95,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 203.39,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 65,
+              "cjk_char_count": 59,
+              "sentence_count": 1,
+              "mean_sentence_length": 59.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 101.69,
+              "particle_per_1000": 118.64,
+              "modern_particle_per_1000": 16.95,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 203.39,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9483,
+              "recall": 0.9483,
+              "f1": 0.9483
+            },
+            "marker_cosine_to_reference": 0.9487,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "【第拾壹卷】爱至永恒 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-008",
+                  "trigger": "实在",
+                  "expected_evidence": "简直",
+                  "source": "【第拾卷】命定爱你 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 2,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 94.93,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_f5cb717d7b4f4445a5398ea529d225da",
+          "arm": "bare",
+          "text": "昨夜我实在想怨命，开始是因为今天明天有两天假放，日子无法过去，后来是怨恨你，我说我一定要变成恶鬼和你缠绕，世上没有比你更可恨的人。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 65,
+              "cjk_char_count": 59,
+              "sentence_count": 1,
+              "mean_sentence_length": 59.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 101.69,
+              "particle_per_1000": 135.59,
+              "modern_particle_per_1000": 16.95,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 203.39,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 65,
+              "cjk_char_count": 59,
+              "sentence_count": 1,
+              "mean_sentence_length": 59.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 101.69,
+              "particle_per_1000": 118.64,
+              "modern_particle_per_1000": 16.95,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 203.39,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9483,
+              "recall": 0.9483,
+              "f1": 0.9483
+            },
+            "marker_cosine_to_reference": 0.9487,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "【第拾壹卷】爱至永恒 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-008",
+                  "trigger": "实在",
+                  "expected_evidence": "简直",
+                  "source": "【第拾卷】命定爱你 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 2,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 94.93,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_b5a0cce1d15f48948f7373ac695e5de3",
+          "arm": "generic",
+          "text": "昨夜我实在想怨命，开始是因今天明天有两天假放，日子无法过去，后来是怨恨你，我说我一定要变成恶鬼和你缠绕，世上并无比你更可恨的人。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 64,
+              "cjk_char_count": 58,
+              "sentence_count": 1,
+              "mean_sentence_length": 58.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 103.45,
+              "particle_per_1000": 103.45,
+              "modern_particle_per_1000": 17.24,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 206.9,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 65,
+              "cjk_char_count": 59,
+              "sentence_count": 1,
+              "mean_sentence_length": 59.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 101.69,
+              "particle_per_1000": 118.64,
+              "modern_particle_per_1000": 16.95,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 203.39,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.8772,
+              "recall": 0.8621,
+              "f1": 0.8696
+            },
+            "marker_cosine_to_reference": 0.825,
+            "length_ratio_to_input": 0.985,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "【第拾壹卷】爱至永恒 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-008",
+                  "trigger": "实在",
+                  "expected_evidence": "简直",
+                  "source": "【第拾卷】命定爱你 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 2,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 89.54,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-generic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_baa518a5c82b45548113f07e21476520",
+          "arm": "pack",
+          "text": "昨夜我简直想怨命，开始是因为今天明天有两天假放，日子无法过去，后来是怨恨你，我说我一定要变成恶鬼和你缠绕，世上没有比你更可恨的人。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 65,
+              "cjk_char_count": 59,
+              "sentence_count": 1,
+              "mean_sentence_length": 59.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 101.69,
+              "particle_per_1000": 118.64,
+              "modern_particle_per_1000": 16.95,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 203.39,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 65,
+              "cjk_char_count": 59,
+              "sentence_count": 1,
+              "mean_sentence_length": 59.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 101.69,
+              "particle_per_1000": 118.64,
+              "modern_particle_per_1000": 16.95,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 203.39,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "R-ALIGN-008",
+                  "trigger": "实在",
+                  "evidence": "简直"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "【第拾壹卷】爱至永恒 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 1,
+              "miss_count": 1,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_78be89f7aa0047b09db45798e2d1d8ff",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-001",
+            "R-ALIGN-002",
+            "R-ALIGN-003",
+            "R-SCENE-DIALOGUE",
+            "R-ALIGN-004"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_1506219a3e99470a8a0619b180f3b2f2",
+            "ex_3157825dd0764160bd6903767517423c",
+            "ex_7770ef612c3249299c0d70365e203e35",
+            "ex_9b4b7ff9039b46119ceaa1f8345471fd",
+            "ex_9a63bb7588cd4774a32376bc26765925"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "景物",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：景物。",
+                "positive_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正",
+                "modern_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 20,
+                "scene_match": true,
+                "score": 5.14
+              },
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天便会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "modern_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天就会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 13,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“但是”→“然而”",
+                "trigger_scene": "叙述",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“但是”按目标语料习惯重组为“然而”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“但是”；常见场景：叙述。",
+                "positive_example": "，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "modern_example": "，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 9,
+                "scene_match": false,
+                "score": 3.04
+              },
+              {
+                "rule_code": "R-SCENE-DIALOGUE",
+                "name": "对话人称与话轮处理",
+                "trigger_scene": "对话",
+                "action": "保留说话人、听话人、话轮顺序和信息内容；按语料中的对话标记、称谓和语气词重组句子，不得把对话改成作者概述，也不得新增笑点或立场。",
+                "input_features": "包含引号、问答、命令、感叹或说话动词的段落。",
+                "positive_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。——可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "modern_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。，可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "source": "【第拾壹卷】爱至永恒 第［213］封 蠢话 p.1",
+                "confidence": 0.56,
+                "support_count": 15,
+                "scene_match": false,
+                "score": 2.72
+              },
+              {
+                "rule_code": "R-ALIGN-004",
+                "name": "表达转换：“倒”→“却”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“倒”按目标语料习惯重组为“却”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“倒”；常见场景：动作。",
+                "positive_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。然而我看嘉宝的戏，却常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "modern_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。但是我看嘉宝的戏，倒常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 7,
+                "scene_match": false,
+                "score": 2.64
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_1506219a3e99470a8a0619b180f3b2f2",
+                "id": "ex_1506219a3e99470a8a0619b180f3b2f2",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "因为",
+                  "今天",
+                  "明天",
+                  "天有",
+                  "有两",
+                  "两天",
+                  "日子",
+                  "我一",
+                  "一定",
+                  "和你",
+                  "世上",
+                  "上没"
+                ],
+                "scene_overlap": [
+                  "心理",
+                  "抒情",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第捌卷】爱到深处",
+                "chapter": "第［155］封 幼稚",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我对于一切的意见，都脱不了幼稚两个字，想起来要脸孔红。\n世上最傻不过的人就是母亲（这又是一个意见），要是我做女人生了一个儿子（或女儿），我一定不高兴爱他。\n天晴使人不快活，因为又要烦闷。\n你如肯做我干女儿，我一定把你掌上珠样看待，肯不肯呢？\n今天早上跑出来，看见厂屋顶下半旗，想了一想，才知道今天是九一八。其实这种仪式也不过空感慨一下，毫无用处。\n活着无趣味，一点点使自己满足的事都没有，而就此死了，又不能甘心。\n想来想去只觉得你比我更可怜。\n我每星期中星期日除外，总有两天很兴奋，两天很安静，其余两天，则怨天尤人。出太阳的日子心里常气闷，落雨天有时很难过，刮风则最快活。\n我想我唯一要训练自己的，就是“如果世上没有你这样一个人，怎样我也能活下去”的方法，因为不然的话，我只好每天躺在床上流着泪想你，再不用想做事情了。\n我很渴想着做一个幸福的梦，一个和你在一块儿亲爱地生活着的梦，但是无论在现实生活中或想像里，都不曾有过这种经验，因此我再没有得到这样一个梦的希望。\n四年前的昨天，我送一个朋友回苏州去，四年前的前天，我们在满觉陇，但没有桂花，正如四年后的你一样起了落寞的感。四年前的明天午后，王守伟在都克堂大声疾呼，痛哭陈词 (3) ，现在，不知他在活动些什么滑稽顽意儿。四年前，世界上还不曾有你，也可以说，还不曾有我。",
+                "target_text": "我对于一切的意见，都脱不了幼稚两个字，想起来要脸孔红。\n世上最傻不过的人就是母亲（这又是一个意见），要是我做女人生了一个儿子（或女儿），我一定不高兴爱他。\n天晴使人不快活，因为又要烦闷。\n你如肯做我干女儿，我一定把你掌上珠样看待，肯不肯呢？\n今天早上跑出来，看见厂屋顶下半旗，想了一想，才知道今天是九一八。其实这种仪式也不过空感慨一下，毫无用处。\n活着无趣味，一点点使自己满足的事都没有，而就此死了，又不能甘心。\n想来想去只觉得你比我更可怜。\n我每星期中星期日除外，总有两天很兴奋，两天很安静，其余两天，则怨天尤人。出太阳的日子心里常气闷，落雨天有时很难过，刮风则最快活。\n我想我唯一要训练自己的，便是“如果世上没有你这样一个人，怎样我也能活下去”的方法，因为不然的话，我只好每天躺在床上流着泪想你，再不用想做事情了。\n我很渴想着做一个幸福的梦，一个和你在一块儿亲爱地生活着的梦，然而无论在现实生活中或想像里，都不曾有过这种经验，因此我再没有得到这样一个梦的希望。\n四年前的昨天，我送一个朋友回苏州去，四年前的前天，我们在满觉陇，但没有桂花，正如四年后的你一样起了落寞之感。四年前的明天午后，王守伟在都克堂大声疾呼，痛哭陈词 (3) ，现在，不知他在活动些什么滑稽顽意儿。四年前，世界上还不曾有你，也可以说，还不曾有我。",
+                "source_segment_id": "seg_aa69310ff90149f782c5859074812bde"
+              },
+              {
+                "exemplar_id": "ex_3157825dd0764160bd6903767517423c",
+                "id": "ex_3157825dd0764160bd6903767517423c",
+                "score": 0.69588,
+                "lexical_score": 0.69588,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "因为",
+                  "今天",
+                  "我说",
+                  "说我",
+                  "我一",
+                  "一定",
+                  "定要",
+                  "变成",
+                  "世上",
+                  "没有",
+                  "的人"
+                ],
+                "scene_overlap": [
+                  "心理",
+                  "抒情",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第肆卷】刻骨相思",
+                "chapter": "第［089］封 答问",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "今天曾到什么地方走过？\n四点半因为寄一封信出门去，茫然地坐Bus到外白渡桥下来，抄到北四川路邮政局前，摊头上买了一本《良友》（不好，印刷也大退步），旋即回来，总之，做人无趣。\n刚才吃过夜饭吧？\n是的，今夜饭菜有鸡，虾，咸肉等，虾是二阿姨从常州带来的，伯群先生也在座，看样子他们的婚期就在最近，青春过了的人，对于这种事，除了觉得必要这一个思想外，不会感到怎样的兴奋吧。总之，人生不过尔尔。\n请问，足下对于婚姻的意见。\n这是个无聊的发问。我只觉得看着孩子们装新郎新妇玩是怪有趣的，变成真事就没趣。总之，浮生若梦。\n感慨很多吧？\n没有什么感慨。有一个朋友因放学需钱，要向我告借五块，有趣得很，端整的钢笔字写了满一页，开首是寒暄，然后说我心性倾向悲观，应当怎样求解脱，念佛修行……\n是不是开玩笑的写法？\n不，完全是一本正经的，他是个古怪的佛教徒。然后借钱。钱我借不出，五块钱是还有，预备留在身边。去年他也向我借过五块，那时正是闹裁员欠薪，我一块都没有，好容易设法寄了他，不但不还，收到后回信都不给。在现在懒得一切的心情里，像煞有介事的写复信去给他声明苦衷兼讨论大乘教义的事，也只能作。一切有为法，如露亦如电。\n今天晚上预备如何消磨？\n可怜，本想一头钻到被里翻旧的外国杂志看，可是心里觉得怪无可如何的，想写信给澄哥儿 (19) 。\n他今天没信来吗？见了相依为命的母亲的面，该是怎样的悲喜交集吧。\n今天望了一天信，只要知道他平安快乐就好了。做人有什么办法，不要见的人天天混在一起，心里欢喜的人一定要盼呀盼呀才盼到一天半天或者几十分钟的见面。\n得了，你有那么好的一个朋友，岂不应该心满意足了吗？这世上，寂寞的人，心灵饥饿的人，是多到无可胜计哪，比的他们，你算是特别幸福的了。\n（受了恭维，很快活）所以，我总不承认我是pessimist (20) 。\n你现在希望什么？\n容我思索一下。，希望生活有些满意的变化，这是uncertain (21) 的。最远一个希望是死，永久的安息。比如拍电影，这是远景，把镜头尽量推近，一个可能的希望是不久能再看见我的朋友（你知道我说的是谁）；再推近，一个半身景，这希望是快些放阴历年假；再近，一个面部的特写，是希望最近的一个星期日。\n近来看过电影没有？\n正式看过的只一张《国际大秘密》，片子不坏，人材不差！但趣味不浓厚，是美国式的俄国革命影片，其中的列宁扮得很像。中央电检会通过准映，但今天报纸上又载重新禁映了，不知什么理由。其实是非常灰色的一张。\n领教领教，现在预备写信了吧？\n不，算了。今晚一定早点睡。\n那么再说，愿你今夜有个好梦。\n看见宋吗？我想我不会有那样福气。",
+                "target_text": "今天曾到什么地方走过？\n四点半因为寄一封信出门去，茫然地坐Bus到外白渡桥下来，抄到北四川路邮政局前，摊头上买了一本《良友》（不好，印刷也大退步），旋即回来，总之，做人无趣。\n刚才吃过夜饭吧？\n是的，今夜饭菜有鸡，虾，咸肉等，虾是二阿姨从常州带来的，伯群先生也在座，看样子他们的婚期就在最近，青春过了的人，对于这种事，除了觉得必要这一个思想外，不会感到怎样的兴奋吧。总之，人生不过尔尔。\n请问，足下对于婚姻的意见。\n这是个无聊的发问。我只觉得看着孩子们装新郎新妇玩是怪有趣的，变成真事就没趣。总之，浮生若梦。\n感慨很多吧？\n没有什么感慨。有一个朋友因放学需钱，要向我告借五块，有趣得很，端整的钢笔字写了满一页，开首是寒暄，于是说我心性倾向悲观，应当怎样求解脱，念佛修行……\n是不是开玩笑的写法？\n不，完全是一本正经的，他是个古怪的佛教徒。于是借钱。钱我借不出，五块钱是还有，预备留在身边。去年他也向我借过五块，那时正是闹裁员欠薪，我一块都没有，好容易设法寄了他，不但不还，收到后回信都不给。在现在懒得一切的心情里，像煞有介事的写复信去给他声明苦衷兼讨论大乘教义的事，也只能作罢了。一切有为法，如露亦如电。\n今天晚上预备如何消磨？\n可怜也，本想一头钻到被里翻旧的外国杂志看，可是心里觉得怪无可如何的，想写信给澄哥儿 (19) 。\n他今天没信来吗？见了相依为命的母亲的面，该是怎样的悲喜交集吧。\n今天望了一天信，只要知道他平安快乐就好了。做人有什么办法，不要见的人天天混在一起，心里欢喜的人一定要盼呀盼呀才盼到一天半天或者几十分钟的见面。\n得了，你有那么好的一个朋友，岂不应该心满意足了吗？这世上，寂寞的人，心灵饥饿的人，是多到无可胜计哪，比之他们，你算是特别幸福的了。\n（受了恭维，很快活）所以，我总不承认我是pessimist (20) 。\n你现在希望什么？\n容我思索一下。——希望生活有些满意的变化，这是uncertain (21) 的。最远一个希望是死，永久的安息。比如拍电影，这是远景，把镜头尽量推近，一个可能的希望是不久能再看见我的朋友（你知道我说的是谁）；再推近，一个半身景，这希望是快些放阴历年假；再近，一个面部的特写，是希望最近的一个星期日。\n近来看过电影没有？\n正式看过的只一张《国际大秘密》，片子不坏，人材不差！但趣味不浓厚，是美国式的俄国革命影片，其中的列宁扮得很像。中央电检会通过准映，但今天报纸上又载重新禁映了，不知什么理由。其实是非常灰色的一张。\n领教领教，现在预备写信了吧？\n不，算了。今晚一定早点睡。\n那么再说，愿你今夜有个好梦。\n看见宋吗？我想我不会有那样福气。",
+                "source_segment_id": "seg_dd3446ec99e74b79a6d132b11c52bc82"
+              },
+              {
+                "exemplar_id": "ex_7770ef612c3249299c0d70365e203e35",
+                "id": "ex_7770ef612c3249299c0d70365e203e35",
+                "score": 0.66619,
+                "lexical_score": 0.66619,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "今天",
+                  "日子",
+                  "一定",
+                  "定要",
+                  "要变",
+                  "变成",
+                  "没有"
+                ],
+                "scene_overlap": [
+                  "心理",
+                  "抒情",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第叁卷】拌嘴抬杠",
+                "chapter": "第［049］封 怨你",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "要是我死了见上帝，一定要控诉你虐待我。\n人已做到了山穷水尽的地步，再有何说？要是我进了修道院，我会把圣母像的头都敲下的。\n总之你是一切的不好，怨来怨去想不出要怨什么东西好，只好怨你。\n今天提篮桥遇见了苏女十，照理一年不见了应该寒暄几句，可是她间我那里去，我想不出答案，就失神似的说回去，她似乎觉得这话有点可笑，我只向她笑笑，一切全是滑稽。\n愿上帝祝福所有的苦人儿！\n如果穷人都肯自杀，那么许多社会问题，都可不解决而自解决，我以为方今的世，实有提倡自杀的必要。\n总之你太不好，我这样不快活！\n再没有好日子过了，再不会笑笑了，糖都要变成苦味了，你也不会待我好了。\n总之这样下去是不成的，我宁愿坐监牢。\n为什么你要骂我？为什么你……人家都给他们吃，只不给我吃，我昨天不也给你吃花生？\n我秘秘密密地告诉你，你不要告诉人家，我是很爱很爱你的。\n没有茶吗？\n开水是冷的。\n我要吃ice cream (9) 。\n我要打宋清如，那尼姑。",
+                "target_text": "要是我死了见上帝，一定要控诉你虐待我。\n人已做到了山穷水尽的地步，再有何说？要是我进了修道院，我会把圣母像的头都敲下的。\n总之你是一切的不好，怨来怨去想不出要怨什么东西好，只好怨你。\n今天提篮桥遇见了苏女十，照理一年不见了应该寒暄几句，可是她间我那里去，我想不出答案，便失神似的说回去，她似乎觉得这话有点可笑，我只向她笑笑而已，一切全是滑稽。\n愿上帝祝福所有的苦人儿！\n如果穷人都肯自杀，那么许多社会问题，都可不解决而自解决，我以为方今之世，实有提倡自杀的必要。\n总之你太不好，我这样不快活！\n再没有好日子过了，再不会笑笑了，糖都要变成苦味了，你也不会待我好了。\n总之这样下去是不成的，我宁愿坐监牢。\n为什么你要骂我？为什么你……人家都给他们吃，只不给我吃，我昨天不也给你吃花生？\n我秘秘密密地告诉你，你不要告诉人家，我是很爱很爱你的。\n没有茶吗？\n开水是冷的。\n我要吃ice cream (9) 。\n我要打宋清如，那尼姑。",
+                "source_segment_id": "seg_e4e36c7cdc9246acb1b94cfcd9053696"
+              },
+              {
+                "exemplar_id": "ex_9b4b7ff9039b46119ceaa1f8345471fd",
+                "id": "ex_9b4b7ff9039b46119ceaa1f8345471fd",
+                "score": 0.63595,
+                "lexical_score": 0.63595,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "开始",
+                  "因为",
+                  "明天",
+                  "我一",
+                  "一定",
+                  "变成",
+                  "和你"
+                ],
+                "scene_overlap": [
+                  "心理",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第拾卷】命定爱你",
+                "chapter": "第［193］封 命缘",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "你那里下雪，我这里可是大晴天。如果你肯来上海，那么我就不来杭州了，我最怕到杭州来的理由是要拜访老师。而且到十五六里，我的钱又要用得差不多了。\n我不准你比我大，至少要让我大你一岁或三个月。要是你真比我大，那么我从今后每年长两岁，总会追及你。明天起我就自认廿五岁，到秋天我再变成廿六岁。其实我愿意我的年纪从遇见你以后才正式算起，一九三三年的秋天是我一岁的开始，生日待考，自从我们离别以后，我把每个月算作一年（如果照古老话一日三秋，那是太过分些），如是到现在约已有三十个月，因此我现在已满三十一岁。凡未认识你以前的事，我都愿意把它们编入古代史里去。\n你在古时候一定是很笨很不可爱的，这我很能相信，因为否则我将伤心不能和你早些认识。我在古时候有时聪明有时笨，在第十世纪以前我很聪明，十世纪以后笨了起来，十七八世纪以后又比较聪明些，到了现代又变笨了。\n我从来不曾爱过一个人像爱你那样的，这是命定的缘法，我相信我并不是不曾见过女孩子。你真爱不爱我呢？你不爱我，我要伤心的，我每天凄凄惶惶的想你。我讨厌和别人在一起，因为如果我不能和你在一起，我宁愿和自己在一起。\n暂时搁笔，你笑我傻也随你。愿魔鬼保佑我们，因为他比上帝可爱一些。\n她凡叔父。六日午",
+                "target_text": "你那里下雪，我这里可是大晴天。如果你肯来上海，那么我就不来杭州了，我最怕到杭州来的理由是要拜访老师。而且到十五六里，我的钱又要用得差不多了。\n我不准你比我大，至少要让我大你一岁或三个月。要是你真比我大，那么我从今后每年长两岁，总会追及你。明天起我就自认廿五岁，到秋天我再变成廿六岁。其实我愿意我的年纪从遇见你以后才正式算起，一九三三年的秋天是我一岁的开始，生日待考，自从我们离别以后，我把每个月算作一年（如果照古老话一日三秋，那是太过分些），如是到现在约已有三十个月，因此我现在已满三十一岁。凡未认识你以前的事，我都愿意把它们编入古代史里去。\n你在古时候一定是很笨很不可爱的，这我很能相信，因为否则我将伤心不能和你早些认识。我在古时候有时聪明有时笨，在第十世纪以前我很聪明，十世纪以后笨了起来，十七八世纪以后又比较聪明些，到了现代又变笨了。\n我从来不曾爱过一个人像爱你那样的，这是命定的缘法，我相信我并不是不曾见过女孩子。你真爱不爱我呢？你不爱我，我要伤心的，我每天凄凄惶惶的想你。我讨厌和别人在一起，因为如果我不能和你在一起，我宁愿和自己在一起。\n暂时搁笔，你笑我傻也随你。愿魔鬼保佑我们，因为他比上帝可爱一些。\n伊凡叔父。六日午",
+                "source_segment_id": "seg_e3e970fd30604bca974ec5841992d956"
+              },
+              {
+                "exemplar_id": "ex_9a63bb7588cd4774a32376bc26765925",
+                "id": "ex_9a63bb7588cd4774a32376bc26765925",
+                "score": 0.58437,
+                "lexical_score": 0.58437,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "因为",
+                  "说我",
+                  "和你",
+                  "比你",
+                  "恨的"
+                ],
+                "scene_overlap": [
+                  "心理",
+                  "抒情",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第拾壹卷】爱至永恒",
+                "chapter": "第［225］封 夜话",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "前晚兄弟来，和他玩了一晚一天，昨天回去时很吃力，因此写不成信。\n你很寂寞，如何是好？我又想不出说什么话。\n曾经梦和你纳凉夜话（据说我们已结婚了好多年），只恨醒来得太早。我希望我们变作一对幽魂，每夜在林中水边徘徊，因为夜里总是比白天静得多可爱得多。\n我想你活不满六十岁，但也不至十分短寿（因为现在已经很老了，是不是？）我希望你不要比我先死，但如果我比你先死我也要恨的，最好我们活同样年纪。我很愿我们都活三百岁，无论做人怎样无聊，怎样麻烦，有你在一起总值得活。\n这信暂时以此塞责，等我想想过后再写。",
+                "target_text": "前晚兄弟来，和他玩了一晚一天，昨天回去时很吃力，因此写不成信。\n你很寂寞，如何是好？我又想不出说什么话。\n曾经梦和你纳凉夜话（据说我们已结婚了好多年），只恨醒来得太早。我希望我们变作一对幽魂，每夜在林中水边徘徊，因为夜里总是比白天静得多可爱得多。\n我想你活不满六十岁，但也不至十分短寿（因为现在已经很老了，是不是？）我希望你不要比我先死，但如果我比你先死我也要恨的，最好我们活同样年纪。我很愿我们都活三百岁，无论做人怎样无聊，怎样麻烦，有你在一起总值得活。\n这信暂时以此塞责，等我想想过后再写。",
+                "source_segment_id": "seg_c9b8094ad3fb474bb3b0f01d9c7e066b"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [],
+            "scenes": [
+              "景物",
+              "心理",
+              "抒情"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "case_5cc1f943541d4394ab2514c9187205a8",
+      "case_index": 2,
+      "input_text": "顶不好的就是那种说着不确定的话的人，今天任小鬼说“或许”来看我，你想我能欢迎他吗？既不决定，对我说什么，自然啦我不能出去，因为一出去他来了，那是我的不好；但是不出去他不来，他倒不负责任，还有比这种更不公平的事吗？你也哄过我不少次了。其实你决不会来看我的，何必说那种来看你不来看你的话呢。不给人希望也不给人失望，这是fair play (1) ，给了人希望再叫人失望，这不是明明作弄人？总之是太少诚意，今后我先预答你一句：“我永不愿你来看我”，这样可以免得你找寻别的理由。",
+      "reference_text": "顶不好的就是那种说着不确定的话的人，今天任小鬼说“或许”来看我，你想我能欢迎他吗？既不决定，对我说什么，自然啦我不能出去，因为一出去他来了，那是我的不好；然而不出去他不来，他却不负责任，还有比这种更不公平的事吗？你也哄过我不少次了。其实你决不会来看我的，何必说那种来看你不来看你的话呢。不给人希望也不给人失望，这是fair play (1) ，给了人希望再叫人失望，这不是明明作弄人？总之是太少诚意，今后我先预答你一句：“我永不愿你来看我”，这样可以免得你找寻别的理由。",
+      "source_locator": {
+        "work": "【第柒卷】知心交心",
+        "chapter": "第［132］封 诚意",
+        "page": "1",
+        "segment_id": "seg_0fdf0d0947204a008c0bb7bb1ac7e573",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_100acd222e814703b7a0e08119c924a8",
+          "arm": "plain",
+          "text": "顶不好的就是那种说着不确定的话的人，今天任小鬼说“或许”来看我，你想我能欢迎他吗？既不决定，对我说什么，自然啦我不能出去，因为一出去他来了，那是我的不好；但是不出去他不来，他倒不负责任，还有比这种更不公平的事吗？你也哄过我不少次了。其实你决不会来看我的，何必说那种来看你不来看你的话呢。不给人希望也不给人失望，这是fair play (1) ，给了人希望再叫人失望，这不是明明作弄人？总之是太少诚意，今后我先预答你一句：“我永不愿你来看我”，这样可以免得你找寻别的理由。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 232,
+              "cjk_char_count": 195,
+              "sentence_count": 7,
+              "mean_sentence_length": 27.86,
+              "sentence_length_std": 8.76,
+              "punctuation_per_1000": 143.59,
+              "particle_per_1000": 220.51,
+              "modern_particle_per_1000": 71.79,
+              "classical_particle_per_1000": 25.64,
+              "four_char_per_1000": 210.26,
+              "dialogue_ratio": 0.06
+            },
+            "reference_metrics": {
+              "char_count": 232,
+              "cjk_char_count": 195,
+              "sentence_count": 7,
+              "mean_sentence_length": 27.86,
+              "sentence_length_std": 8.76,
+              "punctuation_per_1000": 143.59,
+              "particle_per_1000": 215.38,
+              "modern_particle_per_1000": 71.79,
+              "classical_particle_per_1000": 25.64,
+              "four_char_per_1000": 210.26,
+              "dialogue_ratio": 0.06
+            },
+            "char_bigram_f1": {
+              "precision": 0.9742,
+              "recall": 0.9742,
+              "f1": 0.9742
+            },
+            "marker_cosine_to_reference": 0.9922,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 71.79,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "evidence": "之"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-002",
+                  "trigger": "就",
+                  "expected_evidence": "便",
+                  "source": "【第拾肆卷】爱的牵挂 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-003",
+                  "trigger": "但是",
+                  "expected_evidence": "然而",
+                  "source": "【第拾壹卷】爱至永恒 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-004",
+                  "trigger": "倒",
+                  "expected_evidence": "却",
+                  "source": "【第拾肆卷】爱的牵挂 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-010",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "【第玖卷】红颜知己 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-014",
+                  "trigger": "什",
+                  "expected_evidence": "甚",
+                  "source": "【第肆卷】刻骨相思 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-017",
+                  "trigger": "呢",
+                  "expected_evidence": "哩",
+                  "source": "【第伍卷】畅聊人生 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-018",
+                  "trigger": "这样",
+                  "expected_evidence": "如此",
+                  "source": "【第伍卷】畅聊人生 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 1,
+              "miss_count": 7,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 84.96,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_3d169609c4c5412ab32adfe53524cd7e",
+          "arm": "bare",
+          "text": "顶不好的就是那种说着不确定的话的人，今天任小鬼说“或许”来看我，你想我能欢迎他吗？既不决定，对我说甚么，自然啦我不能出去，因为一出去他来了，那是我的不好；但是不出去他不来，他倒不负责任，还有比这种更不公平的事吗？你也哄过我不少次了。其实你决不会来看我的，何必说那种来看你不来看你的话哩。不给人希望也不给人失望，这是fair play (1) ，给了人希望再叫人失望，这不是明明作弄人？总之是太少诚意，今后我先预答你一句：“我永不愿你来看我”，这样可以免得你找寻别的理由。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 232,
+              "cjk_char_count": 195,
+              "sentence_count": 7,
+              "mean_sentence_length": 27.86,
+              "sentence_length_std": 8.76,
+              "punctuation_per_1000": 143.59,
+              "particle_per_1000": 220.51,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 25.64,
+              "four_char_per_1000": 210.26,
+              "dialogue_ratio": 0.06
+            },
+            "reference_metrics": {
+              "char_count": 232,
+              "cjk_char_count": 195,
+              "sentence_count": 7,
+              "mean_sentence_length": 27.86,
+              "sentence_length_std": 8.76,
+              "punctuation_per_1000": 143.59,
+              "particle_per_1000": 215.38,
+              "modern_particle_per_1000": 71.79,
+              "classical_particle_per_1000": 25.64,
+              "four_char_per_1000": 210.26,
+              "dialogue_ratio": 0.06
+            },
+            "char_bigram_f1": {
+              "precision": 0.9536,
+              "recall": 0.9536,
+              "f1": 0.9536
+            },
+            "marker_cosine_to_reference": 0.9867,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 66.67,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "R-ALIGN-014",
+                  "trigger": "什",
+                  "evidence": "甚"
+                },
+                {
+                  "rule_code": "R-ALIGN-017",
+                  "trigger": "呢",
+                  "evidence": "哩"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-002",
+                  "trigger": "就",
+                  "expected_evidence": "便",
+                  "source": "【第拾肆卷】爱的牵挂 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-003",
+                  "trigger": "但是",
+                  "expected_evidence": "然而",
+                  "source": "【第拾壹卷】爱至永恒 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-004",
+                  "trigger": "倒",
+                  "expected_evidence": "却",
+                  "source": "【第拾肆卷】爱的牵挂 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-010",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "【第玖卷】红颜知己 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-018",
+                  "trigger": "这样",
+                  "expected_evidence": "如此",
+                  "source": "【第伍卷】畅聊人生 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 3,
+              "miss_count": 5,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 84.36,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_559ff26298fd4a58928ed6d4f64f3708",
+          "arm": "generic",
+          "text": "顶不好的就是那种说着不确定的话的人，今天任小鬼说“或许”来看我，你想我能欢迎他吗？既不决定，对我说甚么，自然啦我不能出去，因一出去他来了，那是我的不好；然而不出去他不来，他倒不负责任，还有比这种更不公平的事吗？你也哄过我不少次了。其实你决不会来看我的，何必说那种来看你不来看你的话呢。不给人希望也不给人失望，这是fair play (1) ，给了人希望再叫人失望，这不是明明作弄人？总之是太少诚意，今后我先预答你一句：“我永不愿你来看我”，如此可以免得你找寻别的理由。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 231,
+              "cjk_char_count": 194,
+              "sentence_count": 7,
+              "mean_sentence_length": 27.71,
+              "sentence_length_std": 8.71,
+              "punctuation_per_1000": 144.33,
+              "particle_per_1000": 211.34,
+              "modern_particle_per_1000": 72.16,
+              "classical_particle_per_1000": 25.77,
+              "four_char_per_1000": 206.19,
+              "dialogue_ratio": 0.061
+            },
+            "reference_metrics": {
+              "char_count": 232,
+              "cjk_char_count": 195,
+              "sentence_count": 7,
+              "mean_sentence_length": 27.86,
+              "sentence_length_std": 8.76,
+              "punctuation_per_1000": 143.59,
+              "particle_per_1000": 215.38,
+              "modern_particle_per_1000": 71.79,
+              "classical_particle_per_1000": 25.64,
+              "four_char_per_1000": 210.26,
+              "dialogue_ratio": 0.06
+            },
+            "char_bigram_f1": {
+              "precision": 0.9585,
+              "recall": 0.9536,
+              "f1": 0.9561
+            },
+            "marker_cosine_to_reference": 0.9857,
+            "length_ratio_to_input": 0.996,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 72.16,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "R-ALIGN-003",
+                  "trigger": "但是",
+                  "evidence": "然而"
+                },
+                {
+                  "rule_code": "R-ALIGN-014",
+                  "trigger": "什",
+                  "evidence": "甚"
+                },
+                {
+                  "rule_code": "R-ALIGN-018",
+                  "trigger": "这样",
+                  "evidence": "如此"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-002",
+                  "trigger": "就",
+                  "expected_evidence": "便",
+                  "source": "【第拾肆卷】爱的牵挂 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-004",
+                  "trigger": "倒",
+                  "expected_evidence": "却",
+                  "source": "【第拾肆卷】爱的牵挂 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-010",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "【第玖卷】红颜知己 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-017",
+                  "trigger": "呢",
+                  "expected_evidence": "哩",
+                  "source": "【第伍卷】畅聊人生 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 4,
+              "miss_count": 4,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 84.33,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-generic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_bb95928c9f8745c6afe9c45a7b9fb7b1",
+          "arm": "pack",
+          "text": "顶不好的便是那种说着不确定的话的人，今天任小鬼说“或许”来看我，你想我能欢迎他吗？既不决定，对我说什么，自然啦我不能出去，因为一出去他来了，那是我的不好；然而不出去他不来，他却不负责任，还有比这种更不公平的事吗？你也哄过我不少次了。其实你决不会来看我的，何必说那种来看你不来看你的话呢。不给人希望也不给人失望，这是fair play (1) ，给了人希望再叫人失望，这不是明明作弄人？总之是太少诚意，今后我先预答你一句：“我永不愿你来看我”，这样可以免得你找寻别的理由。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 232,
+              "cjk_char_count": 195,
+              "sentence_count": 7,
+              "mean_sentence_length": 27.86,
+              "sentence_length_std": 8.76,
+              "punctuation_per_1000": 143.59,
+              "particle_per_1000": 210.26,
+              "modern_particle_per_1000": 71.79,
+              "classical_particle_per_1000": 25.64,
+              "four_char_per_1000": 210.26,
+              "dialogue_ratio": 0.06
+            },
+            "reference_metrics": {
+              "char_count": 232,
+              "cjk_char_count": 195,
+              "sentence_count": 7,
+              "mean_sentence_length": 27.86,
+              "sentence_length_std": 8.76,
+              "punctuation_per_1000": 143.59,
+              "particle_per_1000": 215.38,
+              "modern_particle_per_1000": 71.79,
+              "classical_particle_per_1000": 25.64,
+              "four_char_per_1000": 210.26,
+              "dialogue_ratio": 0.06
+            },
+            "char_bigram_f1": {
+              "precision": 0.9897,
+              "recall": 0.9897,
+              "f1": 0.9897
+            },
+            "marker_cosine_to_reference": 0.9972,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 71.79,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "evidence": "之"
+                },
+                {
+                  "rule_code": "R-ALIGN-002",
+                  "trigger": "就",
+                  "evidence": "便"
+                },
+                {
+                  "rule_code": "R-ALIGN-003",
+                  "trigger": "但是",
+                  "evidence": "然而"
+                },
+                {
+                  "rule_code": "R-ALIGN-004",
+                  "trigger": "倒",
+                  "evidence": "却"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-010",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "【第玖卷】红颜知己 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-014",
+                  "trigger": "什",
+                  "expected_evidence": "甚",
+                  "source": "【第肆卷】刻骨相思 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-017",
+                  "trigger": "呢",
+                  "expected_evidence": "哩",
+                  "source": "【第伍卷】畅聊人生 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-018",
+                  "trigger": "这样",
+                  "expected_evidence": "如此",
+                  "source": "【第伍卷】畅聊人生 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 4,
+              "miss_count": 4,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 85.45,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_78be89f7aa0047b09db45798e2d1d8ff",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-002",
+            "R-SCENE-DIALOGUE",
+            "R-ALIGN-004",
+            "R-ALIGN-001",
+            "R-ALIGN-003"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_d09b547298634d248dee7a00ddee82ff",
+            "ex_3157825dd0764160bd6903767517423c",
+            "ex_6e34fd83cab74e009d9da70ec51c620d",
+            "ex_8cae7d1df6c240a2ae236bc2257e3857",
+            "ex_aa156236d1874086b331e15245c1fcde"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天便会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "modern_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天就会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 13,
+                "scene_match": true,
+                "score": 5.14
+              },
+              {
+                "rule_code": "R-SCENE-DIALOGUE",
+                "name": "对话人称与话轮处理",
+                "trigger_scene": "对话",
+                "action": "保留说话人、听话人、话轮顺序和信息内容；按语料中的对话标记、称谓和语气词重组句子，不得把对话改成作者概述，也不得新增笑点或立场。",
+                "input_features": "包含引号、问答、命令、感叹或说话动词的段落。",
+                "positive_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。——可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "modern_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。，可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "source": "【第拾壹卷】爱至永恒 第［213］封 蠢话 p.1",
+                "confidence": 0.56,
+                "support_count": 15,
+                "scene_match": true,
+                "score": 4.62
+              },
+              {
+                "rule_code": "R-ALIGN-004",
+                "name": "表达转换：“倒”→“却”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“倒”按目标语料习惯重组为“却”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“倒”；常见场景：动作。",
+                "positive_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。然而我看嘉宝的戏，却常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "modern_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。但是我看嘉宝的戏，倒常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 7,
+                "scene_match": true,
+                "score": 4.54
+              },
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "景物",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：景物。",
+                "positive_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正",
+                "modern_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 20,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“但是”→“然而”",
+                "trigger_scene": "叙述",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“但是”按目标语料习惯重组为“然而”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“但是”；常见场景：叙述。",
+                "positive_example": "，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "modern_example": "，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 9,
+                "scene_match": false,
+                "score": 3.04
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_d09b547298634d248dee7a00ddee82ff",
+                "id": "ex_d09b547298634d248dee7a00ddee82ff",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "好的",
+                  "就是",
+                  "的人",
+                  "今天",
+                  "我说",
+                  "什么",
+                  "我不",
+                  "不能",
+                  "因为",
+                  "为一",
+                  "我的",
+                  "但是"
+                ],
+                "scene_overlap": [
+                  "动作",
+                  "心理"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第肆卷】刻骨相思",
+                "chapter": "第［084］封 阿Q",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "今夜我非常口渴。\n从前有一个阿Q式的少年，某个女郎是他的爱人，但他并不是她的爱人，因此你可以知道他们的是一种什么关系。但是他是个乐观的人，他说，她不过是嘴里说不爱我，其实心里是很爱很爱的；因此他非常幸福地生活下去，直到有一天她把他完全冷淡了。他说，真的爱情是渊默的，真的热力是内燃的，而外表像是蒙上一重冰冷的面幕；因此他仍然非常幸福地生活下去，直到有一天她嫁了人了。他说，爱不是占有，无所用妒嫉而失望，而且她嫁人是一回事，爱我又是一回事，她的心是属于我的；因此他仍然非常幸福地生活下去，时时去访候她，直到因为太频繁了而一天被飨闭门羹。他说这是因为她要叫我不要做傻子，既然我们的灵魂已经合成一体，这种形式上的殷勤完全是无谓而多事的；因此他仍然非常幸福地生活下去，直到老死，梦想着在天堂里和她在一起。反正天堂并没有这回事，只要生前自己骗得过自己，就是精神上的胜利了。我说这样的人，非常受用。\n真是从心底里感谢你给我的那两张照片，取景、位置、光线，都很好，那女郎可爱极了，你愿不愿为我介绍？看她的样子很聪明，很懂事，而且会做诗、也许很凶（？）\n读书要头痛，最好的办法，就是不读，等不痛的时候再读。可惜你不多跟我在一起，对于应付功课债方面我是顶在行的，在大考的时候，我惯是最悠闲的一个，虽然债欠得比谁都要多。\n我不希望你来（不是不要你来），你来我会很窘的。\n买了一本《文学月刊》，一本《文学季刊》，其中的小说，模模糊糊看不下去，我说去年一年在小说、戏剧、诗歌一方面都绝少收获，诗歌已至绝路，戏剧少人顾问，小说方面，还有一批能写的人，可是作家一成名，就好像不能再进步了的样子。过时的作家写出来的东西几乎没一篇不讨厌。\n前夜去看《风流寡妇》影片，我不曾看过《璇宫艳史》，很抱歉，刘别谦的作品一部也不曾看过，我以为一定是很好的，至少在技巧上画面上，不能怎样说它坏。但希望过奢，不免有些失望。故事不算不发松，不知为什么总觉得很空虚，不似《云台春锁》那样嘲讽得泼辣淋漓。歌舞场面的富丽，则别的影片如《奇异酒店》等中也已见过。希弗莱我本来相当的喜欢的，虽则他不是美少年，这里仍然是他的顽皮。但麦唐纳在任何一方面都不能使我满意，第一她完全不美，不动人，实在有些难看，第二她的表演也是平平，没有出色的地方，歌唱得还好，但不及Grace Moore (15) 。\n因此今天 Cleopatra 也不去看了、左右不过是铺张一些巨大的场面，比之《罗宫春色》和以前的《十诫》、《万王的王》是较失败的一张，因为缺少情绪上的力量，据说是。附近的小戏院里映《狂风暴雨》，去温了一遍，这类片子才真是百读不厌，而且第二遍比第一遍更满意。\n郑××我看他真没有脸孔活在世上，日本大概不会去了吧？和你的说去北平一样，可是你有你的客观环境，还可以原谅，他赖在家里不知作什么的。\n接受我的渴念和祝福。",
+                "target_text": "今夜我非常口渴。\n从前有一个阿Q式的少年，某个女郎是他的爱人，但他并不是她的爱人，因此你可以知道他们的是一种什么关系。然而他是个乐观的人，他说，她不过是嘴里说不爱我，其实心里是很爱很爱的；因此他非常幸福地生活下去，直到有一天她把他完全冷淡了。他说，真的爱情是渊默的，真的热力是内燃的，而外表像是蒙上一重冰冷的面幕；因此他仍然非常幸福地生活下去，直到有一天她嫁了人了。他说，爱不是占有，无所用妒嫉而失望，而且她嫁人是一回事，爱我又是一回事，她的心是属于我的；因此他仍然非常幸福地生活下去，时时去访候她，直到因为太频繁了而一天被飨闭门羹。他说这是因为她要叫我不要做傻子，既然我们的灵魂已经合成一体，这种形式上的殷勤完全是无谓而多事的；因此他仍然非常幸福地生活下去，直到老死，梦想着在天堂里和她在一起。横竖天堂并没有这回事，只要生前自己骗得过自己，便是精神上的胜利了。我说这样的人，非常受用。\n真是从心底里感谢你给我的那两张照片，取景、位置、光线，都很好，那女郎可爱极了，你愿不愿为我介绍？看她的样子很聪明，很懂事，而且会做诗、也许很凶（？）\n读书要头痛，最好的办法，就是不读，等不痛的时候再读。可惜你不多跟我在一起，对于应付功课债方面我是顶在行的，在大考的时候，我惯是最悠闲的一个，虽然债欠得比谁都要多。\n我不希望你来（不是不要你来），你来我会很窘的。\n买了一本《文学月刊》，一本《文学季刊》，其中的小说，模模糊糊看不下去，我说去年一年在小说、戏剧、诗歌一方面都绝少收获，诗歌已至绝路，戏剧少人顾问，小说方面，还有一批能写的人，可是作家一成名，便好像不能再进步了的样子。过时的作家写出来的东西几乎没一篇不讨厌。\n前夜去看《风流寡妇》影片，我不曾看过《璇宫艳史》，很抱歉，刘别谦的作品一部也不曾看过，我以为一定是很好的，至少在技巧上画面上，不能怎样说它坏。但希望过奢，不免有些失望。故事不算不发松，不知为什么总觉得很空虚，不似《云台春锁》那样嘲讽得泼辣淋漓。歌舞场面的富丽，则别的影片如《奇异酒店》等中也已见过。希弗莱我本来相当的喜欢的，虽则他不是美少年，这里仍然是他的顽皮。但麦唐纳在任何一方面都不能使我满意，第一她完全不美，不动人，简直有些难看，第二她的表演也是平平，没有出色的地方，歌唱得还好，但不及Grace Moore (15) 。\n因此今天 Cleopatra 也不去看了、左右不过是铺张一些巨大的场面，比之《罗宫春色》和以前的《十诫》、《万王之王》是较失败的一张，因为缺少情绪上的力量，据说是。附近的小戏院里映《狂风暴雨》，去温了一遍，这类片子才真是百读不厌，而且第二遍比第一遍更满意。\n郑××我看他真没有脸孔活在世上，日本大概不会去了吧？和你的说去北平一样，可是你有你的客观环境，还可以原谅，他赖在家里不知作甚么的。\n接受我的渴念和祝福。",
+                "source_segment_id": "seg_8afefc1396684339aa3a6d985be28757"
+              },
+              {
+                "exemplar_id": "ex_3157825dd0764160bd6903767517423c",
+                "id": "ex_3157825dd0764160bd6903767517423c",
+                "score": 0.98303,
+                "lexical_score": 0.98303,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "不好",
+                  "好的",
+                  "的人",
+                  "今天",
+                  "来看",
+                  "想我",
+                  "我说",
+                  "什么",
+                  "我不",
+                  "因为",
+                  "我的",
+                  "是不"
+                ],
+                "scene_overlap": [
+                  "动作",
+                  "心理"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第肆卷】刻骨相思",
+                "chapter": "第［089］封 答问",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "今天曾到什么地方走过？\n四点半因为寄一封信出门去，茫然地坐Bus到外白渡桥下来，抄到北四川路邮政局前，摊头上买了一本《良友》（不好，印刷也大退步），旋即回来，总之，做人无趣。\n刚才吃过夜饭吧？\n是的，今夜饭菜有鸡，虾，咸肉等，虾是二阿姨从常州带来的，伯群先生也在座，看样子他们的婚期就在最近，青春过了的人，对于这种事，除了觉得必要这一个思想外，不会感到怎样的兴奋吧。总之，人生不过尔尔。\n请问，足下对于婚姻的意见。\n这是个无聊的发问。我只觉得看着孩子们装新郎新妇玩是怪有趣的，变成真事就没趣。总之，浮生若梦。\n感慨很多吧？\n没有什么感慨。有一个朋友因放学需钱，要向我告借五块，有趣得很，端整的钢笔字写了满一页，开首是寒暄，然后说我心性倾向悲观，应当怎样求解脱，念佛修行……\n是不是开玩笑的写法？\n不，完全是一本正经的，他是个古怪的佛教徒。然后借钱。钱我借不出，五块钱是还有，预备留在身边。去年他也向我借过五块，那时正是闹裁员欠薪，我一块都没有，好容易设法寄了他，不但不还，收到后回信都不给。在现在懒得一切的心情里，像煞有介事的写复信去给他声明苦衷兼讨论大乘教义的事，也只能作。一切有为法，如露亦如电。\n今天晚上预备如何消磨？\n可怜，本想一头钻到被里翻旧的外国杂志看，可是心里觉得怪无可如何的，想写信给澄哥儿 (19) 。\n他今天没信来吗？见了相依为命的母亲的面，该是怎样的悲喜交集吧。\n今天望了一天信，只要知道他平安快乐就好了。做人有什么办法，不要见的人天天混在一起，心里欢喜的人一定要盼呀盼呀才盼到一天半天或者几十分钟的见面。\n得了，你有那么好的一个朋友，岂不应该心满意足了吗？这世上，寂寞的人，心灵饥饿的人，是多到无可胜计哪，比的他们，你算是特别幸福的了。\n（受了恭维，很快活）所以，我总不承认我是pessimist (20) 。\n你现在希望什么？\n容我思索一下。，希望生活有些满意的变化，这是uncertain (21) 的。最远一个希望是死，永久的安息。比如拍电影，这是远景，把镜头尽量推近，一个可能的希望是不久能再看见我的朋友（你知道我说的是谁）；再推近，一个半身景，这希望是快些放阴历年假；再近，一个面部的特写，是希望最近的一个星期日。\n近来看过电影没有？\n正式看过的只一张《国际大秘密》，片子不坏，人材不差！但趣味不浓厚，是美国式的俄国革命影片，其中的列宁扮得很像。中央电检会通过准映，但今天报纸上又载重新禁映了，不知什么理由。其实是非常灰色的一张。\n领教领教，现在预备写信了吧？\n不，算了。今晚一定早点睡。\n那么再说，愿你今夜有个好梦。\n看见宋吗？我想我不会有那样福气。",
+                "target_text": "今天曾到什么地方走过？\n四点半因为寄一封信出门去，茫然地坐Bus到外白渡桥下来，抄到北四川路邮政局前，摊头上买了一本《良友》（不好，印刷也大退步），旋即回来，总之，做人无趣。\n刚才吃过夜饭吧？\n是的，今夜饭菜有鸡，虾，咸肉等，虾是二阿姨从常州带来的，伯群先生也在座，看样子他们的婚期就在最近，青春过了的人，对于这种事，除了觉得必要这一个思想外，不会感到怎样的兴奋吧。总之，人生不过尔尔。\n请问，足下对于婚姻的意见。\n这是个无聊的发问。我只觉得看着孩子们装新郎新妇玩是怪有趣的，变成真事就没趣。总之，浮生若梦。\n感慨很多吧？\n没有什么感慨。有一个朋友因放学需钱，要向我告借五块，有趣得很，端整的钢笔字写了满一页，开首是寒暄，于是说我心性倾向悲观，应当怎样求解脱，念佛修行……\n是不是开玩笑的写法？\n不，完全是一本正经的，他是个古怪的佛教徒。于是借钱。钱我借不出，五块钱是还有，预备留在身边。去年他也向我借过五块，那时正是闹裁员欠薪，我一块都没有，好容易设法寄了他，不但不还，收到后回信都不给。在现在懒得一切的心情里，像煞有介事的写复信去给他声明苦衷兼讨论大乘教义的事，也只能作罢了。一切有为法，如露亦如电。\n今天晚上预备如何消磨？\n可怜也，本想一头钻到被里翻旧的外国杂志看，可是心里觉得怪无可如何的，想写信给澄哥儿 (19) 。\n他今天没信来吗？见了相依为命的母亲的面，该是怎样的悲喜交集吧。\n今天望了一天信，只要知道他平安快乐就好了。做人有什么办法，不要见的人天天混在一起，心里欢喜的人一定要盼呀盼呀才盼到一天半天或者几十分钟的见面。\n得了，你有那么好的一个朋友，岂不应该心满意足了吗？这世上，寂寞的人，心灵饥饿的人，是多到无可胜计哪，比之他们，你算是特别幸福的了。\n（受了恭维，很快活）所以，我总不承认我是pessimist (20) 。\n你现在希望什么？\n容我思索一下。——希望生活有些满意的变化，这是uncertain (21) 的。最远一个希望是死，永久的安息。比如拍电影，这是远景，把镜头尽量推近，一个可能的希望是不久能再看见我的朋友（你知道我说的是谁）；再推近，一个半身景，这希望是快些放阴历年假；再近，一个面部的特写，是希望最近的一个星期日。\n近来看过电影没有？\n正式看过的只一张《国际大秘密》，片子不坏，人材不差！但趣味不浓厚，是美国式的俄国革命影片，其中的列宁扮得很像。中央电检会通过准映，但今天报纸上又载重新禁映了，不知什么理由。其实是非常灰色的一张。\n领教领教，现在预备写信了吧？\n不，算了。今晚一定早点睡。\n那么再说，愿你今夜有个好梦。\n看见宋吗？我想我不会有那样福气。",
+                "source_segment_id": "seg_dd3446ec99e74b79a6d132b11c52bc82"
+              },
+              {
+                "exemplar_id": "ex_6e34fd83cab74e009d9da70ec51c620d",
+                "id": "ex_6e34fd83cab74e009d9da70ec51c620d",
+                "score": 0.93624,
+                "lexical_score": 0.93624,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "好的",
+                  "就是",
+                  "的话",
+                  "的人",
+                  "今天",
+                  "因为",
+                  "是我",
+                  "我的",
+                  "但是",
+                  "不来",
+                  "不负",
+                  "负责"
+                ],
+                "scene_overlap": [
+                  "动作",
+                  "对话",
+                  "心理"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第陆卷】切磋诗词",
+                "chapter": "第［120］封 生熟",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "昨夜又受了一夜难，今天头颈的两侧肿了起来，仍然没有死。\n因为放假，在房间里躲了一天，看皇家电影画报，即使是电影杂志，英国人出的也要比美国人出的文章漂亮得多。比如说《卡尔门要不要剃掉他的小胡子》这一个卑琐的题目，也会写得颇生动。\n似乎我很好辩，昨夜醒着时，专在想辩驳你的话，我想你说的“没有恋爱经验的人决不会心跳”这句话确实是异样重大的错误，很简单地反问你一句，那么富有恋爱经验的人反而会心跳吗？从未上过战场的人不会心跳，久历战场的人反会心跳吗？恋爱经验和心跳的程度是成反比例的。我告诉你，越未曾恋爱过的心越跳得厉害，它会从胸脯中一直跳出口里，因此有许多人一来就要说我爱你。固然就是我爱你也得加以审判，有的人不过是别有企图，或者不负责任地随便说说，但这些人的我爱你是空气经过嘴唇的颤动而发出的声音，并不是直接由心里跳出来的。\n再论客气问题，我以为客气固然是文明社会所少不来的工具，但是客气也者，不过是礼貌上的虚伪，和实际的谦逊并不是一件东西，凡面子上越客气，骨子里越不客气，这是文明人的典型，如果是坦率地显露自己的无能，那在古人是美德，在现代人看来是乡曲了。即孔子也说过“当仁不让”的话，因为时代的进展，目今是“当不仁亦不让”，不看见列强的竞扩军备吗？要是日本自忖蕞尔小国，不足临大敌，那么帝国的光荣何在？皇军的光荣何在？你如果还要服膺先圣的遗言，那么无疑要失去东四省的。这引申得太远了。\n朋友以切磋琢磨为贵，敢以区区的意，与仁弟一商酌之。\n关于半生不熟的问题，也曾作过严密的论辩，因为构思太复杂，此刻有些记不起来，暂时原谅我，因为生病的缘故。\n我咬你的臂膊（这是钟协良的野蛮习惯的一，表示永远要好的意思，当然也是很classic (10) ，很poetic (11) 的）。\n关于半生不熟的思想问题，我的论辩如下：\n我知道你不单恋爱缺少经验，就是吃东西也缺少经验，否则不会说出半生不熟的东西人家最爱吃的话来，至少一般人和你并无同嗜。固然煮鸡要煮得嫩，但煮得嫩不就是半生不熟，最好是恰到火候，熟而不过于熟，过于熟就会老，会枯，会焦。所谓过犹不及，过即是太老，不及即是半生不熟。同样所谓思想上的调和、折衷、妥协等等，固然革命的青年们是绝对应该唾弃的，但在处世上仍然有很大的用处。调和、折衷、妥协的人都可以说是你所谓的聪明人，但是你要明白，调和、折衷、妥协并不就是半生不熟，前者完全是政策关系，或阳左此而阴就彼，或阴左此而阳就彼，运用得十分圆滑，就能两面讨好。",
+                "target_text": "昨夜又受了一夜难，今天头颈的两侧肿了起来，仍然没有死。\n因为放假，在房间里躲了一天，看皇家电影画报，即使是电影杂志，英国人出的也要比美国人出的文章漂亮得多。比如说《卡尔门要不要剃掉他的小胡子》这一个卑琐的题目，也会写得颇生动。\n似乎我很好辩，昨夜醒着时，专在想辩驳你的话，我想你说的“没有恋爱经验的人决不会心跳”这句话确实是异样重大的错误，很简单地反问你一句，那么富有恋爱经验的人反而会心跳吗？从未上过战场的人不会心跳，久历战场的人反会心跳吗？恋爱经验和心跳的程度是成反比例的。我告诉你，越未曾恋爱过的心越跳得厉害，它会从胸脯中一直跳出口里，因此有许多人一来便要说我爱你。固然就是我爱你也得加以审判，有的人不过是别有企图，或者不负责任地随便说说，但这些人的我爱你是空气经过嘴唇的颤动而发出的声音，并不是直接由心里跳出来的。\n再论客气问题，我以为客气固然是文明社会所少不来的工具，然而客气也者，不过是礼貌上的虚伪，和实际的谦逊并不是一件东西，凡面子上越客气，骨子里越不客气，这是文明人的典型，倘使是坦率地显露自己的无能，那在古人是美德，在现代人看来是乡曲了。即孔子也说过“当仁不让”的话，因为时代的进展，目今是“当不仁亦不让”，不看见列强的竞扩军备吗？要是日本自忖蕞尔小国，不足临大敌，那么帝国的光荣何在？皇军的光荣何在？你如果还要服膺先圣之遗言，那么无疑要失去东四省的。这引申得太远了。\n朋友以切磋琢磨为贵，敢以区区之意，与仁弟一商酌之。\n关于半生不熟的问题，也曾作过严密的论辩，因为构思太复杂，此刻有些记不起来，暂时原谅我，因为生病的缘故。\n我咬你的臂膊（这是钟协良的野蛮习惯之一，表示永远要好的意思，当然也是很classic (10) ，很poetic (11) 的）。\n关于半生不熟的思想问题，我的论辩如下：\n我知道你不单恋爱缺少经验，就是吃东西也缺少经验，否则不会说出半生不熟的东西人家最爱吃的话来，至少一般人和你并无同嗜。固然煮鸡要煮得嫩，但煮得嫩不就是半生不熟，最好是恰到火候，熟而不过于熟，过于熟便会老，会枯，会焦。所谓过犹不及，过即是太老，不及即是半生不熟。同样所谓思想上的调和、折衷、妥协等等，固然革命的青年们是绝对应该唾弃的，但在处世上仍然有很大的用处。调和、折衷、妥协的人都可以说是你所谓的聪明人，然而你要明白，调和、折衷、妥协并不就是半生不熟，前者完全是政策关系，或阳左此而阴就彼，或阴左此而阳就彼，运用得十分圆滑，便能两面讨好。",
+                "source_segment_id": "seg_b0d3570e32734bfab4be4711db224b0e"
+              },
+              {
+                "exemplar_id": "ex_8cae7d1df6c240a2ae236bc2257e3857",
+                "id": "ex_8cae7d1df6c240a2ae236bc2257e3857",
+                "score": 0.93156,
+                "lexical_score": 0.93156,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "是那",
+                  "今天",
+                  "欢迎",
+                  "对我",
+                  "我说",
+                  "什么",
+                  "我不",
+                  "出去",
+                  "因为",
+                  "为一",
+                  "来了",
+                  "是我"
+                ],
+                "scene_overlap": [
+                  "动作",
+                  "对话",
+                  "心理"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第玖卷】红颜知己",
+                "chapter": "第［177］封 梦你",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "星期日，今天我比平日早起半点钟，开开窗，先让外面的冷风洗我那留着泪痕的脸，默默地回味着甜蜜而感伤的梦境，感觉到真正的幸福。\n因为昨夜我曾梦着你，梦得那么清楚而分明，虽然仍不免很有些傻气。我是到杭州来了，他们（我不知道他们是谁，但总之是他们）为着欢迎我，特为我开映卓别林的影片，你同着张荃也来了。我很想坐在你的身旁，但是座位都已占据满了，然后他们把我葬在坟墓里，连着坟墓把我扛到你的跟前。我可以隔着坟墓和你说话，但是看不见你，眼前只是一片黑，鼻子里充满了土气息泥滋味，以及自己尸体腐烂的臭味。“我要闷死了！”我痛苦地嚷着，但终于被我挣扎着从坟墓中伸出头来，虽然身体仍然被重压着动弹不得。这是一个颇有象征意味的开头。\n后来我们并肩漫步着，我知道这个下午我要离你而去了，心头充满惜别的情调，但我知道这是个宝贵而幸福的瞬间，和你走在一起，更没有别人在旁边，我们好像说了许多话，又好像一句话也不说。我侧过头来凝望你的脸孔，这是第一回我在梦里看得你那样仔细，你并不发胖，但显然不像从前那样荏弱相，肌肤也似乎结实得多了。你的脸是那么明净那么慈爱，像秋的晴空那样地，像春的白云那样地，一个可以羽翼我的母亲，看得我哭了，我眼中并没有泪，但觉得我的全身，全灵魂，都充溢着眼泪，我希望世界赶快在这一个瞬间毁灭，或是像太阳照着雪人一样让我全身的机构一下子碎为粉末，播散在太空中，每一粒粉末中都含有对你的眷恋。我真不知道盈溢在我胸中的，是幸福、欢乐、苦痛、惆怅、或是什么。这些真是我梦中的感觉，并不是此刻为要把信写得动人而随便胡诌起来的。这是三部曲中的第二部，是一首浪漫主义的抒情诗。\n后来你到厨房里弄饭菜去了，我因为一刻也不愿离开你，也跟着你去，你瞧我一弄都弄不来，但我尽力帮你的忙，我们一同炒肉丝饭，锅下的火很旺，火焰冲了起来，把我右手中指上烫起了泡，我说，“你看，我手指都烫坏了。”但我很骄傲很满足，你微笑着安慰我。跑出去吃饭，我弟弟们面前都是一碗满满的肉丝炒饭，我倒只有一碗白饭，我待要叽咕，你悄悄地对我说，“不要吵，你就吃白饭好了”，我也就很快活地吃白饭了。这一段梦略有写实主义的情调。醒来之后，像是一个蒙了祝福的灵魂，恐怕起身之后会把这梦忘记，因此不住地记忆着每一个琐细的枝节，就像怕考问而温书一样。渐渐记忆有些模糊起来，人也倦了起来，闭上眼睛，好像身子在云端里，要飘起来了的样子，但终于不曾飘了起来。\n我不要作你的哥哥，我愿意作你的弟弟。",
+                "target_text": "星期日，今天我比平日早起半点钟，开开窗，先让外面的冷风洗我那留着泪痕的脸，默默地回味着甜蜜而感伤的梦境，感觉到真正的幸福。\n因为昨夜我曾梦着你，梦得那么清楚而分明，虽然仍不免很有些傻气。我是到杭州来了，他们（我不知道他们是谁，但总之是他们）为着欢迎我，特为我开映卓别林的影片，你同着张荃也来了。我很想坐在你的身旁，但是座位都已占据满了，于是他们把我葬在坟墓里，连着坟墓把我扛到你的跟前。我可以隔着坟墓和你说话，但是看不见你，眼前只是一片黑，鼻子里充满了土气息泥滋味，以及自己尸体腐烂的臭味。“我要闷死了！”我痛苦地嚷着，但终于被我挣扎着从坟墓中伸出头来，虽然身体仍然被重压着动弹不得。这是一个颇有象征意味的开头。\n后来我们并肩漫步着，我知道这个下午我要离你而去了，心头充满惜别的情调，但我知道这是个宝贵而幸福的瞬间，和你走在一起，更没有别人在旁边，我们好像说了许多话，又好像一句话也不说。我侧过头来凝望你的脸孔，这是第一回我在梦里看得你那样仔细，你并不发胖，但显然不像从前那样荏弱相，肌肤也似乎结实得多了。你的脸是那么明净那么慈爱，像秋之晴空那样地，像春之白云那样地，一个可以羽翼我的母亲，看得我哭了，我眼中并没有泪，但觉得我的全身，全灵魂，都充溢着眼泪，我希望世界赶快在这一个瞬间毁灭，或是像太阳照着雪人一样让我全身的机构一下子碎为粉末，播散在太空中，每一粒粉末中都含有对你的眷恋。我真不知道盈溢在我胸中的，是幸福、欢乐、苦痛、惆怅、或是什么。这些真是我梦中的感觉，并不是此刻为要把信写得动人而随便胡诌起来的。这是三部曲中的第二部，是一首浪漫主义的抒情诗。\n后来你到厨房里弄饭菜去了，我因为一刻也不愿离开你，也跟着你去，你瞧我一弄都弄不来，但我尽力帮你的忙，我们一同炒肉丝饭，锅下的火很旺，火焰冲了起来，把我右手中指上烫起了泡，我说，“你看，我手指都烫坏了。”但我很骄傲很满足，你微笑着安慰我。跑出去吃饭，我弟弟们面前都是一碗满满的肉丝炒饭，我却只有一碗白饭，我待要叽咕，你悄悄地对我说，“不要吵，你就吃白饭好了”，我也就很快活地吃白饭了。这一段梦略有写实主义的情调。醒来之后，像是一个蒙了祝福的灵魂，恐怕起身之后会把这梦忘记，因此不住地记忆着每一个琐细的枝节，就像怕考问而温书一样。渐渐记忆有些模糊起来，人也倦了起来，闭上眼睛，好像身子在云端里，要飘起来了的样子，但终于不曾飘了起来。\n我不要作你的哥哥，我愿意作你的弟弟。",
+                "source_segment_id": "seg_2d671a5d1f5d4835bba580a69c3c33ca"
+              },
+              {
+                "exemplar_id": "ex_aa156236d1874086b331e15245c1fcde",
+                "id": "ex_aa156236d1874086b331e15245c1fcde",
+                "score": 0.90662,
+                "lexical_score": 0.90662,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "不好",
+                  "好的",
+                  "是那",
+                  "着不",
+                  "的话",
+                  "的人",
+                  "什么",
+                  "我不",
+                  "不能",
+                  "出去",
+                  "因为",
+                  "是我"
+                ],
+                "scene_overlap": [
+                  "动作",
+                  "对话",
+                  "心理"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第拾卷】命定爱你",
+                "chapter": "第［207］封 家事",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "在编辑室的火炉旁熏了这么半天，热得身上发痒。回到自己房间里，并不冷，可是有些发抖的样子。心里又气闷又寂寞，躺在床上淌了些泪，但不能哭个痛快。\n家里等着我寄钱去补充兄弟的学费，可是薪水又发不出，存款现在恐怕不好抽，只好让他们自己去设法了。郑天然叫我代买两部佛典，一调查价钱要十块左右，实在没法子买给他。自己要买书也没钱， War and Peace (15) 已经读完，此后的黄昏如何消磨又大成问题。写信又写不出新鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，实在是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多加上去的。我知道最后的希望，最后的安慰也消失了。\n人死了更无所谓幸不幸福，因为有感觉才能感到幸福或苦痛。如果死后而尚有感觉的话，那么死者抛舍了生者和生者失去了死者一定是同样不幸的。但人死后一切归于虚空，因此你如以他们得到永恒的宁静为幸福，这幸福显然他们自己是无法感觉到的。我并不是个生的讴歌者，但世上如尚有可恋的人或事物在，那么这生无论怎样痛苦也是可恋的。因此即使山海隔在我们中间，即使我们将绝无聚首的可能，但使我们一天活着，则希望总未断绝，我肯用地老天荒的忍耐期待着和你一秒钟的见面。\n你记不记得我“怜君玉骨如雪洁，奈此烟宵零露溥”两句诗？这正和你说的“我不知道她们静静地躺在泥里是如何沉味”是同样的意思。这种话当然只是一种空想，现代的科学观已使人消失了对于死的怖惧，但同时也夺去了人们的安慰。在从前一个人死时可以相信将来会和他的所爱者在天上重聚，因此死即是永生，抱着这样的思想，他可以含笑而死。但在现在，人对于死是一点希望都没有的，痛苦的一生的代价，只是一切的幻灭，死顶多只是一种免罪，天堂的幸福不过是一种妄想，而失去的人是永远失去了的。\n我第一次看见死是我的三岁的妹妹，其实不能说是看见，因为她死时是在半夜里，而且是那么突然的，大家以为她的病没有什么可怕的征象，乳母陪着她睡在隔房，母亲正陪着我们睡好了。忽然她异样地哭了起来，母亲过去看时，她手足发着痉挛，一会儿就死了。我们躲在被头里不敢做声，现在也记不起来那时的感觉是怎样的，后来她怎样穿着好抱下去放进棺材里直至抬了出去，我们都被禁止着不许看。",
+                "target_text": "在编辑室的火炉旁熏了这么半天，热得身上发痒。回到自己房间里，并不冷，可是有些发抖的样子。心里又气闷又寂寞，躺在床上淌了些泪，但不能哭个痛快。\n家里等着我寄钱去补充兄弟的学费，可是薪水又发不出，存款现在恐怕不好抽，只好让他们自己去设法了。郑天然叫我代买两部佛典，一调查价钱要十块左右，实在没法子买给他。自己要买书也没钱， War and Peace (15) 已经读完，此后的黄昏如何消磨又大成问题。写信又写不出新鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，简直是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多加上去的。我知道最后的希望，最后的安慰也消失了。\n人死了更无所谓幸不幸福，因为有感觉才能感到幸福或苦痛。如果死后而尚有感觉的话，那么死者抛舍了生者和生者失去了死者一定是同样不幸的。但人死后一切归于虚空，因此你如以他们得到永恒的宁静为幸福，这幸福显然他们自己是无法感觉到的。我并不是个生的讴歌者，但世上如尚有可恋的人或事物在，那么这生无论怎样痛苦也是可恋的。因此即使山海隔在我们中间，即使我们将绝无聚首的可能，但使我们一天活着，则希望总未断绝，我肯用地老天荒的忍耐期待着和你一秒钟的见面。\n你记不记得我“怜君玉骨如雪洁，奈此烟宵零露溥”两句诗？这正和你说的“我不知道她们静静地躺在泥里是如何沉味”是同样的意思。这种话当然只是一种空想，现代的科学观已使人消失了对于死的怖惧，但同时也夺去了人们的安慰。在从前一个人死时可以相信将来会和他的所爱者在天上重聚，因此死即是永生，抱着这样的思想，他可以含笑而死。但在现在，人对于死是一点希望都没有的，痛苦的一生的代价，只是一切的幻灭而已，死顶多只是一种免罪，天堂的幸福不过是一种妄想，而失去的人是永远失去了的。\n我第一次看见死是我的三岁的妹妹，其实不能说是看见，因为她死时是在半夜里，而且是那么突然的，大家以为她的病没有什么可怕的征象，乳母陪着她睡在隔房，母亲正陪着我们睡好了。忽然她异样地哭了起来，母亲过去看时，她手足发着痉挛，一会儿就死了。我们躲在被头里不敢做声，现在也记不起来那时的感觉是怎样的，后来她怎样穿着好抱下去放进棺材里直至抬了出去，我们都被禁止着不许看。",
+                "source_segment_id": "seg_19803e2d8bd74f69b5aad1793d943c6a"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 71.79,
+                "examples": []
+              }
+            ],
+            "scenes": [
+              "对话",
+              "动作",
+              "心理"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "case_98b140f122304417b5516d481a5316ed",
+      "case_index": 3,
+      "input_text": "脸孔实在不像人，我也实实在在怕得看见人，让大家忘了我，我也忘了大家吧，讨厌的还要回到家里去。只有寂寞最自由。",
+      "reference_text": "脸孔简直不像人，我也实实在在怕得看见人，让大家忘了我，我也忘了大家吧，讨厌的还要回到家里去。只有寂寞最自由。",
+      "source_locator": {
+        "work": "【第柒卷】知心交心",
+        "chapter": "第［132］封 诚意",
+        "page": "1",
+        "segment_id": "seg_98ac85c0c5fc4b2381ed21be37263409",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_8a0aa4c4bcfc4a5b8d898690e637df0c",
+          "arm": "plain",
+          "text": "脸孔实在不像人，我也实实在在怕得看见人，让大家忘了我，我也忘了大家吧，讨厌的还要回到家里去。只有寂寞最自由。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 54,
+              "cjk_char_count": 48,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 17.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 187.5,
+              "modern_particle_per_1000": 83.33,
+              "classical_particle_per_1000": 41.67,
+              "four_char_per_1000": 166.67,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 54,
+              "cjk_char_count": 48,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 17.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 166.67,
+              "modern_particle_per_1000": 83.33,
+              "classical_particle_per_1000": 41.67,
+              "four_char_per_1000": 166.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9362,
+              "recall": 0.9362,
+              "f1": 0.9362
+            },
+            "marker_cosine_to_reference": 0.981,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 83.33,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "【第拾壹卷】爱至永恒 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-008",
+                  "trigger": "实在",
+                  "expected_evidence": "简直",
+                  "source": "【第拾卷】命定爱你 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-010",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "【第玖卷】红颜知己 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 3,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 83.81,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_b90287d49f03404e9ec07f2b7e42ce24",
+          "arm": "bare",
+          "text": "脸孔实在不像人，我也实实在在怕得看见人，让大家忘了我，我也忘了大家吧，讨厌的还要回到家里去。只有寂寞最自由。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 54,
+              "cjk_char_count": 48,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 17.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 187.5,
+              "modern_particle_per_1000": 83.33,
+              "classical_particle_per_1000": 41.67,
+              "four_char_per_1000": 166.67,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 54,
+              "cjk_char_count": 48,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 17.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 166.67,
+              "modern_particle_per_1000": 83.33,
+              "classical_particle_per_1000": 41.67,
+              "four_char_per_1000": 166.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9362,
+              "recall": 0.9362,
+              "f1": 0.9362
+            },
+            "marker_cosine_to_reference": 0.981,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 83.33,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "【第拾壹卷】爱至永恒 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-008",
+                  "trigger": "实在",
+                  "expected_evidence": "简直",
+                  "source": "【第拾卷】命定爱你 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-010",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "【第玖卷】红颜知己 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 3,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 83.81,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_854f4786bd564b43bd642ccf0d33902f",
+          "arm": "generic",
+          "text": "脸孔实在不像人，我也实实在在怕得见人，让大家忘了我，我也忘了大家吧，讨厌的还要回到家里去。只有寂寞最自由。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 53,
+              "cjk_char_count": 47,
+              "sentence_count": 2,
+              "mean_sentence_length": 23.5,
+              "sentence_length_std": 16.5,
+              "punctuation_per_1000": 127.66,
+              "particle_per_1000": 191.49,
+              "modern_particle_per_1000": 85.11,
+              "classical_particle_per_1000": 42.55,
+              "four_char_per_1000": 170.21,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 54,
+              "cjk_char_count": 48,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 17.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 166.67,
+              "modern_particle_per_1000": 83.33,
+              "classical_particle_per_1000": 41.67,
+              "four_char_per_1000": 166.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.913,
+              "recall": 0.8936,
+              "f1": 0.9032
+            },
+            "marker_cosine_to_reference": 0.981,
+            "length_ratio_to_input": 0.981,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 85.11,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "【第拾壹卷】爱至永恒 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-008",
+                  "trigger": "实在",
+                  "expected_evidence": "简直",
+                  "source": "【第拾卷】命定爱你 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-010",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "【第玖卷】红颜知己 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 3,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 82.85,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-generic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_7612606e90f7425fb415bd10af94b55d",
+          "arm": "pack",
+          "text": "脸孔简直不像人，我也实简直在怕得看见人，让大家忘了我，我也忘了大家吧，讨厌的还要回到家里去。只有寂寞最自由。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 54,
+              "cjk_char_count": 48,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 17.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 145.83,
+              "modern_particle_per_1000": 83.33,
+              "classical_particle_per_1000": 41.67,
+              "four_char_per_1000": 166.67,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 54,
+              "cjk_char_count": 48,
+              "sentence_count": 2,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 17.0,
+              "punctuation_per_1000": 125.0,
+              "particle_per_1000": 166.67,
+              "modern_particle_per_1000": 83.33,
+              "classical_particle_per_1000": 41.67,
+              "four_char_per_1000": 166.67,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9362,
+              "recall": 0.9362,
+              "f1": 0.9362
+            },
+            "marker_cosine_to_reference": 0.967,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 83.33,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "R-ALIGN-008",
+                  "trigger": "实在",
+                  "evidence": "简直"
+                }
+              ],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-001",
+                  "trigger": "的",
+                  "expected_evidence": "之",
+                  "source": "【第拾壹卷】爱至永恒 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                },
+                {
+                  "rule_code": "R-ALIGN-010",
+                  "trigger": "了",
+                  "expected_evidence": "矣",
+                  "source": "【第玖卷】红颜知己 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 1,
+              "miss_count": 2,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 83.42,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_78be89f7aa0047b09db45798e2d1d8ff",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-003",
+            "R-ALIGN-001",
+            "R-ALIGN-002",
+            "R-SCENE-DIALOGUE",
+            "R-ALIGN-004"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_f3a4f0ee0e034e189b896a4469b348c5",
+            "ex_f12ecbeac8ed4a4aa43400a9eeb51a42",
+            "ex_8889b7c1e5cd43ce8b6f47a6b3fd56ee",
+            "ex_b1a9779bfc13437484f2638948bf771b",
+            "ex_aa156236d1874086b331e15245c1fcde"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“但是”→“然而”",
+                "trigger_scene": "叙述",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“但是”按目标语料习惯重组为“然而”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“但是”；常见场景：叙述。",
+                "positive_example": "，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "modern_example": "，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 9,
+                "scene_match": true,
+                "score": 4.94
+              },
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "景物",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：景物。",
+                "positive_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正",
+                "modern_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 20,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天便会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "modern_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天就会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 13,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-SCENE-DIALOGUE",
+                "name": "对话人称与话轮处理",
+                "trigger_scene": "对话",
+                "action": "保留说话人、听话人、话轮顺序和信息内容；按语料中的对话标记、称谓和语气词重组句子，不得把对话改成作者概述，也不得新增笑点或立场。",
+                "input_features": "包含引号、问答、命令、感叹或说话动词的段落。",
+                "positive_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。——可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "modern_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。，可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "source": "【第拾壹卷】爱至永恒 第［213］封 蠢话 p.1",
+                "confidence": 0.56,
+                "support_count": 15,
+                "scene_match": false,
+                "score": 2.72
+              },
+              {
+                "rule_code": "R-ALIGN-004",
+                "name": "表达转换：“倒”→“却”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“倒”按目标语料习惯重组为“却”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“倒”；常见场景：动作。",
+                "positive_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。然而我看嘉宝的戏，却常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "modern_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。但是我看嘉宝的戏，倒常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 7,
+                "scene_match": false,
+                "score": 2.64
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_f3a4f0ee0e034e189b896a4469b348c5",
+                "id": "ex_f3a4f0ee0e034e189b896a4469b348c5",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "看见",
+                  "忘了",
+                  "回到",
+                  "到家",
+                  "家里"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第伍卷】畅聊人生",
+                "chapter": "第［111］封 写意",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "在家里过了三夜，倒并不如想像的那样无聊，全然忘了一切，无所为地高兴起来，家里的婚事只是小热闹一下，一切像儿戏般玩着，那位弟妇我不知叫她什么好，终于叫她做嫂嫂，比你大得多，不是孩子样儿。大表姐的第六个孩子，最小的甥女，和我很要好，陪着她玩。她的四哥在兄弟姐妹间乡气最重，是个戆大 (29) ，人很忠厚，但不惹人欢喜，被妹妹欺负得哭起来，我过意不去，领他到乡野里走，他很快活，虽然似乎很笨，对于大自然倒很敏感，看见骑在牛背上的牧童，很是羡慕，说脱下长衫去做看牛童子，一定很写意 (30) 。徘徊旧游地，那些静寂如梦的old spot (31) ，对于灵魂是一种苏醒。我曾指点给孩子们我从前读书的小学，我对我的各个母校都眷眷不忘。我的中学时期是最枯燥颓唐的一段。\n昨夜回到自己房间里，才看见你一日所写的信，于六日到上海。我气量（应作器量）确不大，平日勉力自扩，然有时无可如何，心里过于气闷的时，一遇可乘的机，就要借此泄泄郁恨，别人也许会认真，但你好得很，从不跟我闹气，因此我对你什么话都不怕说出来，否则真会很羞的。\n到家里我可以不想你，但一回到上海，就满心里都是你，想你有时要想得哭，但不想更无聊。\n我不想望什么，但愿一生有得好东西吃，他无所也不敢希冀，如祈福，我愿我有一个美满的来生，更愿来生仍能遇见今生的朋友以及永别的爱者们。\n今天去看盼了好久的银幕上的《块肉余生》 (32) ，迭更斯的作品，即使还不能达到艺术的最高峰，总是非常富有感情的文字，我读他的小说总不能不流泪，电影上也有好几块能使软心的人呜咽、硬心的人心软的地方，但一般而论，迭更斯的作品结构都失的散漫，因此改编为电影，很不易讨好，全剧精彩的地方，都只在各片段。但制片者的努力是很可佩的，那么一本大书，那样复杂而多方面的故事，竟能这样有条不紊简洁而无遗漏地演了出来。这片是All Star Cast (33) ，内中人才很不少，但真做得好的，却似乎只扮演大卫童年的一角，那个孩子应该是不让贾克古柏的。\n在广东店里悄悄地吃了一碗叉烧蛋炒饭，就乘雨回家。今天虽是星期一，又天雨，而戏院仍满满的。",
+                "target_text": "在家里过了三夜，倒并不如想像的那样无聊，全然忘了一切，无所为地高兴起来，家里的婚事只是小热闹一下，一切像儿戏般玩着，那位弟妇我不知叫她什么好，终于叫她做嫂嫂，比你大得多，不是孩子样儿。大表姐的第六个孩子，最小的甥女，和我很要好，陪着她玩。她的四哥在兄弟姐妹间乡气最重，是个戆大 (29) ，人很忠厚，但不惹人欢喜，被妹妹欺负得哭起来，我过意不去，领他到乡野里走，他很快活，虽然似乎很笨，对于大自然却很敏感，看见骑在牛背上的牧童，很是羡慕，说脱下长衫去做看牛童子，一定很写意 (30) 。徘徊旧游地，那些静寂如梦的old spot (31) ，对于灵魂是一种苏醒。我曾指点给孩子们我从前读书的小学，我对我的各个母校都眷眷不忘。我的中学时期是最枯燥颓唐的一段。\n昨夜回到自己房间里，才看见你一日所写的信，于六日到上海。我气量（应作器量）确不大，平日勉力自扩，然有时无可如何，心里过于气闷之时，一遇可乘之机，便要借此泄泄郁恨，别人也许会认真，但你好得很，从不跟我闹气，因此我对你什么话都不怕说出来，否则真会很羞的。\n到家里我可以不想你，但一回到上海，便满心里都是你，想你有时要想得哭，但不想更无聊。\n我不想望什么，但愿一生有得好东西吃，他无所也不敢希冀，如祈福，我愿我有一个美满的来生，更愿来生仍能遇见今生的朋友以及永别的爱者们。\n今天去看盼了好久的银幕上的《块肉余生》 (32) ，迭更斯的作品，即使还不能达到艺术的最高峰，总是非常富有感情的文字，我读他的小说总不能不流泪，电影上也有好几块能使软心的人呜咽、硬心的人心软的地方，但一般而论，迭更斯的作品结构都失之散漫，因此改编为电影，很不易讨好，全剧精彩的地方，都只在各片段。但制片者的努力是很可佩的，那么一本大书，那样复杂而多方面的故事，竟能如此有条不紊简洁而无遗漏地演了出来。这片是All Star Cast (33) ，内中人才很不少，但真做得好的，却似乎只扮演大卫童年的一角，那个孩子应该是不让贾克古柏的。\n在广东店里悄悄地吃了一碗叉烧蛋炒饭，便乘雨回家。今天虽是星期一，又天雨，而戏院仍满满的。",
+                "source_segment_id": "seg_14fec21e0db74ee681f5468688b666ef"
+              },
+              {
+                "exemplar_id": "ex_f12ecbeac8ed4a4aa43400a9eeb51a42",
+                "id": "ex_f12ecbeac8ed4a4aa43400a9eeb51a42",
+                "score": 0.96791,
+                "lexical_score": 0.96791,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "我也",
+                  "大家",
+                  "忘了",
+                  "了我",
+                  "也忘",
+                  "家里"
+                ],
+                "scene_overlap": [],
+                "backend": "local_lexical_v1",
+                "work_title": "【第玖卷】红颜知己",
+                "chapter": "第［189］封 生日",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "似乎我曾告诉你过我的诞辰，否则你不会说“忘了”，不过我也忘了我告诉过你的是那一个日子，因为我的诞辰是随便的。闻诸古老传说，我生于亥年丑月戌日午时，以生肖论是猪牛狗马，一个很光荣的集团！据说那个日子是文昌日，因此家里一直就预备让我读书而不学生意。是为宣统三年十二月十五日，因为我不愿意把自己的生日放在废朝的岁暮，做一个亡清的遗婴，因此就把它改作民国元年二月二日，实际上这二个日子在一九一二年的日历上是同一个日子。不过我并不一定把这一天作为固定的生日，去年我在九月三十过生日，因为我觉得秋天比较好一些，那天天晴，又是星期日，我请吴大姐吃饭，她请我上大光明。之后她生了我气（是我的不好），后来大家虽仍客客气气，并不绝交，不过没有见过面。",
+                "target_text": "似乎我曾告诉你过我的诞辰，否则你不会说“忘了”，不过我也忘了我告诉过你的是那一个日子，因为我的诞辰是随便的。闻诸古老传说，我生于亥年丑月戌日午时，以生肖论是猪牛狗马，一个很光荣的集团！据说那个日子是文昌日，因此家里一直就预备让我读书而不学生意。是为宣统三年十二月十五日，因为我不愿意把自己的生日放在废朝的岁暮，做一个亡清的遗婴，因此就把它改作民国元年二月二日，实际上这二个日子在一九一二年的日历上是同一个日子。不过我并不一定把这一天作为固定的生日，去年我在九月三十过生日，因为我觉得秋天比较好一些，那天天晴，又是星期日，我请吴大姐吃饭，她请我上大光明。之后她生了我气（是我的不好），后来大家虽仍客客气气，并不绝交，不过没有见过面。",
+                "source_segment_id": "seg_c46c68cec5a248ef9eadc716eb3235d7"
+              },
+              {
+                "exemplar_id": "ex_8889b7c1e5cd43ce8b6f47a6b3fd56ee",
+                "id": "ex_8889b7c1e5cd43ce8b6f47a6b3fd56ee",
+                "score": 0.89995,
+                "lexical_score": 0.89995,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "大家",
+                  "忘了",
+                  "里去"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第捌卷】爱到深处",
+                "chapter": "第［160］封 史记",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "心烦得想死，可是不再见你一面而死，又有些不甘心。\n昨夜梦见汉高祖，他要我把《史记》译为英文，费了整天工夫，我把《史记菁华录》上的《项羽本纪》译完，最后一段译不出，我就对他说可以不用译。我告诉了他两句诗句，他大为得意，连忙召集群臣，大开宴会，席上把这两句诗念了出来，说是自己做的（“年年老我春光里，片片花飞是异乡”），大家一齐喝彩。我说：“陛下，你忘了，这两句诗是我告诉你的。”他恼羞成怒，就把我的手指头都斫去了。他的女儿因为她父亲太残忍，和我商量把他杀死而一同逃走。未央宫前有一条黑水河，河里荡着一只不系的舟，我们预备乘黑夜坐这舟到上海租界里去……\n我希望我是个乌龟，不痛快的时候把首尾手脚一齐缩进壳里，一切都不管账。\n你很可怜，因为你居然会爱我，其实我比蚂蚁还不如。让我忘记一切一切，只记得世上有一个你吧。我疼你，我爱你，我崇拜你。",
+                "target_text": "心烦得想死，可是不再见你一面而死，又有些不甘心。\n昨夜梦见汉高祖，他要我把《史记》译为英文，费了整天工夫，我把《史记菁华录》上的《项羽本纪》译完，最后一段译不出，我便对他说可以不用译。我告诉了他两句诗句，他大为得意，连忙召集群臣，大开宴会，席上把这两句诗念了出来，说是自己做的（“年年老我春光里，片片花飞是异乡”），大家一齐喝彩。我说：“陛下，你忘了，这两句诗是我告诉你的。”他恼羞成怒，便把我的手指头都斫去了。他的女儿因为她父亲太残忍，和我商量把他杀死而一同逃走。未央宫前有一条黑水河，河里荡着一只不系之舟，我们预备乘黑夜坐这舟到上海租界里去……\n我希望我是个乌龟，不痛快的时候把首尾手脚一齐缩进壳里，一切都不管账。\n你很可怜，因为你居然会爱我，其实我比蚂蚁还不如。让我忘记一切一切，只记得世上有一个你吧。我疼你，我爱你，我崇拜你。",
+                "source_segment_id": "seg_73e5858c7fb24941a2a885c8cde3c1bb"
+              },
+              {
+                "exemplar_id": "ex_b1a9779bfc13437484f2638948bf771b",
+                "id": "ex_b1a9779bfc13437484f2638948bf771b",
+                "score": 0.88751,
+                "lexical_score": 0.88751,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "实在",
+                  "我也",
+                  "讨厌",
+                  "还要",
+                  "寂寞"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第拾壹卷】爱至永恒",
+                "chapter": "第［213］封 蠢话",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。，可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "target_text": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。——可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "source_segment_id": "seg_260ef56e019e4b53b8bb1afe304f1fad"
+              },
+              {
+                "exemplar_id": "ex_aa156236d1874086b331e15245c1fcde",
+                "id": "ex_aa156236d1874086b331e15245c1fcde",
+                "score": 0.86921,
+                "lexical_score": 0.86921,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "实在",
+                  "看见",
+                  "大家",
+                  "回到",
+                  "家里",
+                  "寂寞"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第拾卷】命定爱你",
+                "chapter": "第［207］封 家事",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "在编辑室的火炉旁熏了这么半天，热得身上发痒。回到自己房间里，并不冷，可是有些发抖的样子。心里又气闷又寂寞，躺在床上淌了些泪，但不能哭个痛快。\n家里等着我寄钱去补充兄弟的学费，可是薪水又发不出，存款现在恐怕不好抽，只好让他们自己去设法了。郑天然叫我代买两部佛典，一调查价钱要十块左右，实在没法子买给他。自己要买书也没钱， War and Peace (15) 已经读完，此后的黄昏如何消磨又大成问题。写信又写不出新鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，实在是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多加上去的。我知道最后的希望，最后的安慰也消失了。\n人死了更无所谓幸不幸福，因为有感觉才能感到幸福或苦痛。如果死后而尚有感觉的话，那么死者抛舍了生者和生者失去了死者一定是同样不幸的。但人死后一切归于虚空，因此你如以他们得到永恒的宁静为幸福，这幸福显然他们自己是无法感觉到的。我并不是个生的讴歌者，但世上如尚有可恋的人或事物在，那么这生无论怎样痛苦也是可恋的。因此即使山海隔在我们中间，即使我们将绝无聚首的可能，但使我们一天活着，则希望总未断绝，我肯用地老天荒的忍耐期待着和你一秒钟的见面。\n你记不记得我“怜君玉骨如雪洁，奈此烟宵零露溥”两句诗？这正和你说的“我不知道她们静静地躺在泥里是如何沉味”是同样的意思。这种话当然只是一种空想，现代的科学观已使人消失了对于死的怖惧，但同时也夺去了人们的安慰。在从前一个人死时可以相信将来会和他的所爱者在天上重聚，因此死即是永生，抱着这样的思想，他可以含笑而死。但在现在，人对于死是一点希望都没有的，痛苦的一生的代价，只是一切的幻灭，死顶多只是一种免罪，天堂的幸福不过是一种妄想，而失去的人是永远失去了的。\n我第一次看见死是我的三岁的妹妹，其实不能说是看见，因为她死时是在半夜里，而且是那么突然的，大家以为她的病没有什么可怕的征象，乳母陪着她睡在隔房，母亲正陪着我们睡好了。忽然她异样地哭了起来，母亲过去看时，她手足发着痉挛，一会儿就死了。我们躲在被头里不敢做声，现在也记不起来那时的感觉是怎样的，后来她怎样穿着好抱下去放进棺材里直至抬了出去，我们都被禁止着不许看。",
+                "target_text": "在编辑室的火炉旁熏了这么半天，热得身上发痒。回到自己房间里，并不冷，可是有些发抖的样子。心里又气闷又寂寞，躺在床上淌了些泪，但不能哭个痛快。\n家里等着我寄钱去补充兄弟的学费，可是薪水又发不出，存款现在恐怕不好抽，只好让他们自己去设法了。郑天然叫我代买两部佛典，一调查价钱要十块左右，实在没法子买给他。自己要买书也没钱， War and Peace (15) 已经读完，此后的黄昏如何消磨又大成问题。写信又写不出新鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，简直是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多加上去的。我知道最后的希望，最后的安慰也消失了。\n人死了更无所谓幸不幸福，因为有感觉才能感到幸福或苦痛。如果死后而尚有感觉的话，那么死者抛舍了生者和生者失去了死者一定是同样不幸的。但人死后一切归于虚空，因此你如以他们得到永恒的宁静为幸福，这幸福显然他们自己是无法感觉到的。我并不是个生的讴歌者，但世上如尚有可恋的人或事物在，那么这生无论怎样痛苦也是可恋的。因此即使山海隔在我们中间，即使我们将绝无聚首的可能，但使我们一天活着，则希望总未断绝，我肯用地老天荒的忍耐期待着和你一秒钟的见面。\n你记不记得我“怜君玉骨如雪洁，奈此烟宵零露溥”两句诗？这正和你说的“我不知道她们静静地躺在泥里是如何沉味”是同样的意思。这种话当然只是一种空想，现代的科学观已使人消失了对于死的怖惧，但同时也夺去了人们的安慰。在从前一个人死时可以相信将来会和他的所爱者在天上重聚，因此死即是永生，抱着这样的思想，他可以含笑而死。但在现在，人对于死是一点希望都没有的，痛苦的一生的代价，只是一切的幻灭而已，死顶多只是一种免罪，天堂的幸福不过是一种妄想，而失去的人是永远失去了的。\n我第一次看见死是我的三岁的妹妹，其实不能说是看见，因为她死时是在半夜里，而且是那么突然的，大家以为她的病没有什么可怕的征象，乳母陪着她睡在隔房，母亲正陪着我们睡好了。忽然她异样地哭了起来，母亲过去看时，她手足发着痉挛，一会儿就死了。我们躲在被头里不敢做声，现在也记不起来那时的感觉是怎样的，后来她怎样穿着好抱下去放进棺材里直至抬了出去，我们都被禁止着不许看。",
+                "source_segment_id": "seg_19803e2d8bd74f69b5aad1793d943c6a"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 83.33,
+                "examples": []
+              }
+            ],
+            "scenes": [
+              "叙述"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "case_1991995fbd85476fb57c75fa16a44e55",
+      "case_index": 4,
+      "input_text": "你说过你希望将来，因此我希望你将来能到我坟墓上看我。",
+      "reference_text": "你说过你希望将来，因此我希望你将来能到我坟墓上看我。",
+      "source_locator": {
+        "work": "【第柒卷】知心交心",
+        "chapter": "第［132］封 诚意",
+        "page": "1",
+        "segment_id": "seg_4812085f33244501a9fc001408ee6d0f",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_a2e37bd55758484cacc2fe48762bc716",
+          "arm": "plain",
+          "text": "你说过你希望将来，因此我希望你将来能到我坟墓上看我。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 26,
+              "cjk_char_count": 24,
+              "sentence_count": 1,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 83.33,
+              "particle_per_1000": 41.67,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 26,
+              "cjk_char_count": 24,
+              "sentence_count": 1,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 83.33,
+              "particle_per_1000": 41.67,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_600e58d3f48e4c18aa06a38d4159f6c8",
+          "arm": "bare",
+          "text": "你说过你希望将来，因此我希望你将来能到我坟墓上看我。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 26,
+              "cjk_char_count": 24,
+              "sentence_count": 1,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 83.33,
+              "particle_per_1000": 41.67,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 26,
+              "cjk_char_count": 24,
+              "sentence_count": 1,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 83.33,
+              "particle_per_1000": 41.67,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_be3a3b9fb2fc4f879bc1468aec4fd511",
+          "arm": "generic",
+          "text": "你说过你希望将来，因此我希望你将来能到我坟墓上看我。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 26,
+              "cjk_char_count": 24,
+              "sentence_count": 1,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 83.33,
+              "particle_per_1000": 41.67,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 26,
+              "cjk_char_count": 24,
+              "sentence_count": 1,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 83.33,
+              "particle_per_1000": 41.67,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-generic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_34ff66db90414b0199374cd02460fe26",
+          "arm": "pack",
+          "text": "你说过你希望将来，因此我希望你将来能到我坟墓上看我。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 26,
+              "cjk_char_count": 24,
+              "sentence_count": 1,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 83.33,
+              "particle_per_1000": 41.67,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 26,
+              "cjk_char_count": 24,
+              "sentence_count": 1,
+              "mean_sentence_length": 24.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 83.33,
+              "particle_per_1000": 41.67,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 250.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_78be89f7aa0047b09db45798e2d1d8ff",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-002",
+            "R-ALIGN-003",
+            "R-ALIGN-004",
+            "R-ALIGN-001",
+            "R-SCENE-DIALOGUE"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_8cae7d1df6c240a2ae236bc2257e3857",
+            "ex_aa156236d1874086b331e15245c1fcde",
+            "ex_cf33815cbb9842fa8e773311029b5e4a",
+            "ex_ba7b39b4385242ceb3fc1be41a9c8cf8",
+            "ex_8eddc5d3492942a88feded5a257b4f03"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天便会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "modern_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天就会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 13,
+                "scene_match": true,
+                "score": 5.14
+              },
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“但是”→“然而”",
+                "trigger_scene": "叙述",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“但是”按目标语料习惯重组为“然而”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“但是”；常见场景：叙述。",
+                "positive_example": "，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "modern_example": "，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 9,
+                "scene_match": true,
+                "score": 4.94
+              },
+              {
+                "rule_code": "R-ALIGN-004",
+                "name": "表达转换：“倒”→“却”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“倒”按目标语料习惯重组为“却”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“倒”；常见场景：动作。",
+                "positive_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。然而我看嘉宝的戏，却常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "modern_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。但是我看嘉宝的戏，倒常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 7,
+                "scene_match": true,
+                "score": 4.54
+              },
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "景物",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：景物。",
+                "positive_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正",
+                "modern_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 20,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-SCENE-DIALOGUE",
+                "name": "对话人称与话轮处理",
+                "trigger_scene": "对话",
+                "action": "保留说话人、听话人、话轮顺序和信息内容；按语料中的对话标记、称谓和语气词重组句子，不得把对话改成作者概述，也不得新增笑点或立场。",
+                "input_features": "包含引号、问答、命令、感叹或说话动词的段落。",
+                "positive_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。——可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "modern_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。，可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "source": "【第拾壹卷】爱至永恒 第［213］封 蠢话 p.1",
+                "confidence": 0.56,
+                "support_count": 15,
+                "scene_match": false,
+                "score": 2.72
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_8cae7d1df6c240a2ae236bc2257e3857",
+                "id": "ex_8cae7d1df6c240a2ae236bc2257e3857",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "你说",
+                  "希望",
+                  "因此",
+                  "我希",
+                  "望你",
+                  "坟墓"
+                ],
+                "scene_overlap": [
+                  "动作",
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第玖卷】红颜知己",
+                "chapter": "第［177］封 梦你",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "星期日，今天我比平日早起半点钟，开开窗，先让外面的冷风洗我那留着泪痕的脸，默默地回味着甜蜜而感伤的梦境，感觉到真正的幸福。\n因为昨夜我曾梦着你，梦得那么清楚而分明，虽然仍不免很有些傻气。我是到杭州来了，他们（我不知道他们是谁，但总之是他们）为着欢迎我，特为我开映卓别林的影片，你同着张荃也来了。我很想坐在你的身旁，但是座位都已占据满了，然后他们把我葬在坟墓里，连着坟墓把我扛到你的跟前。我可以隔着坟墓和你说话，但是看不见你，眼前只是一片黑，鼻子里充满了土气息泥滋味，以及自己尸体腐烂的臭味。“我要闷死了！”我痛苦地嚷着，但终于被我挣扎着从坟墓中伸出头来，虽然身体仍然被重压着动弹不得。这是一个颇有象征意味的开头。\n后来我们并肩漫步着，我知道这个下午我要离你而去了，心头充满惜别的情调，但我知道这是个宝贵而幸福的瞬间，和你走在一起，更没有别人在旁边，我们好像说了许多话，又好像一句话也不说。我侧过头来凝望你的脸孔，这是第一回我在梦里看得你那样仔细，你并不发胖，但显然不像从前那样荏弱相，肌肤也似乎结实得多了。你的脸是那么明净那么慈爱，像秋的晴空那样地，像春的白云那样地，一个可以羽翼我的母亲，看得我哭了，我眼中并没有泪，但觉得我的全身，全灵魂，都充溢着眼泪，我希望世界赶快在这一个瞬间毁灭，或是像太阳照着雪人一样让我全身的机构一下子碎为粉末，播散在太空中，每一粒粉末中都含有对你的眷恋。我真不知道盈溢在我胸中的，是幸福、欢乐、苦痛、惆怅、或是什么。这些真是我梦中的感觉，并不是此刻为要把信写得动人而随便胡诌起来的。这是三部曲中的第二部，是一首浪漫主义的抒情诗。\n后来你到厨房里弄饭菜去了，我因为一刻也不愿离开你，也跟着你去，你瞧我一弄都弄不来，但我尽力帮你的忙，我们一同炒肉丝饭，锅下的火很旺，火焰冲了起来，把我右手中指上烫起了泡，我说，“你看，我手指都烫坏了。”但我很骄傲很满足，你微笑着安慰我。跑出去吃饭，我弟弟们面前都是一碗满满的肉丝炒饭，我倒只有一碗白饭，我待要叽咕，你悄悄地对我说，“不要吵，你就吃白饭好了”，我也就很快活地吃白饭了。这一段梦略有写实主义的情调。醒来之后，像是一个蒙了祝福的灵魂，恐怕起身之后会把这梦忘记，因此不住地记忆着每一个琐细的枝节，就像怕考问而温书一样。渐渐记忆有些模糊起来，人也倦了起来，闭上眼睛，好像身子在云端里，要飘起来了的样子，但终于不曾飘了起来。\n我不要作你的哥哥，我愿意作你的弟弟。",
+                "target_text": "星期日，今天我比平日早起半点钟，开开窗，先让外面的冷风洗我那留着泪痕的脸，默默地回味着甜蜜而感伤的梦境，感觉到真正的幸福。\n因为昨夜我曾梦着你，梦得那么清楚而分明，虽然仍不免很有些傻气。我是到杭州来了，他们（我不知道他们是谁，但总之是他们）为着欢迎我，特为我开映卓别林的影片，你同着张荃也来了。我很想坐在你的身旁，但是座位都已占据满了，于是他们把我葬在坟墓里，连着坟墓把我扛到你的跟前。我可以隔着坟墓和你说话，但是看不见你，眼前只是一片黑，鼻子里充满了土气息泥滋味，以及自己尸体腐烂的臭味。“我要闷死了！”我痛苦地嚷着，但终于被我挣扎着从坟墓中伸出头来，虽然身体仍然被重压着动弹不得。这是一个颇有象征意味的开头。\n后来我们并肩漫步着，我知道这个下午我要离你而去了，心头充满惜别的情调，但我知道这是个宝贵而幸福的瞬间，和你走在一起，更没有别人在旁边，我们好像说了许多话，又好像一句话也不说。我侧过头来凝望你的脸孔，这是第一回我在梦里看得你那样仔细，你并不发胖，但显然不像从前那样荏弱相，肌肤也似乎结实得多了。你的脸是那么明净那么慈爱，像秋之晴空那样地，像春之白云那样地，一个可以羽翼我的母亲，看得我哭了，我眼中并没有泪，但觉得我的全身，全灵魂，都充溢着眼泪，我希望世界赶快在这一个瞬间毁灭，或是像太阳照着雪人一样让我全身的机构一下子碎为粉末，播散在太空中，每一粒粉末中都含有对你的眷恋。我真不知道盈溢在我胸中的，是幸福、欢乐、苦痛、惆怅、或是什么。这些真是我梦中的感觉，并不是此刻为要把信写得动人而随便胡诌起来的。这是三部曲中的第二部，是一首浪漫主义的抒情诗。\n后来你到厨房里弄饭菜去了，我因为一刻也不愿离开你，也跟着你去，你瞧我一弄都弄不来，但我尽力帮你的忙，我们一同炒肉丝饭，锅下的火很旺，火焰冲了起来，把我右手中指上烫起了泡，我说，“你看，我手指都烫坏了。”但我很骄傲很满足，你微笑着安慰我。跑出去吃饭，我弟弟们面前都是一碗满满的肉丝炒饭，我却只有一碗白饭，我待要叽咕，你悄悄地对我说，“不要吵，你就吃白饭好了”，我也就很快活地吃白饭了。这一段梦略有写实主义的情调。醒来之后，像是一个蒙了祝福的灵魂，恐怕起身之后会把这梦忘记，因此不住地记忆着每一个琐细的枝节，就像怕考问而温书一样。渐渐记忆有些模糊起来，人也倦了起来，闭上眼睛，好像身子在云端里，要飘起来了的样子，但终于不曾飘了起来。\n我不要作你的哥哥，我愿意作你的弟弟。",
+                "source_segment_id": "seg_2d671a5d1f5d4835bba580a69c3c33ca"
+              },
+              {
+                "exemplar_id": "ex_aa156236d1874086b331e15245c1fcde",
+                "id": "ex_aa156236d1874086b331e15245c1fcde",
+                "score": 0.87747,
+                "lexical_score": 0.87747,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "你说",
+                  "希望",
+                  "将来",
+                  "因此"
+                ],
+                "scene_overlap": [
+                  "动作",
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第拾卷】命定爱你",
+                "chapter": "第［207］封 家事",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "在编辑室的火炉旁熏了这么半天，热得身上发痒。回到自己房间里，并不冷，可是有些发抖的样子。心里又气闷又寂寞，躺在床上淌了些泪，但不能哭个痛快。\n家里等着我寄钱去补充兄弟的学费，可是薪水又发不出，存款现在恐怕不好抽，只好让他们自己去设法了。郑天然叫我代买两部佛典，一调查价钱要十块左右，实在没法子买给他。自己要买书也没钱， War and Peace (15) 已经读完，此后的黄昏如何消磨又大成问题。写信又写不出新鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，实在是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多加上去的。我知道最后的希望，最后的安慰也消失了。\n人死了更无所谓幸不幸福，因为有感觉才能感到幸福或苦痛。如果死后而尚有感觉的话，那么死者抛舍了生者和生者失去了死者一定是同样不幸的。但人死后一切归于虚空，因此你如以他们得到永恒的宁静为幸福，这幸福显然他们自己是无法感觉到的。我并不是个生的讴歌者，但世上如尚有可恋的人或事物在，那么这生无论怎样痛苦也是可恋的。因此即使山海隔在我们中间，即使我们将绝无聚首的可能，但使我们一天活着，则希望总未断绝，我肯用地老天荒的忍耐期待着和你一秒钟的见面。\n你记不记得我“怜君玉骨如雪洁，奈此烟宵零露溥”两句诗？这正和你说的“我不知道她们静静地躺在泥里是如何沉味”是同样的意思。这种话当然只是一种空想，现代的科学观已使人消失了对于死的怖惧，但同时也夺去了人们的安慰。在从前一个人死时可以相信将来会和他的所爱者在天上重聚，因此死即是永生，抱着这样的思想，他可以含笑而死。但在现在，人对于死是一点希望都没有的，痛苦的一生的代价，只是一切的幻灭，死顶多只是一种免罪，天堂的幸福不过是一种妄想，而失去的人是永远失去了的。\n我第一次看见死是我的三岁的妹妹，其实不能说是看见，因为她死时是在半夜里，而且是那么突然的，大家以为她的病没有什么可怕的征象，乳母陪着她睡在隔房，母亲正陪着我们睡好了。忽然她异样地哭了起来，母亲过去看时，她手足发着痉挛，一会儿就死了。我们躲在被头里不敢做声，现在也记不起来那时的感觉是怎样的，后来她怎样穿着好抱下去放进棺材里直至抬了出去，我们都被禁止着不许看。",
+                "target_text": "在编辑室的火炉旁熏了这么半天，热得身上发痒。回到自己房间里，并不冷，可是有些发抖的样子。心里又气闷又寂寞，躺在床上淌了些泪，但不能哭个痛快。\n家里等着我寄钱去补充兄弟的学费，可是薪水又发不出，存款现在恐怕不好抽，只好让他们自己去设法了。郑天然叫我代买两部佛典，一调查价钱要十块左右，实在没法子买给他。自己要买书也没钱， War and Peace (15) 已经读完，此后的黄昏如何消磨又大成问题。写信又写不出新鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，简直是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多加上去的。我知道最后的希望，最后的安慰也消失了。\n人死了更无所谓幸不幸福，因为有感觉才能感到幸福或苦痛。如果死后而尚有感觉的话，那么死者抛舍了生者和生者失去了死者一定是同样不幸的。但人死后一切归于虚空，因此你如以他们得到永恒的宁静为幸福，这幸福显然他们自己是无法感觉到的。我并不是个生的讴歌者，但世上如尚有可恋的人或事物在，那么这生无论怎样痛苦也是可恋的。因此即使山海隔在我们中间，即使我们将绝无聚首的可能，但使我们一天活着，则希望总未断绝，我肯用地老天荒的忍耐期待着和你一秒钟的见面。\n你记不记得我“怜君玉骨如雪洁，奈此烟宵零露溥”两句诗？这正和你说的“我不知道她们静静地躺在泥里是如何沉味”是同样的意思。这种话当然只是一种空想，现代的科学观已使人消失了对于死的怖惧，但同时也夺去了人们的安慰。在从前一个人死时可以相信将来会和他的所爱者在天上重聚，因此死即是永生，抱着这样的思想，他可以含笑而死。但在现在，人对于死是一点希望都没有的，痛苦的一生的代价，只是一切的幻灭而已，死顶多只是一种免罪，天堂的幸福不过是一种妄想，而失去的人是永远失去了的。\n我第一次看见死是我的三岁的妹妹，其实不能说是看见，因为她死时是在半夜里，而且是那么突然的，大家以为她的病没有什么可怕的征象，乳母陪着她睡在隔房，母亲正陪着我们睡好了。忽然她异样地哭了起来，母亲过去看时，她手足发着痉挛，一会儿就死了。我们躲在被头里不敢做声，现在也记不起来那时的感觉是怎样的，后来她怎样穿着好抱下去放进棺材里直至抬了出去，我们都被禁止着不许看。",
+                "source_segment_id": "seg_19803e2d8bd74f69b5aad1793d943c6a"
+              },
+              {
+                "exemplar_id": "ex_cf33815cbb9842fa8e773311029b5e4a",
+                "id": "ex_cf33815cbb9842fa8e773311029b5e4a",
+                "score": 0.8516,
+                "lexical_score": 0.8516,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "希望",
+                  "将来",
+                  "我希"
+                ],
+                "scene_overlap": [
+                  "动作",
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第贰卷】衷情难抑",
+                "chapter": "第［029］封 负气",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "本来是不该再写这信了，因为昨夜气了一夜，原谅我没有人可以告诉。\n话太多，实不知从何说起。只恨自己太不懂事，以后该明白一些，我是男人，你该得疑惧我的。一向太信任朋友两个字，以为既然是朋友，当然是由于彼此好感的结合，至于好感的到何程度，那当然不是勉强而来。但爱一个朋友，总不算是一件错的事，现在才知道要好是真不应该“太”的。我心里有无限的屈辱。\n愿你相信我一向是骗你，我没有待你好过，现在也不待你好，将来也不会待你好，这样也许你可以安心一点。交朋友无非是多事，因为交朋友就要好，而你是不愿别人跟你要好的。现在我很相信你不时提说的那一句话，男女间友谊不能维持永久。这责任不是我负，因为我一向信任你，不信任人的是你。我殊想不到待你太好会构成我自己的罪名。我心里有无限的屈辱。\n写不出了，主要的意思，仍没有说。愿你好，以后，我希望能使你安静一点。\n做人，是太难堪了。",
+                "target_text": "本来是不该再写这信了，因为昨夜气了一夜，原谅我没有人可以告诉。\n话太多，实不知从何说起。只恨自己太不懂事，以后该明白一些，我是男人，你该得疑惧我的。一向太信任朋友两个字，以为既然是朋友，当然是由于彼此好感的结合，至于好感的到何程度，那当然不是勉强而来。但爱一个朋友，总不算是一件错的事，现在才晓得要好是真不应该“太”的。我心里有无限的屈辱。\n愿你相信我一向是骗你，我没有待你好过，现在也不待你好，将来也不会待你好，这样也许你可以安心一点。交朋友无非是多事，因为交朋友就要好，而你是不愿别人跟你要好的。现在我很相信你不时提说的那一句话，男女间友谊不能维持永久。这责任不是我负，因为我一向信任你，不信任人的是你。我殊想不到待你太好会构成我自己的罪名。我心里有无限的屈辱。\n写不出了，主要的意思，仍没有说。愿你好，以后，我希望能使你安静一点。\n做人，是太难堪了。",
+                "source_segment_id": "seg_69066d363f564ca2bc8a4850b1a8d3a7"
+              },
+              {
+                "exemplar_id": "ex_ba7b39b4385242ceb3fc1be41a9c8cf8",
+                "id": "ex_ba7b39b4385242ceb3fc1be41a9c8cf8",
+                "score": 0.79804,
+                "lexical_score": 0.79804,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "你说",
+                  "将来",
+                  "因此",
+                  "你将"
+                ],
+                "scene_overlap": [
+                  "动作"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第贰卷】衷情难抑",
+                "chapter": "第［039］封 烦恼",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "心里烦得写不出话来，可是又非写不可。我直到此刻都在恼，因为你说了“实在我这人很不好，免得你将来不欢喜我的时候要恨我骂我”的话。如果你提到将来，当然我起誓给你听也是没用的，但你如以为我对于你的友谊的发生是由于一时盲目的好感的驱使，那么你从开始就得拒绝和我做朋友的；你如以为我们的友谊是基于深切的了解，那么你就得信任这段友谊。除非你将来变了样堕落了，那时我为着过去友谊的关系一定要恨你骂你，否则我将没有不欢喜你的理由。至于我们自己好不好是各个人眼光判断的不同。如果你以自己为很不好，也没有不许我以你为很好的理由。而且一个人不该太把自己看轻，如果你能使一个人倾心相爱，你总有特别使他钦佩的地方，不见得是因为他实在找不到朋友了才要找到你。以我自己说吧，我知道我是极无聊极不好的家伙，但是至少我相信即使我常爱说诳，心性轻浮，而且失去天真的心已沾上人世的污秽，但我对你的一片心总是可以向上帝交代，是真挚而纯洁的，因此当我赢得你的信赖时，我并不因为我不够和你攀朋友而觉得近乎僭越，我决不肯相信将来有一天你会翻脸不认我。如果我欢喜你，为什么我不能欢喜你呢？",
+                "target_text": "心里烦得写不出话来，可是又非写不可。我直到此刻都在恼，因为你说了“实在我这人很不好，免得你将来不欢喜我的时候要恨我骂我”的话。如果你提到将来，当然我起誓给你听也是没用的，但你如以为我对于你的友谊的发生是由于一时盲目的好感的驱使，那么你从开始就得拒绝和我做朋友的；你如以为我们的友谊是基于深切的了解，那么你就得信任这段友谊。除非你将来变了样堕落了，那时我为着过去友谊的关系一定要恨你骂你，否则我将没有不欢喜你的理由。至于我们自己好不好是各个人眼光判断的不同。如果你以自己为很不好，也没有不许我以你为很好的理由。而且一个人不该太把自己看轻，如果你能使一个人倾心相爱，你总有特别使他钦佩的地方，不见得是因为他实在找不到朋友了才要找到你。以我自己说吧，我知道我是极无聊极不好的家伙，然而至少我相信即使我常爱说诳，心性轻浮，而且失去天真的心已沾上人世的污秽，但我对你的一片心总是可以向上帝交代，是真挚而纯洁的，因此当我赢得你的信赖时，我并不因为我不够和你攀朋友而觉得近乎僭越，我决不肯相信将来有一天你会翻脸不认我。如果我欢喜你，为什么我不能欢喜你呢？",
+                "source_segment_id": "seg_7aba782fd6414561ab76f19442262fd2"
+              },
+              {
+                "exemplar_id": "ex_8eddc5d3492942a88feded5a257b4f03",
+                "id": "ex_8eddc5d3492942a88feded5a257b4f03",
+                "score": 0.77725,
+                "lexical_score": 0.77725,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "希望",
+                  "坟墓"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第拾肆卷】爱的牵挂",
+                "chapter": "第［298］封 交代",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我苦恼得很，有点像道斯妥益夫斯基小说中的主人公，你又是那样不中用，真叫人烦闷，什么秋后的小草，我完全不懂。\n唯一的希望，早点办个交代，钻到坟墓里去。",
+                "target_text": "我苦恼得很，有点像道斯妥益夫斯基小说中的主人公，你又是那样不中用，真叫人烦闷，什么秋后的小草，我完全不懂。\n唯一的希望，早点办个交代，钻到坟墓里去。",
+                "source_segment_id": "seg_8ee5244a6a28439ab665f3e386dc710a"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [],
+            "scenes": [
+              "动作",
+              "叙述"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "case_0d13ab99c16541c19ca0a75af35365e4",
+      "case_index": 5,
+      "input_text": "什么都欺负人，二三十家电影院连一张好片子都没有，日子怎么过去！啊啊。",
+      "reference_text": "什么都欺负人，二三十家电影院连一张好片子都没有，日子怎么过去！啊啊。",
+      "source_locator": {
+        "work": "【第柒卷】知心交心",
+        "chapter": "第［132］封 诚意",
+        "page": "1",
+        "segment_id": "seg_6bf6e5f39a4e47878ebda4f7e3319913",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_9e242f5e18ec459bb68bdb622b83d829",
+          "arm": "plain",
+          "text": "什么都欺负人，二三十家电影院连一张好片子都没有，日子怎么过去！啊啊。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 34,
+              "cjk_char_count": 30,
+              "sentence_count": 2,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 13.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 166.67,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 34,
+              "cjk_char_count": 30,
+              "sentence_count": 2,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 13.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 166.67,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 66.67,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-014",
+                  "trigger": "什",
+                  "expected_evidence": "甚",
+                  "source": "【第肆卷】刻骨相思 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 1,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 85.75,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_686808ecfc0c4ec086b1737ab3550f7a",
+          "arm": "bare",
+          "text": "甚么都欺负人，二三十家电影院连一张好片子都没有，日子怎么过去！啊啊。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 34,
+              "cjk_char_count": 30,
+              "sentence_count": 2,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 13.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 200.0,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 34,
+              "cjk_char_count": 30,
+              "sentence_count": 2,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 13.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 166.67,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.9655,
+              "recall": 0.9655,
+              "f1": 0.9655
+            },
+            "marker_cosine_to_reference": 0.9535,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 66.67,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "R-ALIGN-014",
+                  "trigger": "什",
+                  "evidence": "甚"
+                }
+              ],
+              "evidence_misses": [],
+              "hit_count": 1,
+              "miss_count": 0,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 83.69,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_569e4cbc989a4df6994c205c66b3e07f",
+          "arm": "generic",
+          "text": "甚么都欺负人，二三十家电影院连一张好片子都并无，日子如何过去！啊啊。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 34,
+              "cjk_char_count": 30,
+              "sentence_count": 2,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 13.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 266.67,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 34,
+              "cjk_char_count": 30,
+              "sentence_count": 2,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 13.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 166.67,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 0.7586,
+              "recall": 0.7586,
+              "f1": 0.7586
+            },
+            "marker_cosine_to_reference": 0.8771,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 66.67,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [
+                {
+                  "rule_code": "R-ALIGN-014",
+                  "trigger": "什",
+                  "evidence": "甚"
+                }
+              ],
+              "evidence_misses": [],
+              "hit_count": 1,
+              "miss_count": 0,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 77.0,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-generic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_8bfe53257d5248e386b46fa631054678",
+          "arm": "pack",
+          "text": "什么都欺负人，二三十家电影院连一张好片子都没有，日子怎么过去！啊啊。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 34,
+              "cjk_char_count": 30,
+              "sentence_count": 2,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 13.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 166.67,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 34,
+              "cjk_char_count": 30,
+              "sentence_count": 2,
+              "mean_sentence_length": 15.0,
+              "sentence_length_std": 13.0,
+              "punctuation_per_1000": 133.33,
+              "particle_per_1000": 166.67,
+              "modern_particle_per_1000": 66.67,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 200.0,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 66.67,
+                "examples": []
+              }
+            ],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [
+                {
+                  "rule_code": "R-ALIGN-014",
+                  "trigger": "什",
+                  "expected_evidence": "甚",
+                  "source": "【第肆卷】刻骨相思 1",
+                  "note": "词形证据未出现；可能是合理的同义/句法变化，需人工复核，不能直接判定规则误用。"
+                }
+              ],
+              "hit_count": 0,
+              "miss_count": 1,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 85.75,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_78be89f7aa0047b09db45798e2d1d8ff",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-001",
+            "R-ALIGN-003",
+            "R-ALIGN-002",
+            "R-SCENE-DIALOGUE",
+            "R-ALIGN-004"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_21f8b63d5a49458fbc3f6b28d74bb7ee",
+            "ex_3157825dd0764160bd6903767517423c",
+            "ex_f3a4f0ee0e034e189b896a4469b348c5",
+            "ex_8053952a43b1406cadb01551e9adf4ce",
+            "ex_e4072d540e7140ce991b76eaceb47fc3"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "景物",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：景物。",
+                "positive_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正",
+                "modern_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 20,
+                "scene_match": true,
+                "score": 5.14
+              },
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“但是”→“然而”",
+                "trigger_scene": "叙述",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“但是”按目标语料习惯重组为“然而”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“但是”；常见场景：叙述。",
+                "positive_example": "，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "modern_example": "，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 9,
+                "scene_match": true,
+                "score": 4.94
+              },
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天便会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "modern_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天就会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 13,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-SCENE-DIALOGUE",
+                "name": "对话人称与话轮处理",
+                "trigger_scene": "对话",
+                "action": "保留说话人、听话人、话轮顺序和信息内容；按语料中的对话标记、称谓和语气词重组句子，不得把对话改成作者概述，也不得新增笑点或立场。",
+                "input_features": "包含引号、问答、命令、感叹或说话动词的段落。",
+                "positive_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。——可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "modern_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。，可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "source": "【第拾壹卷】爱至永恒 第［213］封 蠢话 p.1",
+                "confidence": 0.56,
+                "support_count": 15,
+                "scene_match": false,
+                "score": 2.72
+              },
+              {
+                "rule_code": "R-ALIGN-004",
+                "name": "表达转换：“倒”→“却”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“倒”按目标语料习惯重组为“却”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“倒”；常见场景：动作。",
+                "positive_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。然而我看嘉宝的戏，却常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "modern_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。但是我看嘉宝的戏，倒常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 7,
+                "scene_match": false,
+                "score": 2.64
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_21f8b63d5a49458fbc3f6b28d74bb7ee",
+                "id": "ex_21f8b63d5a49458fbc3f6b28d74bb7ee",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "电影",
+                  "一张",
+                  "片子",
+                  "没有",
+                  "怎么"
+                ],
+                "scene_overlap": [
+                  "叙述",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第陆卷】切磋诗词",
+                "chapter": "第［114］封 电影",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "我觉得，“小姐”比“女士”不肉麻得多，你以为如何？\n“她”字完全是多事；“他对她说”固然明白，“她对她说”岂不仍旧弄不清楚，还要分写作“枕 ”和“ ”？\n今晚没事做，因此写信，虽然并不高兴写。\n从前星期日也可以整天住在家里，近来老想“到上海去”（在我们这里是这样说的），太费时间，从提篮桥到抛球场一段电车总得一二十分钟，等车子的时间不算，到法租界去得四十分钟，没有特别的事总不大上算。我最常到的两条路是四马路和北四川路，四马路自然是因为书店的缘故，其实那是最最俗气的一条马路。静安寺路霞飞路 (1) 是上海最好的两条路了，但我不能常去，北四川路颇有名士风趣，夹在广东人和日本人的中间，有一种说不出的吊儿郎当。南京路是《东方杂志》，四马路是小报，霞飞路是画报，北四川路是《论语》、《人间世》。\n昨天一下火车就去看电影，华雷斯皮莱的《自由万岁》，这是张难得的片子，我勉强使眼泪不流下来。虽然以个人的好恶而论，对于这位莽汉型的主角，我并无特殊的好感，如有人所批评的，华雷斯皮莱只能浮面地抓住观众的情感，但不够深刻。这位丑男子的地位评价，总该在George Arliso, Charles Laughton, Paul Muni, Edward E, Robinson (2) 诸人之下，比小白脸们那自然要高得多了。出来不知天下雨，而且很大，索性到对过金城里去买五角钱票看《新女性》，第八个失望，片子长得异乎寻常，说明书弄了一大篇，我想导演者还算聪明，否则按着中国影片的拖拖沓沓的老毛病推想起来，这么纷繁的头绪准得演上一整天才演得完，但是看下去是多么无精打采啊！同样的题材，《三个摩登女性》确不愧是成功的优秀作，女人除了教训意味太浓之外，也不失为流丽干净。\n《新女性》我不知怎么说好，主角阮玲玉 (3) 饰妓女等之类是成功的，扮女作家真太不像了，表演老是那个“型”，如果原谅她扮这角色的身份不配的话，那么至少得说她一句毫无进步，看她从前的作品要比现在的作品满意得多。人和蝴蝶一样，也越变越难看了。立起身走出的时候，已过七点钟，已经映过整一点钟，照本事的情节看起来，似乎还不过三分的一的样子，叫人打哈欠的东西，谁能耐心这么久坐下去，尽管它的意识十分正确。因此想到《香雪海》的导演手法确值得称赞，虽然是那么庸劣的故事，倒是像美丽的小品文一样抒写出来，简单的情节，不多的人物，灵秀的表演，在去年度可算是最成功的一张了。",
+                "target_text": "我觉得，“小姐”比“女士”不肉麻得多，你以为如何？\n“她”字完全是多事；“他对她说”固然明白，“她对她说”岂不仍旧弄不清楚，还要分写作“枕 ”和“ ”？\n今晚没事做，因此写信，虽然并不高兴写。\n从前星期日也可以整天住在家里，近来老想“到上海去”（在我们这里是这样说的），太费时间，从提篮桥到抛球场一段电车总得一二十分钟，等车子的时间不算，到法租界去得四十分钟，没有特别的事总不大上算。我最常到的两条路是四马路和北四川路，四马路自然是因为书店的缘故，其实那是最最俗气的一条马路。静安寺路霞飞路 (1) 是上海最好的两条路了，但我不能常去，北四川路颇有名士风趣，夹在广东人和日本人之中间，有一种说不出的吊儿郎当。南京路是《东方杂志》，四马路是小报，霞飞路是画报，北四川路是《论语》、《人间世》。\n昨天一下火车便去看电影，华雷斯皮莱的《自由万岁》，这是张难得的片子，我勉强使眼泪不流下来。虽然以个人的好恶而论，对于这位莽汉型的主角，我并无特殊的好感，如有人所批评的，华雷斯皮莱只能浮面地抓住观众的情感，但不够深刻。这位丑男子的地位评价，总该在George Arliso, Charles Laughton, Paul Muni, Edward E, Robinson (2) 诸人之下，比小白脸们那自然要高得多了。出来不知天下雨，而且很大，索性到对过金城里去买五角钱票看《新女性》，第八个失望，片子长得异乎寻常，说明书弄了一大篇，我想导演者还算聪明，否则按着中国影片的拖拖沓沓的老毛病推想起来，这么纷繁的头绪准得演上一整天才演得完，然而看下去是多么无精打采啊！同样的题材，《三个摩登女性》确不愧是成功的优秀作，女人除了教训意味太浓之外，也不失为流丽干净。\n《新女性》我不知怎么说好，主角阮玲玉 (3) 饰妓女等之类是成功的，扮女作家真太不像了，表演老是那个“型”，如果原谅她扮这角色的身份不配的话，那么至少得说她一句毫无进步，看她从前的作品要比现在的作品满意得多。人和蝴蝶一样，也越变越难看了。立起身走出的时候，已过七点钟，已经映过整一点钟，照本事的情节看起来，似乎还不过三分之一的样子，叫人打哈欠的东西，谁能耐心这么久坐下去，尽管它的意识十分正确。因此想到《香雪海》的导演手法确值得称赞，虽然是那么庸劣的故事，却是像美丽的小品文一样抒写出来，简单的情节，不多的人物，灵秀的表演，在去年度可算是最成功的一张了。",
+                "source_segment_id": "seg_9de6bd91c8924c9c985ed1b5f9580af9"
+              },
+              {
+                "exemplar_id": "ex_3157825dd0764160bd6903767517423c",
+                "id": "ex_3157825dd0764160bd6903767517423c",
+                "score": 0.90999,
+                "lexical_score": 0.90999,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "什么",
+                  "电影",
+                  "一张",
+                  "片子",
+                  "都没",
+                  "没有"
+                ],
+                "scene_overlap": [
+                  "叙述",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第肆卷】刻骨相思",
+                "chapter": "第［089］封 答问",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "今天曾到什么地方走过？\n四点半因为寄一封信出门去，茫然地坐Bus到外白渡桥下来，抄到北四川路邮政局前，摊头上买了一本《良友》（不好，印刷也大退步），旋即回来，总之，做人无趣。\n刚才吃过夜饭吧？\n是的，今夜饭菜有鸡，虾，咸肉等，虾是二阿姨从常州带来的，伯群先生也在座，看样子他们的婚期就在最近，青春过了的人，对于这种事，除了觉得必要这一个思想外，不会感到怎样的兴奋吧。总之，人生不过尔尔。\n请问，足下对于婚姻的意见。\n这是个无聊的发问。我只觉得看着孩子们装新郎新妇玩是怪有趣的，变成真事就没趣。总之，浮生若梦。\n感慨很多吧？\n没有什么感慨。有一个朋友因放学需钱，要向我告借五块，有趣得很，端整的钢笔字写了满一页，开首是寒暄，然后说我心性倾向悲观，应当怎样求解脱，念佛修行……\n是不是开玩笑的写法？\n不，完全是一本正经的，他是个古怪的佛教徒。然后借钱。钱我借不出，五块钱是还有，预备留在身边。去年他也向我借过五块，那时正是闹裁员欠薪，我一块都没有，好容易设法寄了他，不但不还，收到后回信都不给。在现在懒得一切的心情里，像煞有介事的写复信去给他声明苦衷兼讨论大乘教义的事，也只能作。一切有为法，如露亦如电。\n今天晚上预备如何消磨？\n可怜，本想一头钻到被里翻旧的外国杂志看，可是心里觉得怪无可如何的，想写信给澄哥儿 (19) 。\n他今天没信来吗？见了相依为命的母亲的面，该是怎样的悲喜交集吧。\n今天望了一天信，只要知道他平安快乐就好了。做人有什么办法，不要见的人天天混在一起，心里欢喜的人一定要盼呀盼呀才盼到一天半天或者几十分钟的见面。\n得了，你有那么好的一个朋友，岂不应该心满意足了吗？这世上，寂寞的人，心灵饥饿的人，是多到无可胜计哪，比的他们，你算是特别幸福的了。\n（受了恭维，很快活）所以，我总不承认我是pessimist (20) 。\n你现在希望什么？\n容我思索一下。，希望生活有些满意的变化，这是uncertain (21) 的。最远一个希望是死，永久的安息。比如拍电影，这是远景，把镜头尽量推近，一个可能的希望是不久能再看见我的朋友（你知道我说的是谁）；再推近，一个半身景，这希望是快些放阴历年假；再近，一个面部的特写，是希望最近的一个星期日。\n近来看过电影没有？\n正式看过的只一张《国际大秘密》，片子不坏，人材不差！但趣味不浓厚，是美国式的俄国革命影片，其中的列宁扮得很像。中央电检会通过准映，但今天报纸上又载重新禁映了，不知什么理由。其实是非常灰色的一张。\n领教领教，现在预备写信了吧？\n不，算了。今晚一定早点睡。\n那么再说，愿你今夜有个好梦。\n看见宋吗？我想我不会有那样福气。",
+                "target_text": "今天曾到什么地方走过？\n四点半因为寄一封信出门去，茫然地坐Bus到外白渡桥下来，抄到北四川路邮政局前，摊头上买了一本《良友》（不好，印刷也大退步），旋即回来，总之，做人无趣。\n刚才吃过夜饭吧？\n是的，今夜饭菜有鸡，虾，咸肉等，虾是二阿姨从常州带来的，伯群先生也在座，看样子他们的婚期就在最近，青春过了的人，对于这种事，除了觉得必要这一个思想外，不会感到怎样的兴奋吧。总之，人生不过尔尔。\n请问，足下对于婚姻的意见。\n这是个无聊的发问。我只觉得看着孩子们装新郎新妇玩是怪有趣的，变成真事就没趣。总之，浮生若梦。\n感慨很多吧？\n没有什么感慨。有一个朋友因放学需钱，要向我告借五块，有趣得很，端整的钢笔字写了满一页，开首是寒暄，于是说我心性倾向悲观，应当怎样求解脱，念佛修行……\n是不是开玩笑的写法？\n不，完全是一本正经的，他是个古怪的佛教徒。于是借钱。钱我借不出，五块钱是还有，预备留在身边。去年他也向我借过五块，那时正是闹裁员欠薪，我一块都没有，好容易设法寄了他，不但不还，收到后回信都不给。在现在懒得一切的心情里，像煞有介事的写复信去给他声明苦衷兼讨论大乘教义的事，也只能作罢了。一切有为法，如露亦如电。\n今天晚上预备如何消磨？\n可怜也，本想一头钻到被里翻旧的外国杂志看，可是心里觉得怪无可如何的，想写信给澄哥儿 (19) 。\n他今天没信来吗？见了相依为命的母亲的面，该是怎样的悲喜交集吧。\n今天望了一天信，只要知道他平安快乐就好了。做人有什么办法，不要见的人天天混在一起，心里欢喜的人一定要盼呀盼呀才盼到一天半天或者几十分钟的见面。\n得了，你有那么好的一个朋友，岂不应该心满意足了吗？这世上，寂寞的人，心灵饥饿的人，是多到无可胜计哪，比之他们，你算是特别幸福的了。\n（受了恭维，很快活）所以，我总不承认我是pessimist (20) 。\n你现在希望什么？\n容我思索一下。——希望生活有些满意的变化，这是uncertain (21) 的。最远一个希望是死，永久的安息。比如拍电影，这是远景，把镜头尽量推近，一个可能的希望是不久能再看见我的朋友（你知道我说的是谁）；再推近，一个半身景，这希望是快些放阴历年假；再近，一个面部的特写，是希望最近的一个星期日。\n近来看过电影没有？\n正式看过的只一张《国际大秘密》，片子不坏，人材不差！但趣味不浓厚，是美国式的俄国革命影片，其中的列宁扮得很像。中央电检会通过准映，但今天报纸上又载重新禁映了，不知什么理由。其实是非常灰色的一张。\n领教领教，现在预备写信了吧？\n不，算了。今晚一定早点睡。\n那么再说，愿你今夜有个好梦。\n看见宋吗？我想我不会有那样福气。",
+                "source_segment_id": "seg_dd3446ec99e74b79a6d132b11c52bc82"
+              },
+              {
+                "exemplar_id": "ex_f3a4f0ee0e034e189b896a4469b348c5",
+                "id": "ex_f3a4f0ee0e034e189b896a4469b348c5",
+                "score": 0.87892,
+                "lexical_score": 0.87892,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "什么",
+                  "欺负",
+                  "电影"
+                ],
+                "scene_overlap": [
+                  "叙述",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第伍卷】畅聊人生",
+                "chapter": "第［111］封 写意",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "在家里过了三夜，倒并不如想像的那样无聊，全然忘了一切，无所为地高兴起来，家里的婚事只是小热闹一下，一切像儿戏般玩着，那位弟妇我不知叫她什么好，终于叫她做嫂嫂，比你大得多，不是孩子样儿。大表姐的第六个孩子，最小的甥女，和我很要好，陪着她玩。她的四哥在兄弟姐妹间乡气最重，是个戆大 (29) ，人很忠厚，但不惹人欢喜，被妹妹欺负得哭起来，我过意不去，领他到乡野里走，他很快活，虽然似乎很笨，对于大自然倒很敏感，看见骑在牛背上的牧童，很是羡慕，说脱下长衫去做看牛童子，一定很写意 (30) 。徘徊旧游地，那些静寂如梦的old spot (31) ，对于灵魂是一种苏醒。我曾指点给孩子们我从前读书的小学，我对我的各个母校都眷眷不忘。我的中学时期是最枯燥颓唐的一段。\n昨夜回到自己房间里，才看见你一日所写的信，于六日到上海。我气量（应作器量）确不大，平日勉力自扩，然有时无可如何，心里过于气闷的时，一遇可乘的机，就要借此泄泄郁恨，别人也许会认真，但你好得很，从不跟我闹气，因此我对你什么话都不怕说出来，否则真会很羞的。\n到家里我可以不想你，但一回到上海，就满心里都是你，想你有时要想得哭，但不想更无聊。\n我不想望什么，但愿一生有得好东西吃，他无所也不敢希冀，如祈福，我愿我有一个美满的来生，更愿来生仍能遇见今生的朋友以及永别的爱者们。\n今天去看盼了好久的银幕上的《块肉余生》 (32) ，迭更斯的作品，即使还不能达到艺术的最高峰，总是非常富有感情的文字，我读他的小说总不能不流泪，电影上也有好几块能使软心的人呜咽、硬心的人心软的地方，但一般而论，迭更斯的作品结构都失的散漫，因此改编为电影，很不易讨好，全剧精彩的地方，都只在各片段。但制片者的努力是很可佩的，那么一本大书，那样复杂而多方面的故事，竟能这样有条不紊简洁而无遗漏地演了出来。这片是All Star Cast (33) ，内中人才很不少，但真做得好的，却似乎只扮演大卫童年的一角，那个孩子应该是不让贾克古柏的。\n在广东店里悄悄地吃了一碗叉烧蛋炒饭，就乘雨回家。今天虽是星期一，又天雨，而戏院仍满满的。",
+                "target_text": "在家里过了三夜，倒并不如想像的那样无聊，全然忘了一切，无所为地高兴起来，家里的婚事只是小热闹一下，一切像儿戏般玩着，那位弟妇我不知叫她什么好，终于叫她做嫂嫂，比你大得多，不是孩子样儿。大表姐的第六个孩子，最小的甥女，和我很要好，陪着她玩。她的四哥在兄弟姐妹间乡气最重，是个戆大 (29) ，人很忠厚，但不惹人欢喜，被妹妹欺负得哭起来，我过意不去，领他到乡野里走，他很快活，虽然似乎很笨，对于大自然却很敏感，看见骑在牛背上的牧童，很是羡慕，说脱下长衫去做看牛童子，一定很写意 (30) 。徘徊旧游地，那些静寂如梦的old spot (31) ，对于灵魂是一种苏醒。我曾指点给孩子们我从前读书的小学，我对我的各个母校都眷眷不忘。我的中学时期是最枯燥颓唐的一段。\n昨夜回到自己房间里，才看见你一日所写的信，于六日到上海。我气量（应作器量）确不大，平日勉力自扩，然有时无可如何，心里过于气闷之时，一遇可乘之机，便要借此泄泄郁恨，别人也许会认真，但你好得很，从不跟我闹气，因此我对你什么话都不怕说出来，否则真会很羞的。\n到家里我可以不想你，但一回到上海，便满心里都是你，想你有时要想得哭，但不想更无聊。\n我不想望什么，但愿一生有得好东西吃，他无所也不敢希冀，如祈福，我愿我有一个美满的来生，更愿来生仍能遇见今生的朋友以及永别的爱者们。\n今天去看盼了好久的银幕上的《块肉余生》 (32) ，迭更斯的作品，即使还不能达到艺术的最高峰，总是非常富有感情的文字，我读他的小说总不能不流泪，电影上也有好几块能使软心的人呜咽、硬心的人心软的地方，但一般而论，迭更斯的作品结构都失之散漫，因此改编为电影，很不易讨好，全剧精彩的地方，都只在各片段。但制片者的努力是很可佩的，那么一本大书，那样复杂而多方面的故事，竟能如此有条不紊简洁而无遗漏地演了出来。这片是All Star Cast (33) ，内中人才很不少，但真做得好的，却似乎只扮演大卫童年的一角，那个孩子应该是不让贾克古柏的。\n在广东店里悄悄地吃了一碗叉烧蛋炒饭，便乘雨回家。今天虽是星期一，又天雨，而戏院仍满满的。",
+                "source_segment_id": "seg_14fec21e0db74ee681f5468688b666ef"
+              },
+              {
+                "exemplar_id": "ex_8053952a43b1406cadb01551e9adf4ce",
+                "id": "ex_8053952a43b1406cadb01551e9adf4ce",
+                "score": 0.85093,
+                "lexical_score": 0.85093,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "什么",
+                  "二三",
+                  "电影",
+                  "片子"
+                ],
+                "scene_overlap": [
+                  "叙述",
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第贰卷】衷情难抑",
+                "chapter": "第［035］封 看剧",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "恕我又发过一次小脾气，你不怪我？\n今天热了起来，要穿单衣了。\n告诉你昨天我看过什么电影。吃过中饭，一点半了，到北京剧院看丽琳哈蕙的《龙翔凤舞》，英文名 Congress Dance ，取背景于拿破仑被囚于Elba (32) 岛之后，奥国权雄Matternich所操纵的维也纳会议，述俄皇与维也纳民间女子的一段缱绻。是一本清快的音乐喜剧，带着opera (33) 的形式，虽然不过是love story (34) ，又有一点政治的意味，倒处理得似童话一样美丽，充满令人愉快的诗趣，和一般好莱坞的影片不同。丽琳在这里美极了，俄皇派马车接她，一路上穿过市街，穿过郊野，在车子里小鸟一样唱歌，路上的人都向她欢呼，真是一个美丽的梦。酒肆中的恋情，府邸中的神奇，宫庭中的舞会（亲王贵族们在会议室里，听着乐声，椅子整整齐齐地摇摆起来，终于溜了出去），以及一切人物性格的歌剧化，都有类于阿丽思的奇境。然后海面起了波浪，拿破仑的黑影在朦胧中出现，一切烟消云散，小女郎立在门边呆望。\n接着又到新光瞧《阿丽思漫游奇境记》，毕竟因为太不自然的缘故，还不及在书上念着有趣。在我前面坐着四个女孩子，顶大的也只十二三岁，北方的言语，英文说得很好，看着预告的片子，说 Song of Songs 我看过，有意思ㄐ一·ㄌ (35) ！又说中国片子讲love的不多，《姐妹花》也不讲love。节目上有Hollywood Parade (36) 的短片，说那是什么哪，大概是一个一个明星出来一下吧。故事中的什么White Queen，Red Queen (37) ，也熟悉得厉害，Uncle William (38) 是什么人呀？我奇怪她们懂得这么多。\n愿你快乐！不恼我！",
+                "target_text": "恕我又发过一次小脾气，你不怪我？\n今天热了起来，要穿单衣了。\n告诉你昨天我看过什么电影。吃过中饭，一点半了，到北京剧院看丽琳哈蕙的《龙翔凤舞》，英文名 Congress Dance ，取背景于拿破仑被囚于Elba (32) 岛之后，奥国权雄Matternich所操纵的维也纳会议，述俄皇与维也纳民间女子的一段缱绻。是一本清快的音乐喜剧，带着opera (33) 的形式，虽然不过是love story (34) ，又有一点政治的意味，却处理得似童话一样美丽，充满令人愉快的诗趣，和一般好莱坞的影片不同。丽琳在这里美极了，俄皇派马车接她，一路上穿过市街，穿过郊野，在车子里小鸟一样唱歌，路上的人都向她欢呼，真是一个美丽的梦。酒肆中的恋情，府邸中的神奇，宫庭中的舞会（亲王贵族们在会议室里，听着乐声，椅子整整齐齐地摇摆起来，终于溜了出去），以及一切人物性格之歌剧化，都有类于阿丽思的奇境。于是海面起了波浪，拿破仑的黑影在朦胧中出现，一切烟消云散，小女郎立在门边呆望。\n接着又到新光瞧《阿丽思漫游奇境记》，毕竟因为太不自然的缘故，还不及在书上念着有趣。在我前面坐着四个女孩子，顶大的也只十二三岁，北方的言语，英文说得很好，看着预告的片子，说 Song of Songs 我看过，有意思ㄐ一·ㄌ (35) ！又说中国片子讲love的不多，《姐妹花》也不讲love。节目上有Hollywood Parade (36) 的短片，说那是什么哪，大概是一个一个明星出来一下吧。故事中的什么White Queen，Red Queen (37) ，也熟悉得厉害，Uncle William (38) 是什么人呀？我奇怪她们懂得这么多。\n愿你快乐！不恼我！",
+                "source_segment_id": "seg_800f49e22b9848b08b21da6c2b3b8564"
+              },
+              {
+                "exemplar_id": "ex_e4072d540e7140ce991b76eaceb47fc3",
+                "id": "ex_e4072d540e7140ce991b76eaceb47fc3",
+                "score": 0.76622,
+                "lexical_score": 0.76622,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "什么",
+                  "电影",
+                  "没有",
+                  "日子",
+                  "过去"
+                ],
+                "scene_overlap": [
+                  "景物"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第贰卷】衷情难抑",
+                "chapter": "第［034］封 星期",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "这星期过得特别快，因为中间夹着一个五一劳动节。其实星期制很坏。星期日玩了一天之后，星期一当然不会有什么心向工作，星期二星期三是一星期中最苦闷的两天，一到这两天，我总归想自杀，活不下去；星期四比较安定一些，工作成绩也要好些，一过了星期四，人又变成乐天了，可是一个星期已过去大半，满心想玩了；星期五放了工，再也安身不住，不去看电影，也得向四马路 (31) 溜达一趟书坊，再带些东西回来吃，或许就在电车里吃，路上吃；星期六实在不能做工，人是异样不安定，夜里总得两点钟才睡去；可是星期日，好像六天做苦工的代价就是这一天似的，倒是最惨没有的日子。星期日看的电影，总比非星期日看的没兴致得多，一切都是空虚，路一定走了许多，生命完全变得不实在，模糊得很，也乏味得很；这样过去之后，到星期一灵魂就像是一片白雾；星期二它醒了转来，发现仍旧在囚笼里，就又要苦闷了。",
+                "target_text": "这星期过得特别快，因为中间夹着一个五一劳动节。其实星期制很坏。星期日玩了一天之后，星期一当然不会有甚么心向工作，星期二星期三是一星期中最苦闷的两天，一到这两天，我总归想自杀，活不下去；星期四比较安定一些，工作成绩也要好些，一过了星期四，人又变成乐天了，可是一个星期已过去大半，满心想玩了；星期五放了工，再也安身不住，不去看电影，也得向四马路 (31) 溜达一趟书坊，再带些东西回来吃，或许就在电车里吃，路上吃；星期六简直不能做工，人是异样不安定，夜里总得两点钟才睡去；可是星期日，好像六天做苦工的代价就是这一天似的，却是最惨没有的日子。星期日看的电影，总比非星期日看的没兴致得多，一切都是空虚，路一定走了许多，生命完全变得不实在，模糊得很，也乏味得很；这样过去之后，到星期一灵魂就像是一片白雾；星期二它醒了转来，发现仍旧在囚笼里，便又要苦闷了。",
+                "source_segment_id": "seg_4257d35c3c044db68e46ca03c344bfe5"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [
+              {
+                "code": "modern_particle_density_high",
+                "message": "现代虚词密度偏高，可能残留普通中文/翻译腔。",
+                "count": 66.67,
+                "examples": []
+              }
+            ],
+            "scenes": [
+              "景物",
+              "叙述"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    },
+    {
+      "case_id": "case_454a4b168c6f4b81a74748a3aae52b3c",
+      "case_index": 6,
+      "input_text": "永远爱你，尽管你那样不好。",
+      "reference_text": "永远爱你，尽管你那样不好。",
+      "source_locator": {
+        "work": "【第柒卷】知心交心",
+        "chapter": "第［132］封 诚意",
+        "page": "1",
+        "segment_id": "seg_e71517d1aa5d4eecb3a1dfcd834f0827",
+        "chunk_index": 0
+      },
+      "outputs": [
+        {
+          "output_id": "out_857cc2debca147aea642939f09c142a0",
+          "arm": "plain",
+          "text": "永远爱你，尽管你那样不好。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 13,
+              "cjk_char_count": 11,
+              "sentence_count": 1,
+              "mean_sentence_length": 11.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 181.82,
+              "particle_per_1000": 90.91,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 181.82,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 13,
+              "cjk_char_count": 11,
+              "sentence_count": 1,
+              "mean_sentence_length": 11.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 181.82,
+              "particle_per_1000": 90.91,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 181.82,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "local-rule-normalizer-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "local_rule_normalizer_for_evaluation",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_3470fb43fa674a4d8279437a2249aac2",
+          "arm": "bare",
+          "text": "永远爱你，尽管你那样不好。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 13,
+              "cjk_char_count": 11,
+              "sentence_count": 1,
+              "mean_sentence_length": 11.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 181.82,
+              "particle_per_1000": 90.91,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 181.82,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 13,
+              "cjk_char_count": 11,
+              "sentence_count": 1,
+              "mean_sentence_length": 11.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 181.82,
+              "particle_per_1000": 90.91,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 181.82,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-direct-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_3054a312cb5044c39b55f815cb9f27ba",
+          "arm": "generic",
+          "text": "永远爱你，尽管你那样不好。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 13,
+              "cjk_char_count": 11,
+              "sentence_count": 1,
+              "mean_sentence_length": 11.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 181.82,
+              "particle_per_1000": 90.91,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 181.82,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 13,
+              "cjk_char_count": 11,
+              "sentence_count": 1,
+              "mean_sentence_length": 11.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 181.82,
+              "particle_per_1000": 90.91,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 181.82,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-letters-generic-v1",
+          "pack_id": "",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [],
+          "retrieved_exemplar_ids": [],
+          "generation_method": "chat_completion",
+          "retrieval": {},
+          "consistency": {}
+        },
+        {
+          "output_id": "out_6c586bc9db7a4755a17fc7f4e1df9a7a",
+          "arm": "pack",
+          "text": "永远爱你，尽管你那样不好。",
+          "metrics": {
+            "output_metrics": {
+              "char_count": 13,
+              "cjk_char_count": 11,
+              "sentence_count": 1,
+              "mean_sentence_length": 11.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 181.82,
+              "particle_per_1000": 90.91,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 181.82,
+              "dialogue_ratio": 0.0
+            },
+            "reference_metrics": {
+              "char_count": 13,
+              "cjk_char_count": 11,
+              "sentence_count": 1,
+              "mean_sentence_length": 11.0,
+              "sentence_length_std": 0.0,
+              "punctuation_per_1000": 181.82,
+              "particle_per_1000": 90.91,
+              "modern_particle_per_1000": 0.0,
+              "classical_particle_per_1000": 0.0,
+              "four_char_per_1000": 181.82,
+              "dialogue_ratio": 0.0
+            },
+            "char_bigram_f1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "marker_cosine_to_reference": 1.0,
+            "length_ratio_to_input": 1.0,
+            "forbidden_hits": [],
+            "content_retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "rule_evidence": {
+              "evidence_hits": [],
+              "evidence_misses": [],
+              "hit_count": 0,
+              "miss_count": 0,
+              "non_lexical_rules": 5,
+              "note": "词形命中只是规则被使用的弱证据；未命中不等于风格失败，需结合人工评分。"
+            },
+            "automated_score": 97.5,
+            "automated_score_note": "仅为可复跑的辅助指标，不能替代人工盲评、规则回查和失败案例分析；分数不代表文学质量。"
+          },
+          "error": "",
+          "model_name": "offline-agent-rule-v1",
+          "pack_id": "pack_78be89f7aa0047b09db45798e2d1d8ff",
+          "pack_version": "0.1.0",
+          "retrieved_rule_ids": [
+            "R-ALIGN-003",
+            "R-ALIGN-001",
+            "R-ALIGN-002",
+            "R-SCENE-DIALOGUE",
+            "R-ALIGN-004"
+          ],
+          "retrieved_exemplar_ids": [
+            "ex_37ba53ad1c2040978b781491486f694c",
+            "ex_7770ef612c3249299c0d70365e203e35",
+            "ex_aa156236d1874086b331e15245c1fcde",
+            "ex_6e34fd83cab74e009d9da70ec51c620d",
+            "ex_2559e3e5dc3042e496eed90fdc492395"
+          ],
+          "generation_method": "pack_two_stage_second_phase",
+          "retrieval": {
+            "rules": [
+              {
+                "rule_code": "R-ALIGN-003",
+                "name": "表达转换：“但是”→“然而”",
+                "trigger_scene": "叙述",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“但是”按目标语料习惯重组为“然而”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“但是”；常见场景：叙述。",
+                "positive_example": "，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "modern_example": "，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 9,
+                "scene_match": true,
+                "score": 4.94
+              },
+              {
+                "rule_code": "R-ALIGN-001",
+                "name": "表达转换：“的”→“之”",
+                "trigger_scene": "景物",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“的”；常见场景：景物。",
+                "positive_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正",
+                "modern_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正",
+                "source": "【第拾壹卷】爱至永恒 第［219］封 秘书 p.1",
+                "confidence": 0.82,
+                "support_count": 20,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-ALIGN-002",
+                "name": "表达转换：“就”→“便”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“就”；常见场景：动作。",
+                "positive_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天便会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "modern_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天就会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 13,
+                "scene_match": false,
+                "score": 3.24
+              },
+              {
+                "rule_code": "R-SCENE-DIALOGUE",
+                "name": "对话人称与话轮处理",
+                "trigger_scene": "对话",
+                "action": "保留说话人、听话人、话轮顺序和信息内容；按语料中的对话标记、称谓和语气词重组句子，不得把对话改成作者概述，也不得新增笑点或立场。",
+                "input_features": "包含引号、问答、命令、感叹或说话动词的段落。",
+                "positive_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。——可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "modern_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。，可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+                "source": "【第拾壹卷】爱至永恒 第［213］封 蠢话 p.1",
+                "confidence": 0.56,
+                "support_count": 15,
+                "scene_match": false,
+                "score": 2.72
+              },
+              {
+                "rule_code": "R-ALIGN-004",
+                "name": "表达转换：“倒”→“却”",
+                "trigger_scene": "动作",
+                "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“倒”按目标语料习惯重组为“却”。必须结合句法判断，不能逐字全局替换。",
+                "input_features": "普通中文片段包含“倒”；常见场景：动作。",
+                "positive_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。然而我看嘉宝的戏，却常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "modern_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。但是我看嘉宝的戏，倒常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+                "source": "【第拾肆卷】爱的牵挂 第［304］封 拼命 p.1",
+                "confidence": 0.82,
+                "support_count": 7,
+                "scene_match": false,
+                "score": 2.64
+              }
+            ],
+            "exemplars": [
+              {
+                "exemplar_id": "ex_37ba53ad1c2040978b781491486f694c",
+                "id": "ex_37ba53ad1c2040978b781491486f694c",
+                "score": 1.0,
+                "lexical_score": 1.0,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "永远",
+                  "远爱",
+                  "爱你"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第肆卷】刻骨相思",
+                "chapter": "第［077］封 乏味",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "挨过了一个无聊的聚餐，回到斗室里剥去衣裳（我不想对你讲究无聊的礼貌，一定要衣冠端正而写信），就在纸上写上了好人两个字，这光景正像受了委屈的孩子扑到娘怀里就哇的一声哭起来一样，除了这我也想不出什么安慰自己的办法了。\n委屈是并没有什么委屈，不过觉得乏味得很，跟别人在一起的时候，我总是格外厌世的。今晚是本级在上海的同学欢送陈尧圣出国，虽然都是老同学，我倒觉得说不出的生疏；坐在那里，尽可能地一言不发，如果别人问我什么，就用最简短的字句回答，能用点头摇头或笑笑代替则以的代替。我总想不出人为什么要讲那些毫无意义毫无必要的“你好”、“忙不”、“放假了没有”，“几时来拜访”、“不敢当，请过来玩玩”一类的话。\n只有你好像和所有的人完全不同，也许你不会知道，我和你在一起时较的和别人在一起时要活泼得多。与举世绝缘的我，只有你能在我身上引起感应。\n建筑月刊从最近期定起，计洋五元六角，定单上的5字写得不大容易辨认，故再写一笔，免得查问。\n我爱你永远爱不完，愿蚊子不要叮你。",
+                "target_text": "挨过了一个无聊的聚餐，回到斗室里剥去衣裳（我不想对你讲究无聊的礼貌，一定要衣冠端正而写信），便在纸上写上了好人两个字，这光景正像受了委屈的孩子扑到娘怀里便哇的一声哭起来一样，除了这我也想不出什么安慰自己的办法了。\n委屈是并没有什么委屈，不过觉得乏味得很，跟别人在一起的时候，我总是格外厌世的。今晚是本级在上海的同学欢送陈尧圣出国，虽然都是老同学，我却觉得说不出的生疏；坐在那里，尽可能地一言不发，如果别人问我什么，便用最简短的字句回答，能用点头摇头或笑笑代替则以之代替。我总想不出人为什么要讲那些毫无意义毫无必要的“你好”、“忙不”、“放假了没有”，“几时来拜访”、“不敢当，请过来玩玩”一类的话。\n只有你好像和所有的人完全不同，也许你不会知道，我和你在一起时较之和别人在一起时要活泼得多。与举世绝缘的我，只有你能在我身上引起感应。\n建筑月刊从最近期定起，计洋五元六角，定单上的5字写得不大容易辨认，故再写一笔，免得查问。\n我爱你永远爱不完，愿蚊子不要叮你。",
+                "source_segment_id": "seg_adb0e8adac6742db8114afb17fc4b525"
+              },
+              {
+                "exemplar_id": "ex_7770ef612c3249299c0d70365e203e35",
+                "id": "ex_7770ef612c3249299c0d70365e203e35",
+                "score": 0.71901,
+                "lexical_score": 0.71901,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "爱你",
+                  "样不",
+                  "不好"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第叁卷】拌嘴抬杠",
+                "chapter": "第［049］封 怨你",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "要是我死了见上帝，一定要控诉你虐待我。\n人已做到了山穷水尽的地步，再有何说？要是我进了修道院，我会把圣母像的头都敲下的。\n总之你是一切的不好，怨来怨去想不出要怨什么东西好，只好怨你。\n今天提篮桥遇见了苏女十，照理一年不见了应该寒暄几句，可是她间我那里去，我想不出答案，就失神似的说回去，她似乎觉得这话有点可笑，我只向她笑笑，一切全是滑稽。\n愿上帝祝福所有的苦人儿！\n如果穷人都肯自杀，那么许多社会问题，都可不解决而自解决，我以为方今的世，实有提倡自杀的必要。\n总之你太不好，我这样不快活！\n再没有好日子过了，再不会笑笑了，糖都要变成苦味了，你也不会待我好了。\n总之这样下去是不成的，我宁愿坐监牢。\n为什么你要骂我？为什么你……人家都给他们吃，只不给我吃，我昨天不也给你吃花生？\n我秘秘密密地告诉你，你不要告诉人家，我是很爱很爱你的。\n没有茶吗？\n开水是冷的。\n我要吃ice cream (9) 。\n我要打宋清如，那尼姑。",
+                "target_text": "要是我死了见上帝，一定要控诉你虐待我。\n人已做到了山穷水尽的地步，再有何说？要是我进了修道院，我会把圣母像的头都敲下的。\n总之你是一切的不好，怨来怨去想不出要怨什么东西好，只好怨你。\n今天提篮桥遇见了苏女十，照理一年不见了应该寒暄几句，可是她间我那里去，我想不出答案，便失神似的说回去，她似乎觉得这话有点可笑，我只向她笑笑而已，一切全是滑稽。\n愿上帝祝福所有的苦人儿！\n如果穷人都肯自杀，那么许多社会问题，都可不解决而自解决，我以为方今之世，实有提倡自杀的必要。\n总之你太不好，我这样不快活！\n再没有好日子过了，再不会笑笑了，糖都要变成苦味了，你也不会待我好了。\n总之这样下去是不成的，我宁愿坐监牢。\n为什么你要骂我？为什么你……人家都给他们吃，只不给我吃，我昨天不也给你吃花生？\n我秘秘密密地告诉你，你不要告诉人家，我是很爱很爱你的。\n没有茶吗？\n开水是冷的。\n我要吃ice cream (9) 。\n我要打宋清如，那尼姑。",
+                "source_segment_id": "seg_e4e36c7cdc9246acb1b94cfcd9053696"
+              },
+              {
+                "exemplar_id": "ex_aa156236d1874086b331e15245c1fcde",
+                "id": "ex_aa156236d1874086b331e15245c1fcde",
+                "score": 0.6676,
+                "lexical_score": 0.6676,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "永远",
+                  "样不",
+                  "不好"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第拾卷】命定爱你",
+                "chapter": "第［207］封 家事",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "在编辑室的火炉旁熏了这么半天，热得身上发痒。回到自己房间里，并不冷，可是有些发抖的样子。心里又气闷又寂寞，躺在床上淌了些泪，但不能哭个痛快。\n家里等着我寄钱去补充兄弟的学费，可是薪水又发不出，存款现在恐怕不好抽，只好让他们自己去设法了。郑天然叫我代买两部佛典，一调查价钱要十块左右，实在没法子买给他。自己要买书也没钱， War and Peace (15) 已经读完，此后的黄昏如何消磨又大成问题。写信又写不出新鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，实在是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多加上去的。我知道最后的希望，最后的安慰也消失了。\n人死了更无所谓幸不幸福，因为有感觉才能感到幸福或苦痛。如果死后而尚有感觉的话，那么死者抛舍了生者和生者失去了死者一定是同样不幸的。但人死后一切归于虚空，因此你如以他们得到永恒的宁静为幸福，这幸福显然他们自己是无法感觉到的。我并不是个生的讴歌者，但世上如尚有可恋的人或事物在，那么这生无论怎样痛苦也是可恋的。因此即使山海隔在我们中间，即使我们将绝无聚首的可能，但使我们一天活着，则希望总未断绝，我肯用地老天荒的忍耐期待着和你一秒钟的见面。\n你记不记得我“怜君玉骨如雪洁，奈此烟宵零露溥”两句诗？这正和你说的“我不知道她们静静地躺在泥里是如何沉味”是同样的意思。这种话当然只是一种空想，现代的科学观已使人消失了对于死的怖惧，但同时也夺去了人们的安慰。在从前一个人死时可以相信将来会和他的所爱者在天上重聚，因此死即是永生，抱着这样的思想，他可以含笑而死。但在现在，人对于死是一点希望都没有的，痛苦的一生的代价，只是一切的幻灭，死顶多只是一种免罪，天堂的幸福不过是一种妄想，而失去的人是永远失去了的。\n我第一次看见死是我的三岁的妹妹，其实不能说是看见，因为她死时是在半夜里，而且是那么突然的，大家以为她的病没有什么可怕的征象，乳母陪着她睡在隔房，母亲正陪着我们睡好了。忽然她异样地哭了起来，母亲过去看时，她手足发着痉挛，一会儿就死了。我们躲在被头里不敢做声，现在也记不起来那时的感觉是怎样的，后来她怎样穿着好抱下去放进棺材里直至抬了出去，我们都被禁止着不许看。",
+                "target_text": "在编辑室的火炉旁熏了这么半天，热得身上发痒。回到自己房间里，并不冷，可是有些发抖的样子。心里又气闷又寂寞，躺在床上淌了些泪，但不能哭个痛快。\n家里等着我寄钱去补充兄弟的学费，可是薪水又发不出，存款现在恐怕不好抽，只好让他们自己去设法了。郑天然叫我代买两部佛典，一调查价钱要十块左右，实在没法子买给他。自己要买书也没钱， War and Peace (15) 已经读完，此后的黄昏如何消磨又大成问题。写信又写不出新鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，简直是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多加上去的。我知道最后的希望，最后的安慰也消失了。\n人死了更无所谓幸不幸福，因为有感觉才能感到幸福或苦痛。如果死后而尚有感觉的话，那么死者抛舍了生者和生者失去了死者一定是同样不幸的。但人死后一切归于虚空，因此你如以他们得到永恒的宁静为幸福，这幸福显然他们自己是无法感觉到的。我并不是个生的讴歌者，但世上如尚有可恋的人或事物在，那么这生无论怎样痛苦也是可恋的。因此即使山海隔在我们中间，即使我们将绝无聚首的可能，但使我们一天活着，则希望总未断绝，我肯用地老天荒的忍耐期待着和你一秒钟的见面。\n你记不记得我“怜君玉骨如雪洁，奈此烟宵零露溥”两句诗？这正和你说的“我不知道她们静静地躺在泥里是如何沉味”是同样的意思。这种话当然只是一种空想，现代的科学观已使人消失了对于死的怖惧，但同时也夺去了人们的安慰。在从前一个人死时可以相信将来会和他的所爱者在天上重聚，因此死即是永生，抱着这样的思想，他可以含笑而死。但在现在，人对于死是一点希望都没有的，痛苦的一生的代价，只是一切的幻灭而已，死顶多只是一种免罪，天堂的幸福不过是一种妄想，而失去的人是永远失去了的。\n我第一次看见死是我的三岁的妹妹，其实不能说是看见，因为她死时是在半夜里，而且是那么突然的，大家以为她的病没有什么可怕的征象，乳母陪着她睡在隔房，母亲正陪着我们睡好了。忽然她异样地哭了起来，母亲过去看时，她手足发着痉挛，一会儿就死了。我们躲在被头里不敢做声，现在也记不起来那时的感觉是怎样的，后来她怎样穿着好抱下去放进棺材里直至抬了出去，我们都被禁止着不许看。",
+                "source_segment_id": "seg_19803e2d8bd74f69b5aad1793d943c6a"
+              },
+              {
+                "exemplar_id": "ex_6e34fd83cab74e009d9da70ec51c620d",
+                "id": "ex_6e34fd83cab74e009d9da70ec51c620d",
+                "score": 0.62747,
+                "lexical_score": 0.62747,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "永远",
+                  "爱你"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第陆卷】切磋诗词",
+                "chapter": "第［120］封 生熟",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "昨夜又受了一夜难，今天头颈的两侧肿了起来，仍然没有死。\n因为放假，在房间里躲了一天，看皇家电影画报，即使是电影杂志，英国人出的也要比美国人出的文章漂亮得多。比如说《卡尔门要不要剃掉他的小胡子》这一个卑琐的题目，也会写得颇生动。\n似乎我很好辩，昨夜醒着时，专在想辩驳你的话，我想你说的“没有恋爱经验的人决不会心跳”这句话确实是异样重大的错误，很简单地反问你一句，那么富有恋爱经验的人反而会心跳吗？从未上过战场的人不会心跳，久历战场的人反会心跳吗？恋爱经验和心跳的程度是成反比例的。我告诉你，越未曾恋爱过的心越跳得厉害，它会从胸脯中一直跳出口里，因此有许多人一来就要说我爱你。固然就是我爱你也得加以审判，有的人不过是别有企图，或者不负责任地随便说说，但这些人的我爱你是空气经过嘴唇的颤动而发出的声音，并不是直接由心里跳出来的。\n再论客气问题，我以为客气固然是文明社会所少不来的工具，但是客气也者，不过是礼貌上的虚伪，和实际的谦逊并不是一件东西，凡面子上越客气，骨子里越不客气，这是文明人的典型，如果是坦率地显露自己的无能，那在古人是美德，在现代人看来是乡曲了。即孔子也说过“当仁不让”的话，因为时代的进展，目今是“当不仁亦不让”，不看见列强的竞扩军备吗？要是日本自忖蕞尔小国，不足临大敌，那么帝国的光荣何在？皇军的光荣何在？你如果还要服膺先圣的遗言，那么无疑要失去东四省的。这引申得太远了。\n朋友以切磋琢磨为贵，敢以区区的意，与仁弟一商酌之。\n关于半生不熟的问题，也曾作过严密的论辩，因为构思太复杂，此刻有些记不起来，暂时原谅我，因为生病的缘故。\n我咬你的臂膊（这是钟协良的野蛮习惯的一，表示永远要好的意思，当然也是很classic (10) ，很poetic (11) 的）。\n关于半生不熟的思想问题，我的论辩如下：\n我知道你不单恋爱缺少经验，就是吃东西也缺少经验，否则不会说出半生不熟的东西人家最爱吃的话来，至少一般人和你并无同嗜。固然煮鸡要煮得嫩，但煮得嫩不就是半生不熟，最好是恰到火候，熟而不过于熟，过于熟就会老，会枯，会焦。所谓过犹不及，过即是太老，不及即是半生不熟。同样所谓思想上的调和、折衷、妥协等等，固然革命的青年们是绝对应该唾弃的，但在处世上仍然有很大的用处。调和、折衷、妥协的人都可以说是你所谓的聪明人，但是你要明白，调和、折衷、妥协并不就是半生不熟，前者完全是政策关系，或阳左此而阴就彼，或阴左此而阳就彼，运用得十分圆滑，就能两面讨好。",
+                "target_text": "昨夜又受了一夜难，今天头颈的两侧肿了起来，仍然没有死。\n因为放假，在房间里躲了一天，看皇家电影画报，即使是电影杂志，英国人出的也要比美国人出的文章漂亮得多。比如说《卡尔门要不要剃掉他的小胡子》这一个卑琐的题目，也会写得颇生动。\n似乎我很好辩，昨夜醒着时，专在想辩驳你的话，我想你说的“没有恋爱经验的人决不会心跳”这句话确实是异样重大的错误，很简单地反问你一句，那么富有恋爱经验的人反而会心跳吗？从未上过战场的人不会心跳，久历战场的人反会心跳吗？恋爱经验和心跳的程度是成反比例的。我告诉你，越未曾恋爱过的心越跳得厉害，它会从胸脯中一直跳出口里，因此有许多人一来便要说我爱你。固然就是我爱你也得加以审判，有的人不过是别有企图，或者不负责任地随便说说，但这些人的我爱你是空气经过嘴唇的颤动而发出的声音，并不是直接由心里跳出来的。\n再论客气问题，我以为客气固然是文明社会所少不来的工具，然而客气也者，不过是礼貌上的虚伪，和实际的谦逊并不是一件东西，凡面子上越客气，骨子里越不客气，这是文明人的典型，倘使是坦率地显露自己的无能，那在古人是美德，在现代人看来是乡曲了。即孔子也说过“当仁不让”的话，因为时代的进展，目今是“当不仁亦不让”，不看见列强的竞扩军备吗？要是日本自忖蕞尔小国，不足临大敌，那么帝国的光荣何在？皇军的光荣何在？你如果还要服膺先圣之遗言，那么无疑要失去东四省的。这引申得太远了。\n朋友以切磋琢磨为贵，敢以区区之意，与仁弟一商酌之。\n关于半生不熟的问题，也曾作过严密的论辩，因为构思太复杂，此刻有些记不起来，暂时原谅我，因为生病的缘故。\n我咬你的臂膊（这是钟协良的野蛮习惯之一，表示永远要好的意思，当然也是很classic (10) ，很poetic (11) 的）。\n关于半生不熟的思想问题，我的论辩如下：\n我知道你不单恋爱缺少经验，就是吃东西也缺少经验，否则不会说出半生不熟的东西人家最爱吃的话来，至少一般人和你并无同嗜。固然煮鸡要煮得嫩，但煮得嫩不就是半生不熟，最好是恰到火候，熟而不过于熟，过于熟便会老，会枯，会焦。所谓过犹不及，过即是太老，不及即是半生不熟。同样所谓思想上的调和、折衷、妥协等等，固然革命的青年们是绝对应该唾弃的，但在处世上仍然有很大的用处。调和、折衷、妥协的人都可以说是你所谓的聪明人，然而你要明白，调和、折衷、妥协并不就是半生不熟，前者完全是政策关系，或阳左此而阴就彼，或阴左此而阳就彼，运用得十分圆滑，便能两面讨好。",
+                "source_segment_id": "seg_b0d3570e32734bfab4be4711db224b0e"
+              },
+              {
+                "exemplar_id": "ex_2559e3e5dc3042e496eed90fdc492395",
+                "id": "ex_2559e3e5dc3042e496eed90fdc492395",
+                "score": 0.5951,
+                "lexical_score": 0.5951,
+                "vector_score": 0.0,
+                "matched_terms": [
+                  "那样",
+                  "样不",
+                  "不好"
+                ],
+                "scene_overlap": [
+                  "叙述"
+                ],
+                "backend": "local_lexical_v1",
+                "work_title": "【第叁卷】拌嘴抬杠",
+                "chapter": "第［062］封 不许",
+                "page_start": 0,
+                "page_end": 0,
+                "modern_text": "来信只有“ 若说没有写别字的先生，那来写别字的学生”一句话算是可爱的诡辩，此外似乎很有些缺少sportsmanship (22) 的样子。\n你自己对于自己的批评我是向来不要听的，你说你笨，你坏，你不好，你无情，你凶，都是太恭维了你自己，因为我最佩服这类人，而你则尚不够资格。至于说我给你装饰，那么不知道几时我曾给你涂过脂粉画过眉毛？\n你知不知道一句古老的话，太阳底下没有新的事物？我不用再告诉你宇宙是一个大的鸟笼了，你是年青得可怕！\n我不许你不许我这样不许我那样。\nP.S.我的自名为“Lucifer”不过是僭窃名号，聊以自娱，但比起你来，确乎我更有做魔鬼的资格，而只好委屈你做天使了。",
+                "target_text": "来信只有“ 若说没有写别字的先生，那来写别字的学生”一句话算是可爱的诡辩，此外似乎很有些缺少sportsmanship (22) 的样子。\n你自己对于自己的批评我是向来不要听的，你说你笨，你坏，你不好，你无情，你凶，都是太恭维了你自己，因为我最佩服这类人，而你则尚不够资格。至于说我给你装饰，那么不知道几时我曾给你涂过脂粉画过眉毛？\n你知不知道一句古老的话，太阳底下没有新的事物？我不用再告诉你宇宙是一个大的鸟笼了，你是年青得可怕！\n我不许你不许我这样不许我那样。\nP.S.我的自名为“Lucifer”不过是僭窃名号，聊以自娱而已，但比起你来，确乎我更有做魔鬼的资格，而只好委屈你做天使了。",
+                "source_segment_id": "seg_56bed8ace81b4c1ea2567b93ca647fd6"
+              }
+            ]
+          },
+          "consistency": {
+            "retention": {
+              "number_recall": 1.0,
+              "latin_recall": 1.0,
+              "missing_numbers": [],
+              "missing_latin": [],
+              "term_checked": 0,
+              "term_issues": [],
+              "score": 1.0
+            },
+            "forbidden_hits": [],
+            "scenes": [
+              "叙述"
+            ]
+          }
+        }
+      ],
+      "judge": null
+    }
+  ],
+  "failure_cases": [
+    {
+      "case_index": 2,
+      "locator": {
+        "work": "【第柒卷】知心交心",
+        "chapter": "第［132］封 诚意",
+        "page": "1",
+        "segment_id": "seg_0fdf0d0947204a008c0bb7bb1ac7e573",
+        "chunk_index": 0
+      },
+      "output_id": "out_bb95928c9f8745c6afe9c45a7b9fb7b1",
+      "reasons": [
+        "命中机械古雅/翻译腔等反面模式。",
+        "多条规则词形证据未命中（4），需人工判断是否为合理变化。"
+      ],
+      "input_excerpt": "顶不好的就是那种说着不确定的话的人，今天任小鬼说“或许”来看我，你想我能欢迎他吗？既不决定，对我说什么，自然啦我不能出去，因为一出去他来了，那是我的不好；但是不出去他不来，他倒不负责任，还有比这种更不公平的事吗？你也哄过我不少次了。其实你决不会来看我的，何必说那种来看你不来看你的话呢。不给人希望也不给人失望，这是fair play (1) ，给了人希望再叫人失望，这不是明明作弄人？总之是太少诚意，今后我先预答你一句：“我永不愿你来看我”，这样可以免得你找寻别的理由。",
+      "reference_excerpt": "顶不好的就是那种说着不确定的话的人，今天任小鬼说“或许”来看我，你想我能欢迎他吗？既不决定，对我说什么，自然啦我不能出去，因为一出去他来了，那是我的不好；然而不出去他不来，他却不负责任，还有比这种更不公平的事吗？你也哄过我不少次了。其实你决不会来看我的，何必说那种来看你不来看你的话呢。不给人希望也不给人失望，这是fair play (1) ，给了人希望再叫人失望，这不是明明作弄人？总之是太少诚意，今后我先预答你一句：“我永不愿你来看我”，这样可以免得你找寻别的理由。",
+      "output_excerpt": "顶不好的便是那种说着不确定的话的人，今天任小鬼说“或许”来看我，你想我能欢迎他吗？既不决定，对我说什么，自然啦我不能出去，因为一出去他来了，那是我的不好；然而不出去他不来，他却不负责任，还有比这种更不公平的事吗？你也哄过我不少次了。其实你决不会来看我的，何必说那种来看你不来看你的话呢。不给人希望也不给人失望，这是fair play (1) ，给了人希望再叫人失望，这不是明明作弄人？总之是太少诚意，今后我先预答你一句：“我永不愿你来看我”，这样可以免得你找寻别的理由。",
+      "retrieved_rule_ids": [
+        "R-ALIGN-002",
+        "R-SCENE-DIALOGUE",
+        "R-ALIGN-004",
+        "R-ALIGN-001",
+        "R-ALIGN-003"
+      ],
+      "retrieved_exemplar_ids": [
+        "ex_d09b547298634d248dee7a00ddee82ff",
+        "ex_3157825dd0764160bd6903767517423c",
+        "ex_6e34fd83cab74e009d9da70ec51c620d",
+        "ex_8cae7d1df6c240a2ae236bc2257e3857",
+        "ex_aa156236d1874086b331e15245c1fcde"
+      ]
+    },
+    {
+      "case_index": 3,
+      "locator": {
+        "work": "【第柒卷】知心交心",
+        "chapter": "第［132］封 诚意",
+        "page": "1",
+        "segment_id": "seg_98ac85c0c5fc4b2381ed21be37263409",
+        "chunk_index": 0
+      },
+      "output_id": "out_7612606e90f7425fb415bd10af94b55d",
+      "reasons": [
+        "命中机械古雅/翻译腔等反面模式。"
+      ],
+      "input_excerpt": "脸孔实在不像人，我也实实在在怕得看见人，让大家忘了我，我也忘了大家吧，讨厌的还要回到家里去。只有寂寞最自由。",
+      "reference_excerpt": "脸孔简直不像人，我也实实在在怕得看见人，让大家忘了我，我也忘了大家吧，讨厌的还要回到家里去。只有寂寞最自由。",
+      "output_excerpt": "脸孔简直不像人，我也实简直在怕得看见人，让大家忘了我，我也忘了大家吧，讨厌的还要回到家里去。只有寂寞最自由。",
+      "retrieved_rule_ids": [
+        "R-ALIGN-003",
+        "R-ALIGN-001",
+        "R-ALIGN-002",
+        "R-SCENE-DIALOGUE",
+        "R-ALIGN-004"
+      ],
+      "retrieved_exemplar_ids": [
+        "ex_f3a4f0ee0e034e189b896a4469b348c5",
+        "ex_f12ecbeac8ed4a4aa43400a9eeb51a42",
+        "ex_8889b7c1e5cd43ce8b6f47a6b3fd56ee",
+        "ex_b1a9779bfc13437484f2638948bf771b",
+        "ex_aa156236d1874086b331e15245c1fcde"
+      ]
+    },
+    {
+      "case_index": 5,
+      "locator": {
+        "work": "【第柒卷】知心交心",
+        "chapter": "第［132］封 诚意",
+        "page": "1",
+        "segment_id": "seg_6bf6e5f39a4e47878ebda4f7e3319913",
+        "chunk_index": 0
+      },
+      "output_id": "out_8bfe53257d5248e386b46fa631054678",
+      "reasons": [
+        "命中机械古雅/翻译腔等反面模式。"
+      ],
+      "input_excerpt": "什么都欺负人，二三十家电影院连一张好片子都没有，日子怎么过去！啊啊。",
+      "reference_excerpt": "什么都欺负人，二三十家电影院连一张好片子都没有，日子怎么过去！啊啊。",
+      "output_excerpt": "什么都欺负人，二三十家电影院连一张好片子都没有，日子怎么过去！啊啊。",
+      "retrieved_rule_ids": [
+        "R-ALIGN-001",
+        "R-ALIGN-003",
+        "R-ALIGN-002",
+        "R-SCENE-DIALOGUE",
+        "R-ALIGN-004"
+      ],
+      "retrieved_exemplar_ids": [
+        "ex_21f8b63d5a49458fbc3f6b28d74bb7ee",
+        "ex_3157825dd0764160bd6903767517423c",
+        "ex_f3a4f0ee0e034e189b896a4469b348c5",
+        "ex_8053952a43b1406cadb01551e9adf4ce",
+        "ex_e4072d540e7140ce991b76eaceb47fc3"
+      ]
+    }
+  ],
+  "methodology": {
+    "plain": "普通中文中间文本/无风格包基线",
+    "bare": "裸模型直接模仿作家，不加载规则与样例",
+    "generic": "通用文学化/浅文言改写，不使用作家证据",
+    "pack": "加载指定版本风格包，执行场景检索、规则选择与反面约束",
+    "other_pack": "可选：其他作家风格包对照，检查泛化古典腔/文艺腔",
+    "metrics": "字符 bigram F1、标记分布余弦、长度比、内容保留、规则词形证据、禁用模式；均为辅助指标。"
+  }
+}

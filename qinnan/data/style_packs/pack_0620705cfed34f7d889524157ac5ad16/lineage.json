@@ -1,0 +1,329 @@
+{
+  "training_job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+  "parent_pack_id": "pack_5f66c3b252834148a9699282a025a7cc",
+  "created_at": "2026-11-20T14:42:12+00:00",
+  "training_method": "语料治理、统计、伪平行样本、规则挖掘/模型提取、检索索引与提示词包；不包含模型权重微调。",
+  "fine_tuning_performed": false,
+  "model_calls": [],
+  "job_config_without_secrets": {
+    "goal_type": "original",
+    "flow_choice": "direct",
+    "flow_explanation": "原创写作风格可直接进行中文风格迁移；若源文献为外文，仍建议使用两阶段流程。",
+    "split_ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "pair_chunk_chars": 1200,
+    "rule_batch_size": 20,
+    "top_k": 5,
+    "rule_limit": 6,
+    "rule_min_confidence": 0.55,
+    "validation_case_limit": 6,
+    "final_case_limit": 6,
+    "max_pairs": 36,
+    "max_exemplars": 80,
+    "max_rules": 16,
+    "offline_agent_generation": true,
+    "work_metadata": {},
+    "include_auxiliary": false,
+    "allow_local_normalizer": true,
+    "allow_local_only_training": true,
+    "reference_file_ids": [],
+    "other_pack_id": "",
+    "test_mode": false,
+    "applicable_scope": "私密书信批次；与译文包独立。",
+    "notes": "",
+    "model_config_ids": {}
+  },
+  "steps": [
+    {
+      "step_key": "snapshot_clean",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "segments.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/01_snapshot_clean/segments.jsonl",
+        "corpus-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/01_snapshot_clean/corpus-report.json",
+        "corpus-report.md": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/01_snapshot_clean/corpus-report.md"
+      },
+      "started_at": "2026-11-20T14:30:24+00:00",
+      "finished_at": "2026-11-20T14:31:42+00:00"
+    },
+    {
+      "step_key": "split_leakage",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "dataset-split.json": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/02_split_leakage/dataset-split.json",
+        "leakage-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/02_split_leakage/leakage-report.json",
+        "dataset-report.md": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/02_split_leakage/dataset-report.md"
+      },
+      "started_at": "2026-11-20T14:31:48+00:00",
+      "finished_at": "2026-11-20T14:32:13+00:00"
+    },
+    {
+      "step_key": "statistics",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "style-statistics.json": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/03_statistics/style-statistics.json",
+        "style-statistics.md": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/03_statistics/style-statistics.md"
+      },
+      "started_at": "2026-11-20T14:32:20+00:00",
+      "finished_at": "2026-11-20T14:32:33+00:00"
+    },
+    {
+      "step_key": "pseudo_pairs",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {
+        "generated": 36,
+        "total": 36
+      },
+      "artifacts": {
+        "pairs.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/04_pseudo_pairs/pairs.jsonl",
+        "pair-qc-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/04_pseudo_pairs/pair-qc-report.json"
+      },
+      "started_at": "2026-11-20T14:32:39+00:00",
+      "finished_at": "2026-11-20T14:36:42+00:00"
+    },
+    {
+      "step_key": "rule_extraction",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "candidate-rules.json": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/05_rule_extraction/candidate-rules.json"
+      },
+      "started_at": "2026-11-20T14:36:49+00:00",
+      "finished_at": "2026-11-20T14:37:03+00:00"
+    },
+    {
+      "step_key": "rule_verification",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "verified-rules.json": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/06_rule_verification/verified-rules.json",
+        "rule-verification-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/06_rule_verification/rule-verification-report.json",
+        "rule-verification-report.md": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/06_rule_verification/rule-verification-report.md"
+      },
+      "started_at": "2026-11-20T14:37:08+00:00",
+      "finished_at": "2026-11-20T14:37:47+00:00"
+    },
+    {
+      "step_key": "exemplar_index",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {
+        "retrieval-index.json": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/07_exemplar_index/retrieval-index.json",
+        "exemplars.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/07_exemplar_index/exemplars.jsonl"
+      },
+      "started_at": "2026-11-20T14:37:55+00:00",
+      "finished_at": "2026-11-20T14:39:53+00:00"
+    },
+    {
+      "step_key": "pack_generation",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {},
+      "artifacts": {},
+      "started_at": "2026-11-20T14:39:55+00:00",
+      "finished_at": "2026-11-20T14:40:09+00:00"
+    },
+    {
+      "step_key": "validation_calibration",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {
+        "cases_done": 6,
+        "cases_total": 6,
+        "run_id": "eval_86a52636a38a439fb22d9fdea24d513b"
+      },
+      "artifacts": {
+        "validation-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/09_validation_calibration/validation-report.json",
+        "validation-cases.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/09_validation_calibration/validation-cases.jsonl"
+      },
+      "started_at": "2026-11-20T14:40:10+00:00",
+      "finished_at": "2026-11-20T14:41:13+00:00"
+    },
+    {
+      "step_key": "final_test",
+      "status": "completed",
+      "attempts": 1,
+      "stats": {
+        "cases_done": 6,
+        "cases_total": 6,
+        "run_id": "eval_339e4ec3d70242bca1c1da05359ed899"
+      },
+      "artifacts": {
+        "final-test-report.json": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/10_final_test/final-test-report.json",
+        "final-test-cases.jsonl": "/mnt/tos/workspace/qinnan/data/jobs/train_0df60ed2c4fb4c03803d4db235a8df4d/10_final_test/final-test-cases.jsonl"
+      },
+      "started_at": "2026-11-20T14:41:18+00:00",
+      "finished_at": "2026-11-20T14:42:07+00:00"
+    }
+  ],
+  "test_locked": true,
+  "test_used_for_tuning": false,
+  "source_files": [
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_2ac6d0d048644f5a9ee20952aacb229a",
+      "original_name": "11_【第拾壹卷】爱至永恒.md",
+      "sha256": "f7f651940ef83d8bf3c3210a1f07a52b1ba02683054a066f337a3ba8b0cff9a7",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_357bb54222794f18aa062ec9e4388597",
+      "original_name": "12_【第拾贰卷】盼信心焦.md",
+      "sha256": "2e5d5c607ce0c5fee30964d1d1db711a4bcc3476ae6391e52bf59e4540e5e7f5",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_4b1bde00d35c47fa9af6084403bd01f7",
+      "original_name": "14_【第拾肆卷】爱的牵挂.md",
+      "sha256": "fda5567e6403ef141144b40fec2aa13f63021e333630f62bb3157e48940d7126",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_52b8366623e24799828652d56e8aa651",
+      "original_name": "02_【第贰卷】衷情难抑.md",
+      "sha256": "97044b7de939dbc8a81c6109d0c379408a1c085beecbe0edd50703b23c609052",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_54184346295f4f45a5afbaf354062288",
+      "original_name": "03_【第叁卷】拌嘴抬杠.md",
+      "sha256": "48b4e34f61c07a3869e8bc983112a41c61cc9f754015cad31c146ee4b67607cc",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_5d90a2c5ab3b4e8ba96ee17b02e98533",
+      "original_name": "13_【第拾叁卷】诗侣莎魂.md",
+      "sha256": "f5f0b1db61764db6468b3492c9fa4b02ebf86aa906b35496020a35e2173ad455",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_83a1b4312f254913b1df85364445c8bb",
+      "original_name": "10_【第拾卷】命定爱你.md",
+      "sha256": "02c8919fe3065052ddff7118740a2c08b68a3fcb8943f0d131047858af186e1b",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_9edc558670514a51a67c8b582cebb68f",
+      "original_name": "04_【第肆卷】刻骨相思.md",
+      "sha256": "a1db598299b52c101c35f525fa88785bbecacc8dd3ad1b9e889162e0a96636fa",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_c2e3b49f8d3c459488044af73568ed1d",
+      "original_name": "09_【第玖卷】红颜知己.md",
+      "sha256": "96b49363e502509dfb2e008fcd187c4aca378ef077fe2fde9441b016502a1094",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_c4409f2f71b04a9d9201ebb5c7f9666e",
+      "original_name": "07_【第柒卷】知心交心.md",
+      "sha256": "0369b0254f36946b8b78113ae7a4ac7d53763114f68c8a19789386fc957b8082",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_c5ac9513588749b88bcecdd2f9e4d34d",
+      "original_name": "06_【第陆卷】切磋诗词.md",
+      "sha256": "3e1b6d03c1bb0b1888028a851b96167687280db60b0feb3e35b375f64a787925",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_ca22a08744dc478bb47ed9f98048c71d",
+      "original_name": "01_【第壹卷】相识相许.md",
+      "sha256": "d502fdeaf966d0a6cf1aad1021ae63051c618a80afd8201119b99cce1ce42482",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_f2eca0906a834bce8a4e6aa8487df875",
+      "original_name": "08_【第捌卷】爱到深处.md",
+      "sha256": "36a5572d0b1679e08f6dd205a32c724af125e1554f441edad05a2d90161dd39c",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    },
+    {
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "file_id": "file_f94322b1f87a42f1acdd38d77ac1b4bc",
+      "original_name": "05_【第伍卷】畅聊人生.md",
+      "sha256": "2577e7559dd96ffd967494b90800afc0777f7cd64181d775d4420d1b73e4831e",
+      "scope": "{}",
+      "report": "{}",
+      "detected_type": "markdown",
+      "page_count": 1,
+      "file_status": "ready"
+    }
+  ]
+}

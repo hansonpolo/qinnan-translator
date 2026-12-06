@@ -1,0 +1,30 @@
+{
+  "format": "qinnan-first-run-seed-v1",
+  "contains": [
+    "packs",
+    "rules",
+    "exemplars"
+  ],
+  "excluded": [
+    "API base URLs and encrypted API keys",
+    "model call requests and responses",
+    "uploaded documents",
+    "training history",
+    "translation history",
+    "logs and exports"
+  ],
+  "counts": {
+    "packs": 21,
+    "rules": 1197,
+    "exemplars": 2500,
+    "model_configs": 0,
+    "model_calls": 0,
+    "files": 0,
+    "training_jobs": 0,
+    "translation_jobs": 0
+  },
+  "sha256": "b1ef4753ee9264fb200b6cbb18998df12e9f94810a1f47757108506c0f51abc9",
+  "bytes": 37269504,
+  "sqlite_integrity_check": "ok",
+  "sensitive_value_scan": "passed"
+}

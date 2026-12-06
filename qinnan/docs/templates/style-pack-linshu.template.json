@@ -1,0 +1,102 @@
+{
+  "schema": "qinnan-style-pack/v1",
+  "pack_id": "<immutable-pack-version-uuid>",
+  "pack_key": "lin_shu",
+  "writer_name": "林纾",
+  "writer_key": "lin_shu",
+  "version": "1.0.0",
+  "status": "published",
+  "flow_type": "two_stage_required",
+  "goal_type": "translator",
+  "training_method": "语料治理 + 统计 + 伪平行样本 + 规则提取/回查 + 检索索引 + 提示词包 + 封存验证；不包含权重微调",
+  "fine_tuning_performed": false,
+  "applicable_scope": "依据语料覆盖的时期、作品类型与场景标签；超出范围需人工评估。林纾模式必须执行外文→普通中文→林纾风格译文两阶段。",
+  "corpus_version": {
+    "job_id": "<training-job-id>",
+    "files": [
+      {"file_id": "<file-id>", "original_name": "<林译作品版本文件>", "sha256": "<sha256>", "scope": {"page_ranges": [[1, 200]]}}
+    ],
+    "dataset_summary": {"strategy": "work", "unit_counts": {"train": 0, "val": 0, "test": 0}},
+    "dataset_units": [
+      {"split": "train|val|test", "unit_type": "work|chapter_block", "work_title": "<作品名>", "chapter": "<章节>", "page_start": 0, "page_end": 0, "fingerprint": "<sha256>"}
+    ],
+    "leakage_status": "pass|mitigated|fail"
+  },
+  "models_used": [
+    {"purpose": "modern_transcription", "stage": "pseudo_pair_transcription", "model": "<user-model>", "provider_name": "<user-provider>", "calls": 0},
+    {"purpose": "style_analysis", "stage": "rule_extraction", "model": "<user-model>", "calls": 0},
+    {"purpose": "stylistic_translation", "stage": "validation_pack_style|final_pack_style|stage2_style_translation", "model": "<user-model>", "calls": 0}
+  ],
+  "counts": {
+    "valid_chars": 0,
+    "pair_count": 0,
+    "verified_rules": 0,
+    "exemplar_count": 0,
+    "validation_cases": 0,
+    "final_test_cases": 0
+  },
+  "selection_defaults": {
+    "top_k": 5,
+    "rule_limit": 10,
+    "min_confidence": 0.55,
+    "core_rule_codes": ["LIN-ALIGN-001"]
+  },
+  "components": {
+    "corpus_report": "corpus-report.json",
+    "style_profile": "style-profile.json",
+    "transformation_playbook": "transformation-playbook.json",
+    "rules": "rules.json",
+    "exemplars": "exemplars.jsonl",
+    "retrieval_index": "retrieval-index.json",
+    "anti_patterns": "anti-patterns.json",
+    "prompts": "prompts/",
+    "evaluation": "evaluation/",
+    "lineage": "lineage.json"
+  },
+  "rule_schema": {
+    "rule_code": "LIN-ALIGN-001 | LIN-STRUCT-001 | HYP-LIN-01 | LLM-001",
+    "name": "规则名称（不得只写“语言古雅”）",
+    "trigger_scene": "叙述|对话|心理|动作|景物|幽默|抒情|议论|综合",
+    "input_features": "普通中文输入的可识别特征",
+    "action": "可执行的句法/称谓/语气/衔接转换动作",
+    "positive_example": "林纾真实译文例句",
+    "modern_example": "对应的合成普通中文例句（非历史原文）",
+    "source_work": "真实作品名",
+    "source_chapter": "章节/卷回",
+    "source_page": "1-based 页码或章节标注的原 PDF 页码范围",
+    "source_segment_id": "<原始 segment id>",
+    "support_count": 0,
+    "distinct_works": 0,
+    "period_scope": "早期|成熟期|晚期|未标注",
+    "genre_scope": "译作小说类型",
+    "exclusions": "不适用条件、多义虚词警告、不得增删情节",
+    "counter_examples": [{"modern_context": "", "target_context": "", "reason": ""}],
+    "evidence_level": "verified_multi_work|verified_single_work|case_only|unverified|hypothesis_with_corpus_examples|hypothesis",
+    "confidence": 0.0,
+    "status": "verified|candidate|low_confidence|unverified|hypothesis|disabled",
+    "extraction_method": "local_alignment_v1|local_statistics_v1|llm_style_analysis|research_hypothesis|human",
+    "evidence": {"occurrences": [], "pair_ids": [], "verification": {}}
+  },
+  "linshu_research_hypotheses": [
+    "HYP-LIN-01 删节/压缩：评论观点仅作假设；需语料与外文对齐验证",
+    "HYP-LIN-02 幽默/抒情/景物增饰",
+    "HYP-LIN-03 句读接榫与句法松紧",
+    "HYP-LIN-04 文白夹杂、音译与称谓",
+    "HYP-LIN-05 对话口吻与叙述者介入",
+    "HYP-LIN-06 时期与原作类型差异"
+  ],
+  "linshu_required_prompts": {
+    "stage1": "外文→自然现代中文；不得模仿林纾风格",
+    "stage2": "加载 lin_shu 包规则、训练样例、反面约束、术语与滚动上下文；输入必须是第一阶段普通中文",
+    "transcription": "林纾真实译文→合成普通中文；明确合成材料性质"
+  },
+  "evaluation": {
+    "has_validation": true,
+    "has_final_test": true,
+    "validation_summary": {"deltas": {"pack_minus_plain": 0}},
+    "final_summary": {"test_used_for_tuning": false}
+  },
+  "component_hash": "<sha256-of-all-files-except-manifest>",
+  "secrets_included": false,
+  "api_keys_included": false
+}

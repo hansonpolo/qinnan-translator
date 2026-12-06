@@ -1,0 +1,116 @@
+{
+  "layer_id": "hu_shi_editorial_intro_v1",
+  "writer_key": "hu_shi",
+  "writer_name": "胡适",
+  "version": "1.0.0-research-v1",
+  "generated_at": "2026-11-21T02:17:20",
+  "primary_research_article": "《中华翻译家代表性译文库·胡适卷》导言（编者研究性文字）",
+  "source_file": "03_导_言.md",
+  "source_hierarchy_policy": [
+    "导言为编者/研究者概括，不是胡适原文。",
+    "具体作者署名需以原书版权页和文内署名复核；不得张冠李戴。",
+    "研究层为可选增强，冲突时以可复核的胡适卷正文为准。"
+  ],
+  "rules": [
+    {
+      "rule_id": "HS-RR-01",
+      "writer_key": "hu_shi",
+      "layer": "research_guidance",
+      "kind": "register_period_genre",
+      "name": "文类与时期决定文白比例",
+      "source": {
+        "researcher": "《胡适卷》导言作者（原书编者廖七一等；具体署名需以版权页/文内署名复核）",
+        "article": "《胡适卷》导言",
+        "article_section": "白话文体与翻译策略",
+        "source_file": "03_导_言.md",
+        "source_line_range": "?",
+        "source_kind": "editorial_research_introduction"
+      },
+      "trigger": "处理胡适卷中的译诗、文言短篇、白话小说、戏剧或讲演/论说文本时。",
+      "action": "按具体时期和文类选择语体：早期短章/诗歌可保留文言形式，后期白话译文与讲演使用明白流畅的白话；不得把全部语料压成同一种“胡适腔”或通篇文言。",
+      "scope": "胡适包所有生成模式的语体分层。",
+      "do_not_apply": "私人书信/日记语料不足时不得外推；不得把译者导言中的概括当成胡适本人逐句规则。",
+      "counterexample": "将《关不住了！》之后的白话译文或教育讲演全部改成先秦文言，会违反导言指出的语体演变。",
+      "evidence_quotes": [
+        {
+          "quote": "早期的诗歌翻译、《短篇小说》第一集中一些小说仍然采用文言。到诗歌《关不住了！》（1919）发表之后，胡适所有的翻译，不论文体都改用白话。",
+          "source_file": "03_导_言.md",
+          "line_start": 39,
+          "line_end": 39,
+          "source_type": "研究性导言原文（编者/研究者）"
+        }
+      ],
+      "evidence_level": "editorial_research_summary",
+      "formal_generation_allowed": true,
+      "default_enabled_in": "faithful_translation",
+      "confidence": 0.68
+    },
+    {
+      "rule_id": "HS-RR-02",
+      "writer_key": "hu_shi",
+      "layer": "research_guidance",
+      "kind": "vernacular_audience",
+      "name": "白话普及与表达明晰度",
+      "source": {
+        "researcher": "《胡适卷》导言作者（原书编者廖七一等；具体署名需以版权页/文内署名复核）",
+        "article": "《胡适卷》导言",
+        "article_section": "白话文体与翻译策略",
+        "source_file": "03_导_言.md",
+        "source_line_range": "?",
+        "source_kind": "editorial_research_introduction"
+      },
+      "trigger": "普通中文改写为胡适卷白话/讲演风格，尤其论说、教育、演讲场景。",
+      "action": "优先保持条理清楚、读者可懂，使用白话连接、举例和设问推进；可调整句读和语气，但不堆砌僻典或机械虚字。",
+      "scope": "讲演/论说子风格；小说对话按人物身份处理。",
+      "do_not_apply": "译诗和早期文言小说可保留较强文言节奏；不能把普及性原则误用于所有文类。",
+      "counterexample": "以“之乎者也”密度冒充胡适风格，却破坏论证清晰和口语讲演节奏。",
+      "evidence_quotes": [
+        {
+          "quote": "既然翻译是“文艺复兴”和再造文明的利器，翻译必然以普通民众为旨归，白话自然成为翻译语言的正宗。",
+          "source_file": "03_导_言.md",
+          "line_start": 39,
+          "line_end": 39,
+          "source_type": "研究性导言原文（编者/研究者）"
+        }
+      ],
+      "evidence_level": "editorial_research_summary",
+      "formal_generation_allowed": true,
+      "default_enabled_in": "faithful_translation",
+      "confidence": 0.66
+    },
+    {
+      "rule_id": "HS-RR-03",
+      "writer_key": "hu_shi",
+      "layer": "research_guidance",
+      "kind": "literary_method_import",
+      "name": "借鉴西洋文学方法而非只换古词",
+      "source": {
+        "researcher": "《胡适卷》导言作者（原书编者廖七一等；具体署名需以版权页/文内署名复核）",
+        "article": "《胡适卷》导言",
+        "article_section": "白话文体与翻译策略",
+        "source_file": "03_导_言.md",
+        "source_line_range": "?",
+        "source_kind": "editorial_research_introduction"
+      },
+      "trigger": "小说、戏剧等叙事类文本的结构、描写和对话处理。",
+      "action": "关注原作的结构布置、短篇/独幕剧形式和描写方法；风格迁移应落实到叙述顺序、场景和对话组织，而不是只做词汇替换。",
+      "scope": "翻译小说/戏剧子风格；讲演体另用论证结构规则。",
+      "do_not_apply": "不得据此新增情节或把研究文章中的文学史判断当作原文例句。",
+      "counterexample": "只把“的”换成“之”，却不处理场景、对话和篇章节奏，不算结构层面的风格迁移。",
+      "evidence_quotes": [
+        {
+          "quote": "西洋文学的方法，“实在完备得多……我们如果真要研究文学的方法，不可不赶紧翻译西洋的文学名著，做我们的模范”",
+          "source_file": "03_导_言.md",
+          "line_start": 19,
+          "line_end": 19,
+          "source_type": "研究性导言原文（编者/研究者）"
+        }
+      ],
+      "evidence_level": "editorial_research_summary",
+      "formal_generation_allowed": true,
+      "default_enabled_in": "faithful_translation",
+      "confidence": 0.62
+    }
+  ],
+  "rule_count": 3
+}

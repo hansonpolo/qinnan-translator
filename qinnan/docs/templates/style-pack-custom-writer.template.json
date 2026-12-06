@@ -1,0 +1,73 @@
+{
+  "schema": "qinnan-style-pack/v1",
+  "pack_id": "<immutable-pack-version-uuid>",
+  "pack_key": "writer_<stable-hash-or-slug>",
+  "writer_name": "<其他作家名>",
+  "writer_key": "writer_<stable-hash-or-slug>",
+  "version": "1.0.0",
+  "status": "published",
+  "flow_type": "two_stage_available | direct_available | mixed_available",
+  "goal_type": "translator | original | mixed",
+  "training_method": "复用通用训练流水线；文体证据、规则、样例、索引和反面约束均来自该作家独立语料",
+  "fine_tuning_performed": false,
+  "applicable_scope": "<按语料文类、时期、场景填写；不得默认覆盖所有文体>",
+  "corpus_version": {
+    "job_id": "<training-job-id>",
+    "files": [{"file_id": "<file-id>", "original_name": "<该作家语料文件>", "sha256": "<sha256>", "scope": {}}],
+    "dataset_summary": {"strategy": "work|chapter_fallback"},
+    "dataset_units": [],
+    "leakage_status": "pass"
+  },
+  "models_used": [],
+  "counts": {"pair_count": 0, "verified_rules": 0, "exemplar_count": 0},
+  "selection_defaults": {"top_k": 5, "rule_limit": 10, "min_confidence": 0.55},
+  "components": {
+    "corpus_report": "corpus-report.json",
+    "style_profile": "style-profile.json",
+    "transformation_playbook": "transformation-playbook.json",
+    "exemplars": "exemplars.jsonl",
+    "retrieval_index": "retrieval-index.json",
+    "anti_patterns": "anti-patterns.json",
+    "prompts": "prompts/",
+    "evaluation": "evaluation/"
+  },
+  "rule_schema": {
+    "rule_code": "R-ALIGN-001 | R-STRUCT-001 | LLM-001",
+    "name": "<该作家语料支持的可执行规则>",
+    "trigger_scene": "<该作家适用的场景分类>",
+    "input_features": "",
+    "action": "",
+    "positive_example": "<该作家真实文本>",
+    "modern_example": "<合成普通中文或直接输入例>",
+    "source_work": "<该作家作品>",
+    "source_chapter": "",
+    "source_page": "",
+    "source_segment_id": "",
+    "support_count": 0,
+    "distinct_works": 0,
+    "period_scope": "",
+    "genre_scope": "",
+    "exclusions": "",
+    "counter_examples": [],
+    "evidence_level": "verified_multi_work|verified_single_work|case_only|unverified",
+    "confidence": 0.0,
+    "status": "verified|candidate|low_confidence|unverified",
+    "extraction_method": "local_alignment_v1|llm_style_analysis|human",
+    "evidence": {}
+  },
+  "independence_requirements": [
+    "不得默认加载 lin_shu 的规则、样例、研究假设或反面约束",
+    "不得仅替换作家姓名而复用林纾规则",
+    "必须有该作家自己的作品、章节/页码和例句出处",
+    "必须使用独立训练/验证/最终测试集与检索索引",
+    "建议加入无风格包、裸模型、新包三组对照；条件允许时加入其他作家包作为串风格对照"
+  ],
+  "runtime_modes": {
+    "two_stage": "外文→普通中文→该作家风格；翻译家风格默认推荐",
+    "direct_zh": "中文原文直接风格迁移；仅原创写作包或用户明确选择时开放"
+  },
+  "evaluation": {"has_validation": true, "has_final_test": true},
+  "component_hash": "<sha256>",
+  "secrets_included": false,
+  "api_keys_included": false
+}

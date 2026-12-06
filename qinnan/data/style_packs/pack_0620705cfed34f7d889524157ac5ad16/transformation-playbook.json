@@ -1,0 +1,3292 @@
+{
+  "writer": "朱生豪情书",
+  "writer_key": "zhu_shenghao_letters",
+  "selection_defaults": {
+    "top_k": 5,
+    "rule_limit": 6,
+    "min_confidence": 0.55,
+    "core_rule_codes": [
+      "R-ALIGN-001",
+      "R-ALIGN-002",
+      "R-ALIGN-003",
+      "R-ALIGN-004",
+      "R-SCENE-DIALOGUE"
+    ]
+  },
+  "rules": [
+    {
+      "id": "rule_b543e607e0d143ed91041df351ed7954",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-001",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“的”→“之”",
+      "trigger_scene": "景物",
+      "input_features": "普通中文片段包含“的”；常见场景：景物。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正",
+      "modern_example": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正",
+      "source_work": "【第拾壹卷】爱至永恒",
+      "source_chapter": "第［219］封 秘书",
+      "source_page": "1",
+      "source_segment_id": "seg_f1514be6b3a94a1fb130f09c1de7f6b8",
+      "support_count": 20,
+      "distinct_works": 10,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_33c7ad16ae8e44a480dff0c0920999ff",
+          "segment_id": "seg_260ef56e019e4b53b8bb1afe304f1fad",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［213］封 蠢话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你",
+          "target_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_e3c3690c9bfd45c89635ca64e30bdd0d",
+          "segment_id": "seg_c9b8094ad3fb474bb3b0f01d9c7e066b",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［225］封 夜话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "现在已经很老了，是不是？）我希望你不要比我先死，但如果我比你先死我也要恨的，最好我们活同样年纪。我很愿我们都活三百岁，无论做人怎样无聊，怎样麻烦，",
+          "target_context": "前晚兄弟来，和他玩了一晚一天，昨天回去时很吃力，因此写不成信。 你很寂寞，",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "verified_multi_work",
+      "confidence": 0.82,
+      "status": "verified",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "的",
+        "target_span": "之",
+        "occurrences": [
+          {
+            "pair_id": "pair_9a478aa3d27a4466978a578e2fc82ca7",
+            "segment_id": "seg_196a24708b974b03985d7ad382a9253d",
+            "work_title": "【第拾壹卷】爱至永恒",
+            "chapter": "第［219］封 秘书",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正",
+            "target_context": "些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正"
+          },
+          {
+            "pair_id": "pair_9a478aa3d27a4466978a578e2fc82ca7",
+            "segment_id": "seg_196a24708b974b03985d7ad382a9253d",
+            "work_title": "【第拾壹卷】爱至永恒",
+            "chapter": "第［219］封 秘书",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "到韬光去好不好？ 不要害怕毕业，嬉皮涎脸地对付人生虽不是正当的办法，但比的愁眉苦眼要好一些。 肯不肯做我的私人秘书兼管扫地抹桌子？三块大洋一月。",
+            "target_context": "到韬光去好不好？ 不要害怕毕业，嬉皮涎脸地对付人生虽不是正当的办法，但比之愁眉苦眼要好一些。 肯不肯做我的私人秘书兼管扫地抹桌子？三块大洋一月。"
+          },
+          {
+            "pair_id": "pair_fb3ab054b6dd4a0db1c0e1bfc5f76e7d",
+            "segment_id": "seg_587c5cb90b7a4d2985d5dbc9bb775098",
+            "work_title": "【第拾肆卷】爱的牵挂",
+            "chapter": "第［291］封 佛法",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "在一处大寺院里巡礼，果然香火鼎盛，规模宏大，深叹佛法的无边，方丈名叶天士，用斋时请李培恩院长 (7) 向全体僧徒演说。请他教以",
+            "target_context": "在一处大寺院里巡礼，果然香火鼎盛，规模宏大，深叹佛法之无边，方丈名叶天士，用斋时请李培恩院长 (7) 向全体僧徒演说。请他教以"
+          },
+          {
+            "pair_id": "pair_fb3ab054b6dd4a0db1c0e1bfc5f76e7d",
+            "segment_id": "seg_587c5cb90b7a4d2985d5dbc9bb775098",
+            "work_title": "【第拾肆卷】爱的牵挂",
+            "chapter": "第［291］封 佛法",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "请李培恩院长 (7) 向全体僧徒演说。请他教以公民常识，际此壮丁训练举行的时，如何致力国防，宣劳党国，大家肃听，佛说如是云云。出了山门，跨下梯阶，",
+            "target_context": "请李培恩院长 (7) 向全体僧徒演说。请他教以公民常识，际此壮丁训练举行之时，如何致力国防，宣劳党国，大家肃听，佛说如是云云。出了山门，跨下梯阶，"
+          },
+          {
+            "pair_id": "pair_a565d0d0e92547dcaa55dbc108f2d10b",
+            "segment_id": "seg_b7a9bf62baae48c9bde3cca62f2a9e38",
+            "work_title": "【第贰卷】衷情难抑",
+            "chapter": "第［016］封 欢喜",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "有计划的人，我不知是谁，大概是一位蠢货，一定。理想的人生，应当充满着神来的笔，那才酣畅有劲。计划，即使实现了也没趣。祝福你。 告诉我几时开学，我将",
+            "target_context": "有计划的人，我不知是谁，大概是一位蠢货，一定。理想的人生，应当充满着神来之笔，那才酣畅有劲。计划，即使实现了也没趣。祝福你。 告诉我几时开学，我将"
+          },
+          {
+            "pair_id": "pair_e2f3caa3cd89483db48b2d1a11ef2d72",
+            "segment_id": "seg_800f49e22b9848b08b21da6c2b3b8564",
+            "work_title": "【第贰卷】衷情难抑",
+            "chapter": "第［035］封 看剧",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "室里，听着乐声，椅子整整齐齐地摇摆起来，终于溜了出去），以及一切人物性格的歌剧化，都有类于阿丽思的奇境。然后海面起了波浪，拿破仑的黑影在朦胧中出现",
+            "target_context": "室里，听着乐声，椅子整整齐齐地摇摆起来，终于溜了出去），以及一切人物性格之歌剧化，都有类于阿丽思的奇境。于是海面起了波浪，拿破仑的黑影在朦胧中出现"
+          },
+          {
+            "pair_id": "pair_2c7135c473744143955e3615f8d5683b",
+            "segment_id": "seg_e4e36c7cdc9246acb1b94cfcd9053696",
+            "work_title": "【第叁卷】拌嘴抬杠",
+            "chapter": "第［049］封 怨你",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "抒情",
+              "景物",
+              "议论"
+            ],
+            "modern_context": "儿！ 如果穷人都肯自杀，那么许多社会问题，都可不解决而自解决，我以为方今的世，实有提倡自杀的必要。 总之你太不好，我这样不快活！ 再没有好日子过了",
+            "target_context": "儿！ 如果穷人都肯自杀，那么许多社会问题，都可不解决而自解决，我以为方今之世，实有提倡自杀的必要。 总之你太不好，我这样不快活！ 再没有好日子过了"
+          },
+          {
+            "pair_id": "pair_c5a493d1bcb6493382f09111b3e594c1",
+            "segment_id": "seg_1a7c730eeb9945678b4e22452103764e",
+            "work_title": "【第拾卷】命定爱你",
+            "chapter": "第［200］封 渺茫",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "经写出的信再要向人讨还，那种是不男子气的举动，我不会的。你的信我也不会藏的名山，等我们友谊破裂的时候，我会把它们一起毁掉，要是我们到死都是好朋友，",
+            "target_context": "经写出的信再要向人讨还，那种是不男子气的举动，我不会的。你的信我也不会藏之名山，等我们友谊破裂的时候，我会把它们一起毁掉，要是我们到死都是好朋友，"
+          },
+          {
+            "pair_id": "pair_78093865216f4561a898dc5c3212b9b6",
+            "segment_id": "seg_94acc7115fff4a6aad582d188c3773dd",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［071］封 秋风",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "气。绝句第一首可。第二首第三句不合律，末句庸劣。 我有些悲哀，是茫茫生世的感，觉得全然是多余的生存着，对谁都没有用处。捱着活吧。 你仍肯为我祈祷吗",
+            "target_context": "气。绝句第一首可。第二首第三句不合律，末句庸劣。 我有些悲哀，是茫茫生世之感，觉得全然是多余的生存着，对谁都没有用处。捱着活吧。 你仍肯为我祈祷吗"
+          },
+          {
+            "pair_id": "pair_73e49bc23ca04a9b9fe32dc41c68e1c7",
+            "segment_id": "seg_adb0e8adac6742db8114afb17fc4b525",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［077］封 乏味",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "不发，如果别人问我什么，就用最简短的字句回答，能用点头摇头或笑笑代替则以的代替。我总想不出人为什么要讲那些毫无意义毫无必要的“你好”、“忙不”、“",
+            "target_context": "不发，如果别人问我什么，便用最简短的字句回答，能用点头摇头或笑笑代替则以之代替。我总想不出人为什么要讲那些毫无意义毫无必要的“你好”、“忙不”、“"
+          },
+          {
+            "pair_id": "pair_73e49bc23ca04a9b9fe32dc41c68e1c7",
+            "segment_id": "seg_adb0e8adac6742db8114afb17fc4b525",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［077］封 乏味",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "类的话。 只有你好像和所有的人完全不同，也许你不会知道，我和你在一起时较的和别人在一起时要活泼得多。与举世绝缘的我，只有你能在我身上引起感应。 建",
+            "target_context": "类的话。 只有你好像和所有的人完全不同，也许你不会知道，我和你在一起时较之和别人在一起时要活泼得多。与举世绝缘的我，只有你能在我身上引起感应。 建"
+          },
+          {
+            "pair_id": "pair_e95be23ea8d541be9bc1cba093ed6322",
+            "segment_id": "seg_8afefc1396684339aa3a6d985be28757",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［084］封 阿Q",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "、左右不过是铺张一些巨大的场面，比之《罗宫春色》和以前的《十诫》、《万王的王》是较失败的一张，因为缺少情绪上的力量，据说是。附近的小戏院里映《狂风",
+            "target_context": "、左右不过是铺张一些巨大的场面，比之《罗宫春色》和以前的《十诫》、《万王之王》是较失败的一张，因为缺少情绪上的力量，据说是。附近的小戏院里映《狂风"
+          },
+          {
+            "pair_id": "pair_ed1c7fc597434ef8aaafe72030e11b05",
+            "segment_id": "seg_dd3446ec99e74b79a6d132b11c52bc82",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［089］封 答问",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "抒情",
+              "景物",
+              "议论"
+            ],
+            "modern_context": "不应该心满意足了吗？这世上，寂寞的人，心灵饥饿的人，是多到无可胜计哪，比的他们，你算是特别幸福的了。 （受了恭维，很快活）所以，我总不承认我是pe",
+            "target_context": "不应该心满意足了吗？这世上，寂寞的人，心灵饥饿的人，是多到无可胜计哪，比之他们，你算是特别幸福的了。 （受了恭维，很快活）所以，我总不承认我是pe"
+          },
+          {
+            "pair_id": "pair_bed9a069756c4920b49ca40e3c7ab984",
+            "segment_id": "seg_2d671a5d1f5d4835bba580a69c3c33ca",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［177］封 梦你",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "不像从前那样荏弱相，肌肤也似乎结实得多了。你的脸是那么明净那么慈爱，像秋的晴空那样地，像春的白云那样地，一个可以羽翼我的母亲，看得我哭了，我眼中并",
+            "target_context": "不像从前那样荏弱相，肌肤也似乎结实得多了。你的脸是那么明净那么慈爱，像秋之晴空那样地，像春之白云那样地，一个可以羽翼我的母亲，看得我哭了，我眼中并"
+          },
+          {
+            "pair_id": "pair_bed9a069756c4920b49ca40e3c7ab984",
+            "segment_id": "seg_2d671a5d1f5d4835bba580a69c3c33ca",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［177］封 梦你",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "，肌肤也似乎结实得多了。你的脸是那么明净那么慈爱，像秋的晴空那样地，像春的白云那样地，一个可以羽翼我的母亲，看得我哭了，我眼中并没有泪，但觉得我的",
+            "target_context": "，肌肤也似乎结实得多了。你的脸是那么明净那么慈爱，像秋之晴空那样地，像春之白云那样地，一个可以羽翼我的母亲，看得我哭了，我眼中并没有泪，但觉得我的"
+          }
+        ],
+        "pair_ids": [
+          "pair_09e9a50b9a354541b01c3ab77b93b56c",
+          "pair_2c7135c473744143955e3615f8d5683b",
+          "pair_73e49bc23ca04a9b9fe32dc41c68e1c7",
+          "pair_78093865216f4561a898dc5c3212b9b6",
+          "pair_856506a9b94648f189a3983e0975cb8f",
+          "pair_9a478aa3d27a4466978a578e2fc82ca7",
+          "pair_a565d0d0e92547dcaa55dbc108f2d10b",
+          "pair_b7668e1146c148b0aefbd29364efe7d3",
+          "pair_bed9a069756c4920b49ca40e3c7ab984",
+          "pair_c2eade35f42646f5a3f36c0f362c4bd5",
+          "pair_c5a493d1bcb6493382f09111b3e594c1",
+          "pair_c9eac2e4a08b48f9b660efa054976e1a",
+          "pair_d44a31ff619a4879ac4b24d04eafb8ec",
+          "pair_e2f3caa3cd89483db48b2d1a11ef2d72",
+          "pair_e4dd5ca8f91644d0910833aa31eba0de",
+          "pair_e95be23ea8d541be9bc1cba093ed6322",
+          "pair_ebe76e92eb2943a9beb267caa0e80f7d",
+          "pair_ed1c7fc597434ef8aaafe72030e11b05",
+          "pair_f494a4b58fda4a028787376ea8e58153",
+          "pair_fb3ab054b6dd4a0db1c0e1bfc5f76e7d"
+        ],
+        "works": [
+          "【第伍卷】畅聊人生",
+          "【第叁卷】拌嘴抬杠",
+          "【第拾卷】命定爱你",
+          "【第拾壹卷】爱至永恒",
+          "【第拾肆卷】爱的牵挂",
+          "【第捌卷】爱到深处",
+          "【第玖卷】红颜知己",
+          "【第肆卷】刻骨相思",
+          "【第贰卷】衷情难抑",
+          "【第陆卷】切磋诗词"
+        ],
+        "verification": {
+          "probe": "么当我正在写些什么之时我将不知道我已",
+          "verified_at": "2026-11-20T14:37:12+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_f1514be6b3a94a1fb130f09c1de7f6b8",
+          "matched_locator": {
+            "work": "【第拾壹卷】爱至永恒",
+            "chapter": "第［219］封 秘书",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": true
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:12+00:00"
+    },
+    {
+      "id": "rule_b64b2d59b698419285067f8b3fdd4e4e",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-002",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“就”→“便”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“就”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天便会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+      "modern_example": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天就会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+      "source_work": "【第拾肆卷】爱的牵挂",
+      "source_chapter": "第［304］封 拼命",
+      "source_page": "1",
+      "source_segment_id": "seg_84894ac07f4245228f9ce1c484f6f299",
+      "support_count": 13,
+      "distinct_works": 7,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_33c7ad16ae8e44a480dff0c0920999ff",
+          "segment_id": "seg_260ef56e019e4b53b8bb1afe304f1fad",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［213］封 蠢话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。 郑天然寄了",
+          "target_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_23a3e25cc4c04be7bb75fbf61c59820f",
+          "segment_id": "seg_69066d363f564ca2bc8a4850b1a8d3a7",
+          "work_title": "【第贰卷】衷情难抑",
+          "chapter": "第［029］封 负气",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理"
+          ],
+          "modern_context": "，将来也不会待你好，这样也许你可以安心一点。交朋友无非是多事，因为交朋友就要好，而你是不愿别人跟你要好的。现在我很相信你不时提说的那一句话，男女间",
+          "target_context": "本来是不该再写这信了，因为昨夜气了一夜，原谅我没有人可以告诉。 话太多，实",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "verified_multi_work",
+      "confidence": 0.82,
+      "status": "verified",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "就",
+        "target_span": "便",
+        "occurrences": [
+          {
+            "pair_id": "pair_fe0b399ac237486aa0ffe489afe67bfa",
+            "segment_id": "seg_50e5c28196c64a1695d525d9590321e2",
+            "work_title": "【第拾肆卷】爱的牵挂",
+            "chapter": "第［304］封 拼命",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天就会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。",
+            "target_context": "于我的职业，我希望我以后再不要批评任何人或作品或思想，今天说过的话，明天便会翻悔，而且总是那么幼稚浅薄。 要睡了，因为希望明天早点起来好做点工作。"
+          },
+          {
+            "pair_id": "pair_2c7135c473744143955e3615f8d5683b",
+            "segment_id": "seg_e4e36c7cdc9246acb1b94cfcd9053696",
+            "work_title": "【第叁卷】拌嘴抬杠",
+            "chapter": "第［049］封 怨你",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "抒情",
+              "景物",
+              "议论"
+            ],
+            "modern_context": "见了苏女十，照理一年不见了应该寒暄几句，可是她间我那里去，我想不出答案，就失神似的说回去，她似乎觉得这话有点可笑，我只向她笑笑，一切全是滑稽。 愿",
+            "target_context": "见了苏女十，照理一年不见了应该寒暄几句，可是她间我那里去，我想不出答案，便失神似的说回去，她似乎觉得这话有点可笑，我只向她笑笑而已，一切全是滑稽。"
+          },
+          {
+            "pair_id": "pair_93b7a20ce0074f319bb8e7485ce24163",
+            "segment_id": "seg_73543161208d4418b1ffdb3cd51e3b85",
+            "work_title": "【第叁卷】拌嘴抬杠",
+            "chapter": "第［056］封 恶梦",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情"
+            ],
+            "modern_context": "是在暗中操纵着，逢时节祭辰，你必须向那些既不认识，又无感情的的祖先下拜，就是屈服的象征。他们说我非讨老婆不可，并非为我个人的幸福打算，只因为我是大",
+            "target_context": "是在暗中操纵着，逢时节祭辰，你必须向那些既不认识，又无感情的的祖先下拜，便是屈服的象征。他们说我非讨老婆不可，并非为我个人的幸福打算，只因为我是大"
+          },
+          {
+            "pair_id": "pair_73e49bc23ca04a9b9fe32dc41c68e1c7",
+            "segment_id": "seg_adb0e8adac6742db8114afb17fc4b525",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［077］封 乏味",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "，回到斗室里剥去衣裳（我不想对你讲究无聊的礼貌，一定要衣冠端正而写信），就在纸上写上了好人两个字，这光景正像受了委屈的孩子扑到娘怀里就哇的一声哭起",
+            "target_context": "，回到斗室里剥去衣裳（我不想对你讲究无聊的礼貌，一定要衣冠端正而写信），便在纸上写上了好人两个字，这光景正像受了委屈的孩子扑到娘怀里便哇的一声哭起"
+          },
+          {
+            "pair_id": "pair_73e49bc23ca04a9b9fe32dc41c68e1c7",
+            "segment_id": "seg_adb0e8adac6742db8114afb17fc4b525",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［077］封 乏味",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "正而写信），就在纸上写上了好人两个字，这光景正像受了委屈的孩子扑到娘怀里就哇的一声哭起来一样，除了这我也想不出什么安慰自己的办法了。 委屈是并没有",
+            "target_context": "正而写信），便在纸上写上了好人两个字，这光景正像受了委屈的孩子扑到娘怀里便哇的一声哭起来一样，除了这我也想不出什么安慰自己的办法了。 委屈是并没有"
+          },
+          {
+            "pair_id": "pair_73e49bc23ca04a9b9fe32dc41c68e1c7",
+            "segment_id": "seg_adb0e8adac6742db8114afb17fc4b525",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［077］封 乏味",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "学，我倒觉得说不出的生疏；坐在那里，尽可能地一言不发，如果别人问我什么，就用最简短的字句回答，能用点头摇头或笑笑代替则以的代替。我总想不出人为什么",
+            "target_context": "学，我却觉得说不出的生疏；坐在那里，尽可能地一言不发，如果别人问我什么，便用最简短的字句回答，能用点头摇头或笑笑代替则以之代替。我总想不出人为什么"
+          },
+          {
+            "pair_id": "pair_e95be23ea8d541be9bc1cba093ed6322",
+            "segment_id": "seg_8afefc1396684339aa3a6d985be28757",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［084］封 阿Q",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "梦想着在天堂里和她在一起。反正天堂并没有这回事，只要生前自己骗得过自己，就是精神上的胜利了。我说这样的人，非常受用。 真是从心底里感谢你给我的那两",
+            "target_context": "梦想着在天堂里和她在一起。横竖天堂并没有这回事，只要生前自己骗得过自己，便是精神上的胜利了。我说这样的人，非常受用。 真是从心底里感谢你给我的那两"
+          },
+          {
+            "pair_id": "pair_e95be23ea8d541be9bc1cba093ed6322",
+            "segment_id": "seg_8afefc1396684339aa3a6d985be28757",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［084］封 阿Q",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "诗歌已至绝路，戏剧少人顾问，小说方面，还有一批能写的人，可是作家一成名，就好像不能再进步了的样子。过时的作家写出来的东西几乎没一篇不讨厌。 前夜去",
+            "target_context": "诗歌已至绝路，戏剧少人顾问，小说方面，还有一批能写的人，可是作家一成名，便好像不能再进步了的样子。过时的作家写出来的东西几乎没一篇不讨厌。 前夜去"
+          },
+          {
+            "pair_id": "pair_c2eade35f42646f5a3f36c0f362c4bd5",
+            "segment_id": "seg_43e4e3dd47df4d21af3ce5808f386bc5",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［184］封 科学",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "迷信和科学，截然是不能走拢的两件事，如果人迷信了科学，那么他所迷信的科学就不成其为科学。科学只是真理的探求者，并不是真理的自身。至于科学方法，并非",
+            "target_context": "迷信和科学，截然是不能走拢的两件事，如果人迷信了科学，那么他所迷信的科学便不成其为科学。科学只是真理的探求者，并不是真理的自身。至于科学方法，并非"
+          },
+          {
+            "pair_id": "pair_c2eade35f42646f5a3f36c0f362c4bd5",
+            "segment_id": "seg_43e4e3dd47df4d21af3ce5808f386bc5",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［184］封 科学",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "归为一类要合理得多，因为前者是科学的。一加一等于二是一种常识，也许它并不就是真理，但如果我们把一这符号代替·，把二代替··，把三代替···，那么说",
+            "target_context": "归为一类要合理得多，因为前者是科学的。一加一等于二是一种常识，也许它并不便是真理，但如果我们把一这符号代替·，把二代替··，把三代替···，那么说"
+          },
+          {
+            "pair_id": "pair_d44a31ff619a4879ac4b24d04eafb8ec",
+            "segment_id": "seg_9de6bd91c8924c9c985ed1b5f9580af9",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［114］封 电影",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "马路是小报，霞飞路是画报，北四川路是《论语》、《人间世》。 昨天一下火车就去看电影，华雷斯皮莱的《自由万岁》，这是张难得的片子，我勉强使眼泪不流下",
+            "target_context": "马路是小报，霞飞路是画报，北四川路是《论语》、《人间世》。 昨天一下火车便去看电影，华雷斯皮莱的《自由万岁》，这是张难得的片子，我勉强使眼泪不流下"
+          },
+          {
+            "pair_id": "pair_856506a9b94648f189a3983e0975cb8f",
+            "segment_id": "seg_b0d3570e32734bfab4be4711db224b0e",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［120］封 生熟",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "，越未曾恋爱过的心越跳得厉害，它会从胸脯中一直跳出口里，因此有许多人一来就要说我爱你。固然就是我爱你也得加以审判，有的人不过是别有企图，或者不负责",
+            "target_context": "，越未曾恋爱过的心越跳得厉害，它会从胸脯中一直跳出口里，因此有许多人一来便要说我爱你。固然就是我爱你也得加以审判，有的人不过是别有企图，或者不负责"
+          },
+          {
+            "pair_id": "pair_856506a9b94648f189a3983e0975cb8f",
+            "segment_id": "seg_b0d3570e32734bfab4be4711db224b0e",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［120］封 生熟",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "鸡要煮得嫩，但煮得嫩不就是半生不熟，最好是恰到火候，熟而不过于熟，过于熟就会老，会枯，会焦。所谓过犹不及，过即是太老，不及即是半生不熟。同样所谓思",
+            "target_context": "鸡要煮得嫩，但煮得嫩不就是半生不熟，最好是恰到火候，熟而不过于熟，过于熟便会老，会枯，会焦。所谓过犹不及，过即是太老，不及即是半生不熟。同样所谓思"
+          },
+          {
+            "pair_id": "pair_856506a9b94648f189a3983e0975cb8f",
+            "segment_id": "seg_b0d3570e32734bfab4be4711db224b0e",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［120］封 生熟",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "前者完全是政策关系，或阳左此而阴就彼，或阴左此而阳就彼，运用得十分圆滑，就能两面讨好。",
+            "target_context": "前者完全是政策关系，或阳左此而阴就彼，或阴左此而阳就彼，运用得十分圆滑，便能两面讨好。"
+          },
+          {
+            "pair_id": "pair_19a69c35f9e34693b2e8f79db217c3f4",
+            "segment_id": "seg_22629a0e4eda4a3998d5eb7c4edf1c01",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［126］封 鬼脸",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "预备就做工，明天要做整天的工，晚上想早点睡，使精力充足一些，后天钱到手，就到外头去吃夜饭看影戏，自己请客，到十点钟回家。想想看多惨，一星期做了六十",
+            "target_context": "预备就做工，明天要做整天的工，晚上想早点睡，使精力充足一些，后天钱到手，便到外头去吃夜饭看影戏，自己请客，到十点钟回家。想想看多惨，一星期做了六十"
+          }
+        ],
+        "pair_ids": [
+          "pair_09e9a50b9a354541b01c3ab77b93b56c",
+          "pair_19a69c35f9e34693b2e8f79db217c3f4",
+          "pair_2c7135c473744143955e3615f8d5683b",
+          "pair_514d6a6ef64648cfade3ca039beda9e1",
+          "pair_73e49bc23ca04a9b9fe32dc41c68e1c7",
+          "pair_856506a9b94648f189a3983e0975cb8f",
+          "pair_93b7a20ce0074f319bb8e7485ce24163",
+          "pair_b7668e1146c148b0aefbd29364efe7d3",
+          "pair_c2eade35f42646f5a3f36c0f362c4bd5",
+          "pair_d44a31ff619a4879ac4b24d04eafb8ec",
+          "pair_e95be23ea8d541be9bc1cba093ed6322",
+          "pair_f494a4b58fda4a028787376ea8e58153",
+          "pair_fe0b399ac237486aa0ffe489afe67bfa"
+        ],
+        "works": [
+          "【第伍卷】畅聊人生",
+          "【第叁卷】拌嘴抬杠",
+          "【第拾肆卷】爱的牵挂",
+          "【第捌卷】爱到深处",
+          "【第玖卷】红颜知己",
+          "【第肆卷】刻骨相思",
+          "【第陆卷】切磋诗词"
+        ],
+        "verification": {
+          "probe": "思想今天说过的话明天便会翻悔而且总是",
+          "verified_at": "2026-11-20T14:37:14+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_84894ac07f4245228f9ce1c484f6f299",
+          "matched_locator": {
+            "work": "【第拾肆卷】爱的牵挂",
+            "chapter": "第［304］封 拼命",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": true
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:14+00:00"
+    },
+    {
+      "id": "rule_bc35d5d5c9584c7d8b64400dbac65d77",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-003",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“但是”→“然而”",
+      "trigger_scene": "叙述",
+      "input_features": "普通中文片段包含“但是”；常见场景：叙述。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“但是”按目标语料习惯重组为“然而”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+      "modern_example": "，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+      "source_work": "【第拾壹卷】爱至永恒",
+      "source_chapter": "第［219］封 秘书",
+      "source_page": "1",
+      "source_segment_id": "seg_f1514be6b3a94a1fb130f09c1de7f6b8",
+      "support_count": 9,
+      "distinct_works": 7,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_bed9a069756c4920b49ca40e3c7ab984",
+          "segment_id": "seg_2d671a5d1f5d4835bba580a69c3c33ca",
+          "work_title": "【第玖卷】红颜知己",
+          "chapter": "第［177］封 梦你",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "着欢迎我，特为我开映卓别林的影片，你同着张荃也来了。我很想坐在你的身旁，但是座位都已占据满了，然后他们把我葬在坟墓里，连着坟墓把我扛到你的跟前。我可",
+          "target_context": "星期日，今天我比平日早起半点钟，开开窗，先让外面的冷风洗我那留着泪痕的脸，默",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_514d6a6ef64648cfade3ca039beda9e1",
+          "segment_id": "seg_bbd0057b145a44499f04f8b49aa7d614",
+          "work_title": "【第伍卷】畅聊人生",
+          "chapter": "四、我叫任铭善到我家来玩，他想了好几天，终于决定不来。",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "然那时我们不会认它们为过失。 不要自寻烦恼，最好，我知道你很懂得这意思。但是在必要的时候，无事可做的时候，不那样心里就是空虚得那样的时候，仍不妨寻寻",
+          "target_context": "苦笑而已，云何哉。 看见太阳，心里便有了春天，天气真有暖意，即使不怎样暖（否",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "verified_multi_work",
+      "confidence": 0.82,
+      "status": "verified",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "但是",
+        "target_span": "然而",
+        "occurrences": [
+          {
+            "pair_id": "pair_9a478aa3d27a4466978a578e2fc82ca7",
+            "segment_id": "seg_196a24708b974b03985d7ad382a9253d",
+            "work_title": "【第拾壹卷】爱至永恒",
+            "chapter": "第［219］封 秘书",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写",
+            "target_context": "，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写"
+          },
+          {
+            "pair_id": "pair_fe0b399ac237486aa0ffe489afe67bfa",
+            "segment_id": "seg_50e5c28196c64a1695d525d9590321e2",
+            "work_title": "【第拾肆卷】爱的牵挂",
+            "chapter": "第［304］封 拼命",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "式，也许起初男人大大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。但是我看嘉宝的戏，倒常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶",
+            "target_context": "式，也许起初男人大大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。然而我看嘉宝的戏，却常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶"
+          },
+          {
+            "pair_id": "pair_a565d0d0e92547dcaa55dbc108f2d10b",
+            "segment_id": "seg_b7a9bf62baae48c9bde3cca62f2a9e38",
+            "work_title": "【第贰卷】衷情难抑",
+            "chapter": "第［016］封 欢喜",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "说冬天容易过，渴望着信来的时候，每一分钟是一个世纪，每一点钟是一个无穷。但是想着你是幸福的在家里，竚念的心，也总算有了安慰。 你不会责备我说过的那些",
+            "target_context": "说冬天容易过，渴望着信来的时候，每一分钟是一个世纪，每一点钟是一个无穷。然而想着你是幸福的在家里，竚念的心，也总算有了安慰。 你不会责备我说过的那些"
+          },
+          {
+            "pair_id": "pair_a3329efd17ad4b22822b3b69a18e6173",
+            "segment_id": "seg_6589b84c84ca4fc3bf4a99680fe98be7",
+            "work_title": "【第贰卷】衷情难抑",
+            "chapter": "第［023］封 耍赖",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "天好像是很冷是不是？你有没有吱吱叫？ 因为……虽则……但是……所以……但是……然后……哈哈哈！ 做人顶好不要发表任何意见，是不是？ 我不懂你为什么",
+            "target_context": "天好像是很冷是不是？你有没有吱吱叫？ 因为……虽则……但是……所以……然而……于是……哈哈哈！ 做人顶好不要发表任何意见，是不是？ 我不懂你为什么"
+          },
+          {
+            "pair_id": "pair_6fd390ac7f674d1bbbd1ce41fdd9fe25",
+            "segment_id": "seg_7f70fa0bbaf340c1a91dc06f06716044",
+            "work_title": "【第叁卷】拌嘴抬杠",
+            "chapter": "第［042］封 无望",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "，或者就是全无思虑的，在一两点钟内给朋友写一封无所不谈的随笔的信的悠暇。但是我的心是那么空虚又那么惶惑，那么寂寞又那么懒。实在我有许多偶然触及的思想",
+            "target_context": "，或者就是全无思虑的，在一两点钟内给朋友写一封无所不谈的随笔的信的悠暇。然而我的心是那么空虚又那么惶惑，那么寂寞又那么懒。实在我有许多偶然触及的思想"
+          },
+          {
+            "pair_id": "pair_6fd390ac7f674d1bbbd1ce41fdd9fe25",
+            "segment_id": "seg_7f70fa0bbaf340c1a91dc06f06716044",
+            "work_title": "【第叁卷】拌嘴抬杠",
+            "chapter": "第［042］封 无望",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "在我有许多偶然触及的思想，一些偶然忆起的琐事，我闷得很，我很需要告诉你，但是总似乎没有气力把这些搬到纸上。给你写信是乐事也是苦事，我也说不出我是如何",
+            "target_context": "在我有许多偶然触及的思想，一些偶然忆起的琐事，我闷得很，我很需要告诉你，然而总似乎没有气力把这些搬到纸上。给你写信是乐事也是苦事，我也说不出我是如何"
+          },
+          {
+            "pair_id": "pair_e95be23ea8d541be9bc1cba093ed6322",
+            "segment_id": "seg_8afefc1396684339aa3a6d985be28757",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［084］封 阿Q",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "女郎是他的爱人，但他并不是她的爱人，因此你可以知道他们的是一种什么关系。但是他是个乐观的人，他说，她不过是嘴里说不爱我，其实心里是很爱很爱的；因此他",
+            "target_context": "女郎是他的爱人，但他并不是她的爱人，因此你可以知道他们的是一种什么关系。然而他是个乐观的人，他说，她不过是嘴里说不爱我，其实心里是很爱很爱的；因此他"
+          },
+          {
+            "pair_id": "pair_d44a31ff619a4879ac4b24d04eafb8ec",
+            "segment_id": "seg_9de6bd91c8924c9c985ed1b5f9580af9",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［114］封 电影",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "国影片的拖拖沓沓的老毛病推想起来，这么纷繁的头绪准得演上一整天才演得完，但是看下去是多么无精打采啊！同样的题材，《三个摩登女性》确不愧是成功的优秀作",
+            "target_context": "国影片的拖拖沓沓的老毛病推想起来，这么纷繁的头绪准得演上一整天才演得完，然而看下去是多么无精打采啊！同样的题材，《三个摩登女性》确不愧是成功的优秀作"
+          },
+          {
+            "pair_id": "pair_856506a9b94648f189a3983e0975cb8f",
+            "segment_id": "seg_b0d3570e32734bfab4be4711db224b0e",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［120］封 生熟",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "由心里跳出来的。 再论客气问题，我以为客气固然是文明社会所少不来的工具，但是客气也者，不过是礼貌上的虚伪，和实际的谦逊并不是一件东西，凡面子上越客气",
+            "target_context": "由心里跳出来的。 再论客气问题，我以为客气固然是文明社会所少不来的工具，然而客气也者，不过是礼貌上的虚伪，和实际的谦逊并不是一件东西，凡面子上越客气"
+          },
+          {
+            "pair_id": "pair_856506a9b94648f189a3983e0975cb8f",
+            "segment_id": "seg_b0d3570e32734bfab4be4711db224b0e",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［120］封 生熟",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "在处世上仍然有很大的用处。调和、折衷、妥协的人都可以说是你所谓的聪明人，但是你要明白，调和、折衷、妥协并不就是半生不熟，前者完全是政策关系，或阳左此",
+            "target_context": "在处世上仍然有很大的用处。调和、折衷、妥协的人都可以说是你所谓的聪明人，然而你要明白，调和、折衷、妥协并不就是半生不熟，前者完全是政策关系，或阳左此"
+          },
+          {
+            "pair_id": "pair_09e9a50b9a354541b01c3ab77b93b56c",
+            "segment_id": "seg_aa69310ff90149f782c5859074812bde",
+            "work_title": "【第捌卷】爱到深处",
+            "chapter": "第［155］封 幼稚",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "做事情了。 我很渴想着做一个幸福的梦，一个和你在一块儿亲爱地生活着的梦，但是无论在现实生活中或想像里，都不曾有过这种经验，因此我再没有得到这样一个梦",
+            "target_context": "做事情了。 我很渴想着做一个幸福的梦，一个和你在一块儿亲爱地生活着的梦，然而无论在现实生活中或想像里，都不曾有过这种经验，因此我再没有得到这样一个梦"
+          }
+        ],
+        "pair_ids": [
+          "pair_09e9a50b9a354541b01c3ab77b93b56c",
+          "pair_6fd390ac7f674d1bbbd1ce41fdd9fe25",
+          "pair_856506a9b94648f189a3983e0975cb8f",
+          "pair_9a478aa3d27a4466978a578e2fc82ca7",
+          "pair_a3329efd17ad4b22822b3b69a18e6173",
+          "pair_a565d0d0e92547dcaa55dbc108f2d10b",
+          "pair_d44a31ff619a4879ac4b24d04eafb8ec",
+          "pair_e95be23ea8d541be9bc1cba093ed6322",
+          "pair_fe0b399ac237486aa0ffe489afe67bfa"
+        ],
+        "works": [
+          "【第叁卷】拌嘴抬杠",
+          "【第拾壹卷】爱至永恒",
+          "【第拾肆卷】爱的牵挂",
+          "【第捌卷】爱到深处",
+          "【第肆卷】刻骨相思",
+          "【第贰卷】衷情难抑",
+          "【第陆卷】切磋诗词"
+        ],
+        "verification": {
+          "probe": "业已写些什么之后然而我正要写了我正在",
+          "verified_at": "2026-11-20T14:37:16+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_f1514be6b3a94a1fb130f09c1de7f6b8",
+          "matched_locator": {
+            "work": "【第拾壹卷】爱至永恒",
+            "chapter": "第［219］封 秘书",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": true
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:16+00:00"
+    },
+    {
+      "id": "rule_9d15b49f8a3047c6ab2d43cfd66d2819",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-004",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“倒”→“却”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“倒”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“倒”按目标语料习惯重组为“却”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。然而我看嘉宝的戏，却常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+      "modern_example": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。但是我看嘉宝的戏，倒常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+      "source_work": "【第拾肆卷】爱的牵挂",
+      "source_chapter": "第［304］封 拼命",
+      "source_page": "1",
+      "source_segment_id": "seg_6847338719574550b19862e7e29478ac",
+      "support_count": 7,
+      "distinct_works": 6,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_33c7ad16ae8e44a480dff0c0920999ff",
+          "segment_id": "seg_260ef56e019e4b53b8bb1afe304f1fad",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［213］封 蠢话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "可笑的蠢话！ 想要谈谈时局战争一类的话，可是谈不来，不谈了。 如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？ 我待你好，我待",
+          "target_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_c5a493d1bcb6493382f09111b3e594c1",
+          "segment_id": "seg_1a7c730eeb9945678b4e22452103764e",
+          "work_title": "【第拾卷】命定爱你",
+          "chapter": "第［200］封 渺茫",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "我真想死了干净，做傻子太没趣。 放开喉咙喊一阵，倒是很痛快。 你如肯把我的信全部丢了，我一定很感谢你，免得丑话长留，已经写",
+          "target_context": "我真想死了干净，做傻子太没趣。 放开喉咙喊一阵，倒是很痛快。 你如肯把我的",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "verified_multi_work",
+      "confidence": 0.82,
+      "status": "verified",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "倒",
+        "target_span": "却",
+        "occurrences": [
+          {
+            "pair_id": "pair_fe0b399ac237486aa0ffe489afe67bfa",
+            "segment_id": "seg_50e5c28196c64a1695d525d9590321e2",
+            "work_title": "【第拾肆卷】爱的牵挂",
+            "chapter": "第［304］封 拼命",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。但是我看嘉宝的戏，倒常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的",
+            "target_context": "大为女人所吃瘪，但最后女人总是乖乖儿地倒在男人的怀里。然而我看嘉宝的戏，却常会发生她是个男人，而被她所爱的男人是个女人的印象。《茶花女》中扮阿芒的"
+          },
+          {
+            "pair_id": "pair_e2f3caa3cd89483db48b2d1a11ef2d72",
+            "segment_id": "seg_800f49e22b9848b08b21da6c2b3b8564",
+            "work_title": "【第贰卷】衷情难抑",
+            "chapter": "第［035］封 看剧",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "的形式，虽然不过是love story (34) ，又有一点政治的意味，倒处理得似童话一样美丽，充满令人愉快的诗趣，和一般好莱坞的影片不同。丽琳在",
+            "target_context": "的形式，虽然不过是love story (34) ，又有一点政治的意味，却处理得似童话一样美丽，充满令人愉快的诗趣，和一般好莱坞的影片不同。丽琳在"
+          },
+          {
+            "pair_id": "pair_73e49bc23ca04a9b9fe32dc41c68e1c7",
+            "segment_id": "seg_adb0e8adac6742db8114afb17fc4b525",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［077］封 乏味",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "总是格外厌世的。今晚是本级在上海的同学欢送陈尧圣出国，虽然都是老同学，我倒觉得说不出的生疏；坐在那里，尽可能地一言不发，如果别人问我什么，就用最简",
+            "target_context": "总是格外厌世的。今晚是本级在上海的同学欢送陈尧圣出国，虽然都是老同学，我却觉得说不出的生疏；坐在那里，尽可能地一言不发，如果别人问我什么，便用最简"
+          },
+          {
+            "pair_id": "pair_bed9a069756c4920b49ca40e3c7ab984",
+            "segment_id": "seg_2d671a5d1f5d4835bba580a69c3c33ca",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［177］封 梦你",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "满足，你微笑着安慰我。跑出去吃饭，我弟弟们面前都是一碗满满的肉丝炒饭，我倒只有一碗白饭，我待要叽咕，你悄悄地对我说，“不要吵，你就吃白饭好了”，我",
+            "target_context": "满足，你微笑着安慰我。跑出去吃饭，我弟弟们面前都是一碗满满的肉丝炒饭，我却只有一碗白饭，我待要叽咕，你悄悄地对我说，“不要吵，你就吃白饭好了”，我"
+          },
+          {
+            "pair_id": "pair_c2eade35f42646f5a3f36c0f362c4bd5",
+            "segment_id": "seg_43e4e3dd47df4d21af3ce5808f386bc5",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［184］封 科学",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "他们是心地十分纯洁，而不免有些幼稚和夸大狂。但对于非难苏联，诋毁它的人，倒感到他们的无耻。 不是有意要跟你冲突，但你论科学的话实不能使我心服，所谓",
+            "target_context": "他们是心地十分纯洁，而不免有些幼稚和夸大狂。但对于非难苏联，诋毁它的人，却感到他们的无耻。 不是有意要跟你冲突，但你论科学的话实不能使我心服，所谓"
+          },
+          {
+            "pair_id": "pair_d44a31ff619a4879ac4b24d04eafb8ec",
+            "segment_id": "seg_9de6bd91c8924c9c985ed1b5f9580af9",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［114］封 电影",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "十分正确。因此想到《香雪海》的导演手法确值得称赞，虽然是那么庸劣的故事，倒是像美丽的小品文一样抒写出来，简单的情节，不多的人物，灵秀的表演，在去年",
+            "target_context": "十分正确。因此想到《香雪海》的导演手法确值得称赞，虽然是那么庸劣的故事，却是像美丽的小品文一样抒写出来，简单的情节，不多的人物，灵秀的表演，在去年"
+          },
+          {
+            "pair_id": "pair_f494a4b58fda4a028787376ea8e58153",
+            "segment_id": "seg_14fec21e0db74ee681f5468688b666ef",
+            "work_title": "【第伍卷】畅聊人生",
+            "chapter": "第［111］封 写意",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "得哭起来，我过意不去，领他到乡野里走，他很快活，虽然似乎很笨，对于大自然倒很敏感，看见骑在牛背上的牧童，很是羡慕，说脱下长衫去做看牛童子，一定很写",
+            "target_context": "得哭起来，我过意不去，领他到乡野里走，他很快活，虽然似乎很笨，对于大自然却很敏感，看见骑在牛背上的牧童，很是羡慕，说脱下长衫去做看牛童子，一定很写"
+          }
+        ],
+        "pair_ids": [
+          "pair_73e49bc23ca04a9b9fe32dc41c68e1c7",
+          "pair_bed9a069756c4920b49ca40e3c7ab984",
+          "pair_c2eade35f42646f5a3f36c0f362c4bd5",
+          "pair_d44a31ff619a4879ac4b24d04eafb8ec",
+          "pair_e2f3caa3cd89483db48b2d1a11ef2d72",
+          "pair_f494a4b58fda4a028787376ea8e58153",
+          "pair_fe0b399ac237486aa0ffe489afe67bfa"
+        ],
+        "works": [
+          "【第伍卷】畅聊人生",
+          "【第拾肆卷】爱的牵挂",
+          "【第玖卷】红颜知己",
+          "【第肆卷】刻骨相思",
+          "【第贰卷】衷情难抑",
+          "【第陆卷】切磋诗词"
+        ],
+        "verification": {
+          "probe": "里然而我看嘉宝的戏却常会发生她是个男",
+          "verified_at": "2026-11-20T14:37:18+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_6847338719574550b19862e7e29478ac",
+          "matched_locator": {
+            "work": "【第拾肆卷】爱的牵挂",
+            "chapter": "第［304］封 拼命",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": true
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:18+00:00"
+    },
+    {
+      "id": "rule_7a6d134792a84530bca55acf155b90b4",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-005",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“然后”→“于是”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“然后”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“然后”按目标语料习惯重组为“于是”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "是很冷是不是？你有没有吱吱叫？ 因为……虽则……但是……所以……然而……于是……哈哈哈！ 做人顶好不要发表任何意见，是不是？ 我不懂你为什么要……你",
+      "modern_example": "是很冷是不是？你有没有吱吱叫？ 因为……虽则……但是……所以……但是……然后……哈哈哈！ 做人顶好不要发表任何意见，是不是？ 我不懂你为什么要……你",
+      "source_work": "【第贰卷】衷情难抑",
+      "source_chapter": "第［023］封 耍赖",
+      "source_page": "1",
+      "source_segment_id": "seg_6589b84c84ca4fc3bf4a99680fe98be7",
+      "support_count": 5,
+      "distinct_works": 4,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [],
+      "evidence_level": "unverified",
+      "confidence": 0.15,
+      "status": "unverified",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "然后",
+        "target_span": "于是",
+        "occurrences": [
+          {
+            "pair_id": "pair_a3329efd17ad4b22822b3b69a18e6173",
+            "segment_id": "seg_6589b84c84ca4fc3bf4a99680fe98be7",
+            "work_title": "【第贰卷】衷情难抑",
+            "chapter": "第［023］封 耍赖",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "是很冷是不是？你有没有吱吱叫？ 因为……虽则……但是……所以……但是……然后……哈哈哈！ 做人顶好不要发表任何意见，是不是？ 我不懂你为什么要……你",
+            "target_context": "是很冷是不是？你有没有吱吱叫？ 因为……虽则……但是……所以……然而……于是……哈哈哈！ 做人顶好不要发表任何意见，是不是？ 我不懂你为什么要……你"
+          },
+          {
+            "pair_id": "pair_e2f3caa3cd89483db48b2d1a11ef2d72",
+            "segment_id": "seg_800f49e22b9848b08b21da6c2b3b8564",
+            "work_title": "【第贰卷】衷情难抑",
+            "chapter": "第［035］封 看剧",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "摆起来，终于溜了出去），以及一切人物性格的歌剧化，都有类于阿丽思的奇境。然后海面起了波浪，拿破仑的黑影在朦胧中出现，一切烟消云散，小女郎立在门边呆望",
+            "target_context": "摆起来，终于溜了出去），以及一切人物性格之歌剧化，都有类于阿丽思的奇境。于是海面起了波浪，拿破仑的黑影在朦胧中出现，一切烟消云散，小女郎立在门边呆望"
+          },
+          {
+            "pair_id": "pair_ed1c7fc597434ef8aaafe72030e11b05",
+            "segment_id": "seg_dd3446ec99e74b79a6d132b11c52bc82",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［089］封 答问",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "抒情",
+              "景物",
+              "议论"
+            ],
+            "modern_context": "放学需钱，要向我告借五块，有趣得很，端整的钢笔字写了满一页，开首是寒暄，然后说我心性倾向悲观，应当怎样求解脱，念佛修行…… 是不是开玩笑的写法？ 不",
+            "target_context": "放学需钱，要向我告借五块，有趣得很，端整的钢笔字写了满一页，开首是寒暄，于是说我心性倾向悲观，应当怎样求解脱，念佛修行…… 是不是开玩笑的写法？ 不"
+          },
+          {
+            "pair_id": "pair_ed1c7fc597434ef8aaafe72030e11b05",
+            "segment_id": "seg_dd3446ec99e74b79a6d132b11c52bc82",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［089］封 答问",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "抒情",
+              "景物",
+              "议论"
+            ],
+            "modern_context": "行…… 是不是开玩笑的写法？ 不，完全是一本正经的，他是个古怪的佛教徒。然后借钱。钱我借不出，五块钱是还有，预备留在身边。去年他也向我借过五块，那时",
+            "target_context": "行…… 是不是开玩笑的写法？ 不，完全是一本正经的，他是个古怪的佛教徒。于是借钱。钱我借不出，五块钱是还有，预备留在身边。去年他也向我借过五块，那时"
+          },
+          {
+            "pair_id": "pair_bed9a069756c4920b49ca40e3c7ab984",
+            "segment_id": "seg_2d671a5d1f5d4835bba580a69c3c33ca",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［177］封 梦你",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "别林的影片，你同着张荃也来了。我很想坐在你的身旁，但是座位都已占据满了，然后他们把我葬在坟墓里，连着坟墓把我扛到你的跟前。我可以隔着坟墓和你说话，但",
+            "target_context": "别林的影片，你同着张荃也来了。我很想坐在你的身旁，但是座位都已占据满了，于是他们把我葬在坟墓里，连着坟墓把我扛到你的跟前。我可以隔着坟墓和你说话，但"
+          },
+          {
+            "pair_id": "pair_15846ef45d1c4aed94eb27da23cd5be3",
+            "segment_id": "seg_c74d41a730924363a6396bea1b8b300f",
+            "work_title": "【第伍卷】畅聊人生",
+            "chapter": "第［104］封 牵挂",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "景物"
+            ],
+            "modern_context": "今天好没有好？昨夜睡得安不安？安安静静，什么都不要想，然后日子会过得很快，一下子就好了。虽是距离隔着我们，但你跟我总是那么近，仿佛",
+            "target_context": "今天好没有好？昨夜睡得安不安？安安静静，什么都不要想，于是日子会过得很快，一下子就好了。虽是距离隔着我们，但你跟我总是那么近，仿佛"
+          }
+        ],
+        "pair_ids": [
+          "pair_15846ef45d1c4aed94eb27da23cd5be3",
+          "pair_a3329efd17ad4b22822b3b69a18e6173",
+          "pair_bed9a069756c4920b49ca40e3c7ab984",
+          "pair_e2f3caa3cd89483db48b2d1a11ef2d72",
+          "pair_ed1c7fc597434ef8aaafe72030e11b05"
+        ],
+        "works": [
+          "【第伍卷】畅聊人生",
+          "【第玖卷】红颜知己",
+          "【第肆卷】刻骨相思",
+          "【第贰卷】衷情难抑"
+        ],
+        "verification": {
+          "probe": "但是所以然而于是哈哈哈做人顶好不要发",
+          "verified_at": "2026-11-20T14:37:20+00:00",
+          "source_verified": false,
+          "match_method": "",
+          "matched_segment_id": "",
+          "matched_locator": {},
+          "reason": "未能在训练集原文中定位 positive_example；规则保留为未验证候选，默认不进入核心提示词。"
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:20+00:00"
+    },
+    {
+      "id": "rule_08a49c60eb9a4323af751a0472dcde5f",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-006",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "衔接/语气增补：“而已”",
+      "trigger_scene": "动作",
+      "input_features": "需要补足句读、语气或衔接的动作场景。",
+      "action": "可按目标语句节奏增加“而已”等衔接或语气成分；不得新增人物、评价、典故或情节。",
+      "positive_example": "去，我想不出答案，便失神似的说回去，她似乎觉得这话有点可笑，我只向她笑笑而已，一切全是滑稽。 愿上帝祝福所有的苦人儿！ 如果穷人都肯自杀，那么许多社",
+      "modern_example": "去，我想不出答案，就失神似的说回去，她似乎觉得这话有点可笑，我只向她笑笑，一切全是滑稽。 愿上帝祝福所有的苦人儿！ 如果穷人都肯自杀，那么许多社",
+      "source_work": "【第叁卷】拌嘴抬杠",
+      "source_chapter": "第［049］封 怨你",
+      "source_page": "1",
+      "source_segment_id": "seg_e4e36c7cdc9246acb1b94cfcd9053696",
+      "support_count": 4,
+      "distinct_works": 3,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [],
+      "evidence_level": "unverified",
+      "confidence": 0.15,
+      "status": "unverified",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "",
+        "target_span": "而已",
+        "occurrences": [
+          {
+            "pair_id": "pair_2c7135c473744143955e3615f8d5683b",
+            "segment_id": "seg_e4e36c7cdc9246acb1b94cfcd9053696",
+            "work_title": "【第叁卷】拌嘴抬杠",
+            "chapter": "第［049］封 怨你",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "抒情",
+              "景物",
+              "议论"
+            ],
+            "modern_context": "去，我想不出答案，就失神似的说回去，她似乎觉得这话有点可笑，我只向她笑笑，一切全是滑稽。 愿上帝祝福所有的苦人儿！ 如果穷人都肯自杀，那么许多社",
+            "target_context": "去，我想不出答案，便失神似的说回去，她似乎觉得这话有点可笑，我只向她笑笑而已，一切全是滑稽。 愿上帝祝福所有的苦人儿！ 如果穷人都肯自杀，那么许多社"
+          },
+          {
+            "pair_id": "pair_56f7902cdde04197933709bb74c2d340",
+            "segment_id": "seg_56bed8ace81b4c1ea2567b93ca647fd6",
+            "work_title": "【第叁卷】拌嘴抬杠",
+            "chapter": "第［062］封 不许",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "许我那样。 P.S.我的自名为“Lucifer”不过是僭窃名号，聊以自娱，但比起你来，确乎我更有做魔鬼的资格，而只好委屈你做天使了。",
+            "target_context": "许我那样。 P.S.我的自名为“Lucifer”不过是僭窃名号，聊以自娱而已，但比起你来，确乎我更有做魔鬼的资格，而只好委屈你做天使了。"
+          },
+          {
+            "pair_id": "pair_4f0574b4f70e41d0a4e75267013948eb",
+            "segment_id": "seg_19803e2d8bd74f69b5aad1793d943c6a",
+            "work_title": "【第拾卷】命定爱你",
+            "chapter": "第［207］封 家事",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "。但在现在，人对于死是一点希望都没有的，痛苦的一生的代价，只是一切的幻灭，死顶多只是一种免罪，天堂的幸福不过是一种妄想，而失去的人是永远失去了的",
+            "target_context": "。但在现在，人对于死是一点希望都没有的，痛苦的一生的代价，只是一切的幻灭而已，死顶多只是一种免罪，天堂的幸福不过是一种妄想，而失去的人是永远失去了的"
+          },
+          {
+            "pair_id": "pair_514d6a6ef64648cfade3ca039beda9e1",
+            "segment_id": "seg_bbd0057b145a44499f04f8b49aa7d614",
+            "work_title": "【第伍卷】畅聊人生",
+            "chapter": "四、我叫任铭善到我家来玩，他想了好几天，终于决定不来。",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "苦笑，云何哉。 看见太阳，心里就有了春天，天气真有暖意，即使不怎样暖（否则室",
+            "target_context": "苦笑而已，云何哉。 看见太阳，心里便有了春天，天气真有暖意，即使不怎样暖（否则室"
+          }
+        ],
+        "pair_ids": [
+          "pair_2c7135c473744143955e3615f8d5683b",
+          "pair_4f0574b4f70e41d0a4e75267013948eb",
+          "pair_514d6a6ef64648cfade3ca039beda9e1",
+          "pair_56f7902cdde04197933709bb74c2d340"
+        ],
+        "works": [
+          "【第伍卷】畅聊人生",
+          "【第叁卷】拌嘴抬杠",
+          "【第拾卷】命定爱你"
+        ],
+        "verification": {
+          "probe": "点可笑我只向她笑笑而已一切全是滑稽愿",
+          "verified_at": "2026-11-20T14:37:21+00:00",
+          "source_verified": false,
+          "match_method": "",
+          "matched_segment_id": "",
+          "matched_locator": {},
+          "reason": "未能在训练集原文中定位 positive_example；规则保留为未验证候选，默认不进入核心提示词。"
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:21+00:00"
+    },
+    {
+      "id": "rule_f4b83359ab1f49febcc64260425c0ec0",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-007",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "衔接/语气增补：“也”",
+      "trigger_scene": "动作",
+      "input_features": "需要补足句读、语气或衔接的动作场景。",
+      "action": "可按目标语句节奏增加“也”等衔接或语气成分；不得新增人物、评价、典故或情节。",
+      "positive_example": "，不知道几时才能托上帝的福再见你一次，今天是风雨凄凄，思想起来好不伤心人也。 舍弟很客气地来信请我端午节到家里去做客人，但要我衣裳穿得楚楚一点，因",
+      "modern_example": "，不知道几时才能托上帝的福再见你一次，今天是风雨凄凄，思想起来好不伤心人。 舍弟很客气地来信请我端午节到家里去做客人，但要我衣裳穿得楚楚一点，因",
+      "source_work": "【第拾壹卷】爱至永恒",
+      "source_chapter": "第［232］封 青梅",
+      "source_page": "1",
+      "source_segment_id": "seg_625beec9bfff41d098d816b194a33ca5",
+      "support_count": 3,
+      "distinct_works": 3,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [],
+      "evidence_level": "unverified",
+      "confidence": 0.15,
+      "status": "unverified",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "",
+        "target_span": "也",
+        "occurrences": [
+          {
+            "pair_id": "pair_a54b1b24cad24360ac3ce66125bba99a",
+            "segment_id": "seg_625beec9bfff41d098d816b194a33ca5",
+            "work_title": "【第拾壹卷】爱至永恒",
+            "chapter": "第［232］封 青梅",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "，不知道几时才能托上帝的福再见你一次，今天是风雨凄凄，思想起来好不伤心人。 舍弟很客气地来信请我端午节到家里去做客人，但要我衣裳穿得楚楚一点，因",
+            "target_context": "，不知道几时才能托上帝的福再见你一次，今天是风雨凄凄，思想起来好不伤心人也。 舍弟很客气地来信请我端午节到家里去做客人，但要我衣裳穿得楚楚一点，因"
+          },
+          {
+            "pair_id": "pair_ed1c7fc597434ef8aaafe72030e11b05",
+            "segment_id": "seg_dd3446ec99e74b79a6d132b11c52bc82",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［089］封 答问",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "抒情",
+              "景物",
+              "议论"
+            ],
+            "modern_context": "义的事，也只能作。一切有为法，如露亦如电。 今天晚上预备如何消磨？ 可怜，本想一头钻到被里翻旧的外国杂志看，可是心里觉得怪无可如何的，想写信给澄",
+            "target_context": "事，也只能作罢了。一切有为法，如露亦如电。 今天晚上预备如何消磨？ 可怜也，本想一头钻到被里翻旧的外国杂志看，可是心里觉得怪无可如何的，想写信给澄"
+          },
+          {
+            "pair_id": "pair_ebe76e92eb2943a9beb267caa0e80f7d",
+            "segment_id": "seg_350514150b034fdbacf6ad90628684ff",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［188］封 无话",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "写信，奈无话说，因无话说，遂不说。务祁恕罪为荷。谅阁下宅心宽厚，必不我责，此则鄙人的所深为盼祷者了。近来天时既冷，气候又寒，务望保重，且希珍摄，",
+            "target_context": "写信，奈无话说，因无话说，遂不说。务祁恕罪为荷。谅阁下宅心宽厚，必不我责也，此则鄙人之所深为盼祷者矣。近来天时既冷，气候又寒，务望保重，且希珍摄，"
+          }
+        ],
+        "pair_ids": [
+          "pair_a54b1b24cad24360ac3ce66125bba99a",
+          "pair_ebe76e92eb2943a9beb267caa0e80f7d",
+          "pair_ed1c7fc597434ef8aaafe72030e11b05"
+        ],
+        "works": [
+          "【第拾壹卷】爱至永恒",
+          "【第玖卷】红颜知己",
+          "【第肆卷】刻骨相思"
+        ],
+        "verification": {
+          "probe": "思想起来好不伤心人也舍弟很客气地来信",
+          "verified_at": "2026-11-20T14:37:23+00:00",
+          "source_verified": false,
+          "match_method": "",
+          "matched_segment_id": "",
+          "matched_locator": {},
+          "reason": "未能在训练集原文中定位 positive_example；规则保留为未验证候选，默认不进入核心提示词。"
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:23+00:00"
+    },
+    {
+      "id": "rule_8425c39f694e460794019bbd69c1a0f2",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-008",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“实在”→“简直”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“实在”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“实在”按目标语料习惯重组为“简直”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，简直是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多",
+      "modern_example": "鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，实在是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多",
+      "source_work": "【第拾卷】命定爱你",
+      "source_chapter": "第［207］封 家事",
+      "source_page": "1",
+      "source_segment_id": "seg_a6b8b374de3b41c4b81066cdef081436",
+      "support_count": 2,
+      "distinct_works": 2,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_33c7ad16ae8e44a480dff0c0920999ff",
+          "segment_id": "seg_260ef56e019e4b53b8bb1afe304f1fad",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［213］封 蠢话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。",
+          "target_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_a54b1b24cad24360ac3ce66125bba99a",
+          "segment_id": "seg_625beec9bfff41d098d816b194a33ca5",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［232］封 青梅",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "楚一点，因为他的太太不大看得惯寒酸（或者好听一点说落拓不拘细节）的样子。实在，我对于故乡的姑娘儿们是只有叹气的，尤其是爆发户气息的小商人阶级的女儿。",
+          "target_context": "今天早上弄堂里叫卖青梅，喊着：“妹子要妹子？亲妹子，好妹子，好大格亲妹子要",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "repeated_limited",
+      "confidence": 0.46,
+      "status": "candidate",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "实在",
+        "target_span": "简直",
+        "occurrences": [
+          {
+            "pair_id": "pair_4f0574b4f70e41d0a4e75267013948eb",
+            "segment_id": "seg_19803e2d8bd74f69b5aad1793d943c6a",
+            "work_title": "【第拾卷】命定爱你",
+            "chapter": "第［207］封 家事",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，实在是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多",
+            "target_context": "鲜的话儿，左右不过是我待你好你待我好的傻瓜话儿。除了咬啮着自己的心以外，简直是一条活路都没有。读了你的信，“也许不成功来上海”，这“也许”两个字是多"
+          },
+          {
+            "pair_id": "pair_e95be23ea8d541be9bc1cba093ed6322",
+            "segment_id": "seg_8afefc1396684339aa3a6d985be28757",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［084］封 阿Q",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "是他的顽皮。但麦唐纳在任何一方面都不能使我满意，第一她完全不美，不动人，实在有些难看，第二她的表演也是平平，没有出色的地方，歌唱得还好，但不及Gra",
+            "target_context": "是他的顽皮。但麦唐纳在任何一方面都不能使我满意，第一她完全不美，不动人，简直有些难看，第二她的表演也是平平，没有出色的地方，歌唱得还好，但不及Gra"
+          }
+        ],
+        "pair_ids": [
+          "pair_4f0574b4f70e41d0a4e75267013948eb",
+          "pair_e95be23ea8d541be9bc1cba093ed6322"
+        ],
+        "works": [
+          "【第拾卷】命定爱你",
+          "【第肆卷】刻骨相思"
+        ],
+        "verification": {
+          "probe": "了咬啮着自己的心以外简直是一条活路都",
+          "verified_at": "2026-11-20T14:37:24+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_a6b8b374de3b41c4b81066cdef081436",
+          "matched_locator": {
+            "work": "【第拾卷】命定爱你",
+            "chapter": "第［207］封 家事",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:24+00:00"
+    },
+    {
+      "id": "rule_c37842c2186d4afea0d50b5081244d3b",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-009",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“如果”→“倘”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“倘”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "不道飘零成久别／卿似秋风，侬似萧萧叶／叶落寒阶生暗泣／秋风一去无消息 倘有悲秋寒蜨蝶／飞到天涯，为向那人说／别泪倘随归思绝／他乡梦好休相忆 律诗",
+      "modern_example": "不道飘零成久别／卿似秋风，侬似萧萧叶／叶落寒阶生暗泣／秋风一去无消息 如果有悲秋寒蜨蝶／飞到天涯，为向那人说／别泪如果随归思绝／他乡梦好休相忆 律",
+      "source_work": "【第肆卷】刻骨相思",
+      "source_chapter": "第［071］封 秋风",
+      "source_page": "1",
+      "source_segment_id": "seg_94acc7115fff4a6aad582d188c3773dd",
+      "support_count": 1,
+      "distinct_works": 1,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_33c7ad16ae8e44a480dff0c0920999ff",
+          "segment_id": "seg_260ef56e019e4b53b8bb1afe304f1fad",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［213］封 蠢话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "是情书。，可笑的蠢话！ 想要谈谈时局战争一类的话，可是谈不来，不谈了。 如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？ 我待你",
+          "target_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_e3c3690c9bfd45c89635ca64e30bdd0d",
+          "segment_id": "seg_c9b8094ad3fb474bb3b0f01d9c7e066b",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［225］封 夜话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "但也不至十分短寿（因为现在已经很老了，是不是？）我希望你不要比我先死，但如果我比你先死我也要恨的，最好我们活同样年纪。我很愿我们都活三百岁，无论做人",
+          "target_context": "前晚兄弟来，和他玩了一晚一天，昨天回去时很吃力，因此写不成信。 你很寂寞，",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "unverified",
+      "confidence": 0.15,
+      "status": "unverified",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "如果",
+        "target_span": "倘",
+        "occurrences": [
+          {
+            "pair_id": "pair_78093865216f4561a898dc5c3212b9b6",
+            "segment_id": "seg_94acc7115fff4a6aad582d188c3773dd",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［071］封 秋风",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "不道飘零成久别／卿似秋风，侬似萧萧叶／叶落寒阶生暗泣／秋风一去无消息 如果有悲秋寒蜨蝶／飞到天涯，为向那人说／别泪如果随归思绝／他乡梦好休相忆 律",
+            "target_context": "不道飘零成久别／卿似秋风，侬似萧萧叶／叶落寒阶生暗泣／秋风一去无消息 倘有悲秋寒蜨蝶／飞到天涯，为向那人说／别泪倘随归思绝／他乡梦好休相忆 律诗"
+          },
+          {
+            "pair_id": "pair_78093865216f4561a898dc5c3212b9b6",
+            "segment_id": "seg_94acc7115fff4a6aad582d188c3773dd",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［071］封 秋风",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "寒阶生暗泣／秋风一去无消息 如果有悲秋寒蜨蝶／飞到天涯，为向那人说／别泪如果随归思绝／他乡梦好休相忆 律诗首二句须对调，方合律。花细细可改花碎碎，此",
+            "target_context": "落寒阶生暗泣／秋风一去无消息 倘有悲秋寒蜨蝶／飞到天涯，为向那人说／别泪倘随归思绝／他乡梦好休相忆 律诗首二句须对调，方合律。花细细可改花碎碎，此"
+          }
+        ],
+        "pair_ids": [
+          "pair_78093865216f4561a898dc5c3212b9b6"
+        ],
+        "works": [
+          "【第肆卷】刻骨相思"
+        ],
+        "verification": {
+          "probe": "泣秋风一去无消息倘有悲秋寒蜨蝶飞到天",
+          "verified_at": "2026-11-20T14:37:25+00:00",
+          "source_verified": false,
+          "match_method": "",
+          "matched_segment_id": "",
+          "matched_locator": {},
+          "reason": "未能在训练集原文中定位 positive_example；规则保留为未验证候选，默认不进入核心提示词。"
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:25+00:00"
+    },
+    {
+      "id": "rule_7b82c879227045e589b807ccec68b127",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-010",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“了”→“矣”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“了”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“了”按目标语料习惯重组为“矣”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "遂不说。务祁恕罪为荷。谅阁下宅心宽厚，必不我责也，此则鄙人之所深为盼祷者矣。近来天时既冷，气候又寒，务望保重，且希珍摄，免致为寒气所凌，则幸甚矣。",
+      "modern_example": "，遂不说。务祁恕罪为荷。谅阁下宅心宽厚，必不我责，此则鄙人的所深为盼祷者了。近来天时既冷，气候又寒，务望保重，且希珍摄，免致为寒气所凌，则幸甚了。",
+      "source_work": "【第玖卷】红颜知己",
+      "source_chapter": "第［188］封 无话",
+      "source_page": "1",
+      "source_segment_id": "seg_350514150b034fdbacf6ad90628684ff",
+      "support_count": 1,
+      "distinct_works": 1,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_33c7ad16ae8e44a480dff0c0920999ff",
+          "segment_id": "seg_260ef56e019e4b53b8bb1afe304f1fad",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［213］封 蠢话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。 郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和",
+          "target_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_9a478aa3d27a4466978a578e2fc82ca7",
+          "segment_id": "seg_196a24708b974b03985d7ad382a9253d",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［219］封 秘书",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "什么之前；我不知道我正在写些什么，当我正在写些什么的时；我将不知道我已写了些什么，当我业已写些什么之后。但是我正要写了，我正在写了，我已经在写了，",
+          "target_context": "你猜我要写些什么？鬼知道！要是我能写些漂亮的迷人的话，你一定会非常欢喜我的",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "case_only",
+      "confidence": 0.22,
+      "status": "low_confidence",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "了",
+        "target_span": "矣",
+        "occurrences": [
+          {
+            "pair_id": "pair_ebe76e92eb2943a9beb267caa0e80f7d",
+            "segment_id": "seg_350514150b034fdbacf6ad90628684ff",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［188］封 无话",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "，遂不说。务祁恕罪为荷。谅阁下宅心宽厚，必不我责，此则鄙人的所深为盼祷者了。近来天时既冷，气候又寒，务望保重，且希珍摄，免致为寒气所凌，则幸甚了。",
+            "target_context": "遂不说。务祁恕罪为荷。谅阁下宅心宽厚，必不我责也，此则鄙人之所深为盼祷者矣。近来天时既冷，气候又寒，务望保重，且希珍摄，免致为寒气所凌，则幸甚矣。"
+          },
+          {
+            "pair_id": "pair_ebe76e92eb2943a9beb267caa0e80f7d",
+            "segment_id": "seg_350514150b034fdbacf6ad90628684ff",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［188］封 无话",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "者了。近来天时既冷，气候又寒，务望保重，且希珍摄，免致为寒气所凌，则幸甚了。夫人生于世，不可不卫生，岂不然哉？岂不然哉？敬请大安。 主耶稣纪元一千",
+            "target_context": "者矣。近来天时既冷，气候又寒，务望保重，且希珍摄，免致为寒气所凌，则幸甚矣。夫人生于世，不可不卫生，岂不然哉？岂不然哉？敬请大安。 主耶稣纪元一千"
+          }
+        ],
+        "pair_ids": [
+          "pair_ebe76e92eb2943a9beb267caa0e80f7d"
+        ],
+        "works": [
+          "【第玖卷】红颜知己"
+        ],
+        "verification": {
+          "probe": "则鄙人之所深为盼祷者矣近来天时既冷气",
+          "verified_at": "2026-11-20T14:37:27+00:00",
+          "source_verified": true,
+          "match_method": "source_id_and_text",
+          "matched_segment_id": "seg_350514150b034fdbacf6ad90628684ff",
+          "matched_locator": {
+            "work": "【第玖卷】红颜知己",
+            "chapter": "第［188］封 无话",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:27+00:00"
+    },
+    {
+      "id": "rule_237e16e82bbf4aef9aed7296a702666e",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-011",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“知道”→“晓得”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“知道”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“知道”按目标语料习惯重组为“晓得”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "的到何程度，那当然不是勉强而来。但爱一个朋友，总不算是一件错的事，现在才晓得要好是真不应该“太”的。我心里有无限的屈辱。 愿你相信我一向是骗你，我没",
+      "modern_example": "的到何程度，那当然不是勉强而来。但爱一个朋友，总不算是一件错的事，现在才知道要好是真不应该“太”的。我心里有无限的屈辱。 愿你相信我一向是骗你，我没",
+      "source_work": "【第贰卷】衷情难抑",
+      "source_chapter": "第［029］封 负气",
+      "source_page": "1",
+      "source_segment_id": "seg_f10cbab869f6465985356fb8efb9ef0a",
+      "support_count": 1,
+      "distinct_works": 1,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_33c7ad16ae8e44a480dff0c0920999ff",
+          "segment_id": "seg_260ef56e019e4b53b8bb1afe304f1fad",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［213］封 蠢话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。 你几时走？ 我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总",
+          "target_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_9a478aa3d27a4466978a578e2fc82ca7",
+          "segment_id": "seg_196a24708b974b03985d7ad382a9253d",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［219］封 秘书",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "你猜我要写些什么？鬼知道！要是我能写些漂亮的迷人的话，你一定会非常欢喜我的。 我不知道我将要写些",
+          "target_context": "你猜我要写些什么？鬼知道！要是我能写些漂亮的迷人的话，你一定会非常欢喜我的。",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "case_only",
+      "confidence": 0.22,
+      "status": "low_confidence",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "知道",
+        "target_span": "晓得",
+        "occurrences": [
+          {
+            "pair_id": "pair_23a3e25cc4c04be7bb75fbf61c59820f",
+            "segment_id": "seg_69066d363f564ca2bc8a4850b1a8d3a7",
+            "work_title": "【第贰卷】衷情难抑",
+            "chapter": "第［029］封 负气",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理"
+            ],
+            "modern_context": "的到何程度，那当然不是勉强而来。但爱一个朋友，总不算是一件错的事，现在才知道要好是真不应该“太”的。我心里有无限的屈辱。 愿你相信我一向是骗你，我没",
+            "target_context": "的到何程度，那当然不是勉强而来。但爱一个朋友，总不算是一件错的事，现在才晓得要好是真不应该“太”的。我心里有无限的屈辱。 愿你相信我一向是骗你，我没"
+          }
+        ],
+        "pair_ids": [
+          "pair_23a3e25cc4c04be7bb75fbf61c59820f"
+        ],
+        "works": [
+          "【第贰卷】衷情难抑"
+        ],
+        "verification": {
+          "probe": "是一件错的事现在才晓得要好是真不应该",
+          "verified_at": "2026-11-20T14:37:29+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_f10cbab869f6465985356fb8efb9ef0a",
+          "matched_locator": {
+            "work": "【第贰卷】衷情难抑",
+            "chapter": "第［029］封 负气",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:29+00:00"
+    },
+    {
+      "id": "rule_885147f57e4d41c19fe44c1c0bd4c6fd",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-012",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“她”→“伊”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“她”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“她”按目标语料习惯重组为“伊”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "起。 暂时搁笔，你笑我傻也随你。愿魔鬼保佑我们，因为他比上帝可爱一些。 伊凡叔父。六日午",
+      "modern_example": "起。 暂时搁笔，你笑我傻也随你。愿魔鬼保佑我们，因为他比上帝可爱一些。 她凡叔父。六日午",
+      "source_work": "【第拾卷】命定爱你",
+      "source_chapter": "第［193］封 命缘",
+      "source_page": "1",
+      "source_segment_id": "seg_ed06864165d34196a1ed1966fc2734d5",
+      "support_count": 1,
+      "distinct_works": 1,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_fe0b399ac237486aa0ffe489afe67bfa",
+          "segment_id": "seg_50e5c28196c64a1695d525d9590321e2",
+          "work_title": "【第拾肆卷】爱的牵挂",
+          "chapter": "第［304］封 拼命",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "景物"
+          ],
+          "modern_context": "（正和我不欢喜《红楼梦》一样），但嘉宝的光辉的演技总是值得一再看的。当然她的茶花女并不像是个法国的女人，正和她的安娜·卡伦尼娜并不像是个俄国女人一",
+          "target_context": "否则我今晚不会写信的，因为倦得很不能工作，所以写信。今晚开始抄《皆大欢喜》",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_e2f3caa3cd89483db48b2d1a11ef2d72",
+          "segment_id": "seg_800f49e22b9848b08b21da6c2b3b8564",
+          "work_title": "【第贰卷】衷情难抑",
+          "chapter": "第［035］封 看剧",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "景物"
+          ],
+          "modern_context": "满令人愉快的诗趣，和一般好莱坞的影片不同。丽琳在这里美极了，俄皇派马车接她，一路上穿过市街，穿过郊野，在车子里小鸟一样唱歌，路上的人都向她欢呼，真",
+          "target_context": "恕我又发过一次小脾气，你不怪我？ 今天热了起来，要穿单衣了。 告诉你昨天我",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "case_only",
+      "confidence": 0.22,
+      "status": "low_confidence",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "她",
+        "target_span": "伊",
+        "occurrences": [
+          {
+            "pair_id": "pair_49c94d686eed4bfb9077d328fe21a79a",
+            "segment_id": "seg_e3e970fd30604bca974ec5841992d956",
+            "work_title": "【第拾卷】命定爱你",
+            "chapter": "第［193］封 命缘",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "起。 暂时搁笔，你笑我傻也随你。愿魔鬼保佑我们，因为他比上帝可爱一些。 她凡叔父。六日午",
+            "target_context": "起。 暂时搁笔，你笑我傻也随你。愿魔鬼保佑我们，因为他比上帝可爱一些。 伊凡叔父。六日午"
+          }
+        ],
+        "pair_ids": [
+          "pair_49c94d686eed4bfb9077d328fe21a79a"
+        ],
+        "works": [
+          "【第拾卷】命定爱你"
+        ],
+        "verification": {
+          "probe": "也随你愿魔鬼保佑我们因为他比上帝可爱",
+          "verified_at": "2026-11-20T14:37:31+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_ed06864165d34196a1ed1966fc2734d5",
+          "matched_locator": {
+            "work": "【第拾卷】命定爱你",
+            "chapter": "第［193］封 命缘",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:31+00:00"
+    },
+    {
+      "id": "rule_df33ad28a637458ab8830cefc964fdab",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-013",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“反正”→“横竖”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“反正”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“反正”按目标语料习惯重组为“横竖”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "事的；因此他仍然非常幸福地生活下去，直到老死，梦想着在天堂里和她在一起。横竖天堂并没有这回事，只要生前自己骗得过自己，便是精神上的胜利了。我说这样的",
+      "modern_example": "事的；因此他仍然非常幸福地生活下去，直到老死，梦想着在天堂里和她在一起。反正天堂并没有这回事，只要生前自己骗得过自己，就是精神上的胜利了。我说这样的",
+      "source_work": "【第肆卷】刻骨相思",
+      "source_chapter": "第［084］封 阿Q",
+      "source_page": "1",
+      "source_segment_id": "seg_b72c2e4d44f643eca97cb31c8d2fd9c2",
+      "support_count": 1,
+      "distinct_works": 1,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [],
+      "evidence_level": "case_only",
+      "confidence": 0.22,
+      "status": "low_confidence",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "反正",
+        "target_span": "横竖",
+        "occurrences": [
+          {
+            "pair_id": "pair_e95be23ea8d541be9bc1cba093ed6322",
+            "segment_id": "seg_8afefc1396684339aa3a6d985be28757",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［084］封 阿Q",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "事的；因此他仍然非常幸福地生活下去，直到老死，梦想着在天堂里和她在一起。反正天堂并没有这回事，只要生前自己骗得过自己，就是精神上的胜利了。我说这样的",
+            "target_context": "事的；因此他仍然非常幸福地生活下去，直到老死，梦想着在天堂里和她在一起。横竖天堂并没有这回事，只要生前自己骗得过自己，便是精神上的胜利了。我说这样的"
+          }
+        ],
+        "pair_ids": [
+          "pair_e95be23ea8d541be9bc1cba093ed6322"
+        ],
+        "works": [
+          "【第肆卷】刻骨相思"
+        ],
+        "verification": {
+          "probe": "天堂里和她在一起横竖天堂并没有这回事",
+          "verified_at": "2026-11-20T14:37:32+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_b72c2e4d44f643eca97cb31c8d2fd9c2",
+          "matched_locator": {
+            "work": "【第肆卷】刻骨相思",
+            "chapter": "第［084］封 阿Q",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:32+00:00"
+    },
+    {
+      "id": "rule_b17fe0f9fcc7499ea904ad51bd947957",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-014",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“什”→“甚”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“什”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“什”按目标语料习惯重组为“甚”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "？和你的说去北平一样，可是你有你的客观环境，还可以原谅，他赖在家里不知作甚么的。 接受我的渴念和祝福。",
+      "modern_example": "？和你的说去北平一样，可是你有你的客观环境，还可以原谅，他赖在家里不知作什么的。 接受我的渴念和祝福。",
+      "source_work": "【第肆卷】刻骨相思",
+      "source_chapter": "第［084］封 阿Q",
+      "source_page": "1",
+      "source_segment_id": "seg_2847131ed1bb4ed6a762e955241eecb4",
+      "support_count": 1,
+      "distinct_works": 1,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_9a478aa3d27a4466978a578e2fc82ca7",
+          "segment_id": "seg_196a24708b974b03985d7ad382a9253d",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［219］封 秘书",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "你猜我要写些什么？鬼知道！要是我能写些漂亮的迷人的话，你一定会非常欢喜我的。 我不知道",
+          "target_context": "你猜我要写些什么？鬼知道！要是我能写些漂亮的迷人的话，你一定会非常欢喜我的",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_e3c3690c9bfd45c89635ca64e30bdd0d",
+          "segment_id": "seg_c9b8094ad3fb474bb3b0f01d9c7e066b",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［225］封 夜话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "一天，昨天回去时很吃力，因此写不成信。 你很寂寞，如何是好？我又想不出说什么话。 曾经梦和你纳凉夜话（据说我们已结婚了好多年），只恨醒来得太早。我",
+          "target_context": "前晚兄弟来，和他玩了一晚一天，昨天回去时很吃力，因此写不成信。 你很寂寞，",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "case_only",
+      "confidence": 0.22,
+      "status": "low_confidence",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "什",
+        "target_span": "甚",
+        "occurrences": [
+          {
+            "pair_id": "pair_e95be23ea8d541be9bc1cba093ed6322",
+            "segment_id": "seg_8afefc1396684339aa3a6d985be28757",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［084］封 阿Q",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "？和你的说去北平一样，可是你有你的客观环境，还可以原谅，他赖在家里不知作什么的。 接受我的渴念和祝福。",
+            "target_context": "？和你的说去北平一样，可是你有你的客观环境，还可以原谅，他赖在家里不知作甚么的。 接受我的渴念和祝福。"
+          }
+        ],
+        "pair_ids": [
+          "pair_e95be23ea8d541be9bc1cba093ed6322"
+        ],
+        "works": [
+          "【第肆卷】刻骨相思"
+        ],
+        "verification": {
+          "probe": "你的客观环境还可以原谅他赖在家里不知",
+          "verified_at": "2026-11-20T14:37:33+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_2847131ed1bb4ed6a762e955241eecb4",
+          "matched_locator": {
+            "work": "【第肆卷】刻骨相思",
+            "chapter": "第［084］封 阿Q",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:33+00:00"
+    },
+    {
+      "id": "rule_4a68ca484f1247b0a6c4da783e58e6f8",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-015",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "衔接/语气增补：“罢了”",
+      "trigger_scene": "动作",
+      "input_features": "需要补足句读、语气或衔接的动作场景。",
+      "action": "可按目标语句节奏增加“罢了”等衔接或语气成分；不得新增人物、评价、典故或情节。",
+      "positive_example": "切的心情里，像煞有介事的写复信去给他声明苦衷兼讨论大乘教义的事，也只能作罢了。一切有为法，如露亦如电。 今天晚上预备如何消磨？ 可怜也，本想一头钻到",
+      "modern_example": "切的心情里，像煞有介事的写复信去给他声明苦衷兼讨论大乘教义的事，也只能作。一切有为法，如露亦如电。 今天晚上预备如何消磨？ 可怜，本想一头钻到被",
+      "source_work": "【第肆卷】刻骨相思",
+      "source_chapter": "第［089］封 答问",
+      "source_page": "1",
+      "source_segment_id": "seg_439f312fd7a34a479ae56b411dbf7bca",
+      "support_count": 1,
+      "distinct_works": 1,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [],
+      "evidence_level": "case_only",
+      "confidence": 0.22,
+      "status": "low_confidence",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "",
+        "target_span": "罢了",
+        "occurrences": [
+          {
+            "pair_id": "pair_ed1c7fc597434ef8aaafe72030e11b05",
+            "segment_id": "seg_dd3446ec99e74b79a6d132b11c52bc82",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［089］封 答问",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "抒情",
+              "景物",
+              "议论"
+            ],
+            "modern_context": "切的心情里，像煞有介事的写复信去给他声明苦衷兼讨论大乘教义的事，也只能作。一切有为法，如露亦如电。 今天晚上预备如何消磨？ 可怜，本想一头钻到被",
+            "target_context": "切的心情里，像煞有介事的写复信去给他声明苦衷兼讨论大乘教义的事，也只能作罢了。一切有为法，如露亦如电。 今天晚上预备如何消磨？ 可怜也，本想一头钻到"
+          }
+        ],
+        "pair_ids": [
+          "pair_ed1c7fc597434ef8aaafe72030e11b05"
+        ],
+        "works": [
+          "【第肆卷】刻骨相思"
+        ],
+        "verification": {
+          "probe": "论大乘教义的事也只能作罢了一切有为法",
+          "verified_at": "2026-11-20T14:37:33+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_439f312fd7a34a479ae56b411dbf7bca",
+          "matched_locator": {
+            "work": "【第肆卷】刻骨相思",
+            "chapter": "第［089］封 答问",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:34+00:00"
+    },
+    {
+      "id": "rule_e97fc6bdd68c49daa3de10d28062af8d",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-016",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“如果”→“倘使”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“倘使”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "的谦逊并不是一件东西，凡面子上越客气，骨子里越不客气，这是文明人的典型，倘使是坦率地显露自己的无能，那在古人是美德，在现代人看来是乡曲了。即孔子也说",
+      "modern_example": "的谦逊并不是一件东西，凡面子上越客气，骨子里越不客气，这是文明人的典型，如果是坦率地显露自己的无能，那在古人是美德，在现代人看来是乡曲了。即孔子也说",
+      "source_work": "【第陆卷】切磋诗词",
+      "source_chapter": "第［120］封 生熟",
+      "source_page": "1",
+      "source_segment_id": "seg_68a779c685554913b6244b8948ed71dc",
+      "support_count": 1,
+      "distinct_works": 1,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_33c7ad16ae8e44a480dff0c0920999ff",
+          "segment_id": "seg_260ef56e019e4b53b8bb1afe304f1fad",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［213］封 蠢话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "是情书。，可笑的蠢话！ 想要谈谈时局战争一类的话，可是谈不来，不谈了。 如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？ 我待你",
+          "target_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_e3c3690c9bfd45c89635ca64e30bdd0d",
+          "segment_id": "seg_c9b8094ad3fb474bb3b0f01d9c7e066b",
+          "work_title": "【第拾壹卷】爱至永恒",
+          "chapter": "第［225］封 夜话",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "但也不至十分短寿（因为现在已经很老了，是不是？）我希望你不要比我先死，但如果我比你先死我也要恨的，最好我们活同样年纪。我很愿我们都活三百岁，无论做人",
+          "target_context": "前晚兄弟来，和他玩了一晚一天，昨天回去时很吃力，因此写不成信。 你很寂寞，如",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "case_only",
+      "confidence": 0.22,
+      "status": "low_confidence",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "如果",
+        "target_span": "倘使",
+        "occurrences": [
+          {
+            "pair_id": "pair_856506a9b94648f189a3983e0975cb8f",
+            "segment_id": "seg_b0d3570e32734bfab4be4711db224b0e",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［120］封 生熟",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "对话",
+              "心理",
+              "景物"
+            ],
+            "modern_context": "的谦逊并不是一件东西，凡面子上越客气，骨子里越不客气，这是文明人的典型，如果是坦率地显露自己的无能，那在古人是美德，在现代人看来是乡曲了。即孔子也说",
+            "target_context": "的谦逊并不是一件东西，凡面子上越客气，骨子里越不客气，这是文明人的典型，倘使是坦率地显露自己的无能，那在古人是美德，在现代人看来是乡曲了。即孔子也说"
+          }
+        ],
+        "pair_ids": [
+          "pair_856506a9b94648f189a3983e0975cb8f"
+        ],
+        "works": [
+          "【第陆卷】切磋诗词"
+        ],
+        "verification": {
+          "probe": "这是文明人的典型倘使是坦率地显露自己",
+          "verified_at": "2026-11-20T14:37:34+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_68a779c685554913b6244b8948ed71dc",
+          "matched_locator": {
+            "work": "【第陆卷】切磋诗词",
+            "chapter": "第［120］封 生熟",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:34+00:00"
+    },
+    {
+      "id": "rule_8e433a89d1e54769878bfe185c9765be",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-017",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“呢”→“哩”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“呢”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“呢”按目标语料习惯重组为“哩”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "么一点“意”。可是上海是没有春天的，多么想在一块无人的青草地上倒下来做梦哩。手心里确是润着汗，今年的冬天是无需乎皮袍子的，只是不知几时才会下雪，虽",
+      "modern_example": "么一点“意”。可是上海是没有春天的，多么想在一块无人的青草地上倒下来做梦呢。手心里确是润着汗，今年的冬天是无需乎皮袍子的，只是不知几时才会下雪，虽",
+      "source_work": "【第伍卷】畅聊人生",
+      "source_chapter": "四、我叫任铭善到我家来玩，他想了好几天，终于决定不来。",
+      "source_page": "1",
+      "source_segment_id": "seg_4e615033105b42ecba3932ed28002a0d",
+      "support_count": 1,
+      "distinct_works": 1,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_a3329efd17ad4b22822b3b69a18e6173",
+          "segment_id": "seg_6589b84c84ca4fc3bf4a99680fe98be7",
+          "work_title": "【第贰卷】衷情难抑",
+          "chapter": "第［023］封 耍赖",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "景物"
+          ],
+          "modern_context": "了一封信，因天冷不跑出去寄，今天因为觉得那信写得……呃，这个……那个……呢？有点……呃，所以，……所以扣留不发。 天好像是很冷是不是？你有没有吱吱",
+          "target_context": "昨夜写了一封信，因天冷不跑出去寄，今天因为觉得那信写得……呃，这个……那个",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_49c94d686eed4bfb9077d328fe21a79a",
+          "segment_id": "seg_e3e970fd30604bca974ec5841992d956",
+          "work_title": "【第拾卷】命定爱你",
+          "chapter": "第［193］封 命缘",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "幽默",
+            "心理",
+            "景物"
+          ],
+          "modern_context": "像爱你那样的，这是命定的缘法，我相信我并不是不曾见过女孩子。你真爱不爱我呢？你不爱我，我要伤心的，我每天凄凄惶惶的想你。我讨厌和别人在一起，因为如",
+          "target_context": "你那里下雪，我这里可是大晴天。如果你肯来上海，那么我就不来杭州了，我最怕到",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "case_only",
+      "confidence": 0.22,
+      "status": "low_confidence",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "呢",
+        "target_span": "哩",
+        "occurrences": [
+          {
+            "pair_id": "pair_514d6a6ef64648cfade3ca039beda9e1",
+            "segment_id": "seg_bbd0057b145a44499f04f8b49aa7d614",
+            "work_title": "【第伍卷】畅聊人生",
+            "chapter": "四、我叫任铭善到我家来玩，他想了好几天，终于决定不来。",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "幽默",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "么一点“意”。可是上海是没有春天的，多么想在一块无人的青草地上倒下来做梦呢。手心里确是润着汗，今年的冬天是无需乎皮袍子的，只是不知几时才会下雪，虽",
+            "target_context": "么一点“意”。可是上海是没有春天的，多么想在一块无人的青草地上倒下来做梦哩。手心里确是润着汗，今年的冬天是无需乎皮袍子的，只是不知几时才会下雪，虽"
+          }
+        ],
+        "pair_ids": [
+          "pair_514d6a6ef64648cfade3ca039beda9e1"
+        ],
+        "works": [
+          "【第伍卷】畅聊人生"
+        ],
+        "verification": {
+          "probe": "青草地上倒下来做梦哩手心里确是润着汗",
+          "verified_at": "2026-11-20T14:37:34+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_4e615033105b42ecba3932ed28002a0d",
+          "matched_locator": {
+            "work": "【第伍卷】畅聊人生",
+            "chapter": "四、我叫任铭善到我家来玩，他想了好几天，终于决定不来。",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:34+00:00"
+    },
+    {
+      "id": "rule_af70eff5d9d547d588e61cc44c109ec2",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-ALIGN-018",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "表达转换：“这样”→“如此”",
+      "trigger_scene": "动作",
+      "input_features": "普通中文片段包含“这样”；常见场景：动作。",
+      "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“这样”按目标语料习惯重组为“如此”。必须结合句法判断，不能逐字全局替换。",
+      "positive_example": "段。但制片者的努力是很可佩的，那么一本大书，那样复杂而多方面的故事，竟能如此有条不紊简洁而无遗漏地演了出来。这片是All Star Cast (33",
+      "modern_example": "段。但制片者的努力是很可佩的，那么一本大书，那样复杂而多方面的故事，竟能这样有条不紊简洁而无遗漏地演了出来。这片是All Star Cast (33",
+      "source_work": "【第伍卷】畅聊人生",
+      "source_chapter": "第［111］封 写意",
+      "source_page": "1",
+      "source_segment_id": "seg_19fee0d9f86a4a51a36e6bc784b2760d",
+      "support_count": 1,
+      "distinct_works": 1,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [
+        {
+          "pair_id": "pair_fe0b399ac237486aa0ffe489afe67bfa",
+          "segment_id": "seg_50e5c28196c64a1695d525d9590321e2",
+          "work_title": "【第拾肆卷】爱的牵挂",
+          "chapter": "第［304］封 拼命",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "景物"
+          ],
+          "modern_context": "莎士比亚书籍。等过了暑天，我想设法接洽在书局里只做半天工，一面月支稿费，这样生活可以写意一点，工作也可早点完成。 今晚我真后悔不去看嘉宝的《茶花女》",
+          "target_context": "否则我今晚不会写信的，因为倦得很不能工作，所以写信。今晚开始抄《皆大欢喜》，",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        },
+        {
+          "pair_id": "pair_a3329efd17ad4b22822b3b69a18e6173",
+          "segment_id": "seg_6589b84c84ca4fc3bf4a99680fe98be7",
+          "work_title": "【第贰卷】衷情难抑",
+          "chapter": "第［023］封 耍赖",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "景物"
+          ],
+          "modern_context": "不要发表任何意见，是不是？ 我不懂你为什么要……你猜要什么？ 有人喜欢说这样的话，“今天天气好像似乎有点不大十分很热”，“他们两口子好像似乎颇颇有点",
+          "target_context": "昨夜写了一封信，因天冷不跑出去寄，今天因为觉得那信写得……呃，这个……那个…",
+          "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+        }
+      ],
+      "evidence_level": "case_only",
+      "confidence": 0.22,
+      "status": "low_confidence",
+      "extraction_method": "local_alignment_v1",
+      "evidence": {
+        "rule_kind": "alignment",
+        "modern_span": "这样",
+        "target_span": "如此",
+        "occurrences": [
+          {
+            "pair_id": "pair_f494a4b58fda4a028787376ea8e58153",
+            "segment_id": "seg_14fec21e0db74ee681f5468688b666ef",
+            "work_title": "【第伍卷】畅聊人生",
+            "chapter": "第［111］封 写意",
+            "page_label": "1",
+            "page_start": 0,
+            "scene_tags": [
+              "动作",
+              "叙述",
+              "心理",
+              "抒情",
+              "景物"
+            ],
+            "modern_context": "段。但制片者的努力是很可佩的，那么一本大书，那样复杂而多方面的故事，竟能这样有条不紊简洁而无遗漏地演了出来。这片是All Star Cast (33",
+            "target_context": "段。但制片者的努力是很可佩的，那么一本大书，那样复杂而多方面的故事，竟能如此有条不紊简洁而无遗漏地演了出来。这片是All Star Cast (33"
+          }
+        ],
+        "pair_ids": [
+          "pair_f494a4b58fda4a028787376ea8e58153"
+        ],
+        "works": [
+          "【第伍卷】畅聊人生"
+        ],
+        "verification": {
+          "probe": "而多方面的故事竟能如此有条不紊简洁而",
+          "verified_at": "2026-11-20T14:37:35+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_19fee0d9f86a4a51a36e6bc784b2760d",
+          "matched_locator": {
+            "work": "【第伍卷】畅聊人生",
+            "chapter": "第［111］封 写意",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:35+00:00"
+    },
+    {
+      "id": "rule_ce84b955f4774d9b8b08811af3a0fe37",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-CONSIST-APPELLATION",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "人名称谓与身份词一致性",
+      "trigger_scene": "对话/叙述",
+      "input_features": "出现高频称谓或身份词：我知道、或者、我不知道、我将、后者、你知道。",
+      "action": "同一人物的姓名、字号、亲属/社会称谓和音译名应沿用语料证据中的形式并保持前后一致；不得在段落间无依据更换称谓，不得改变人物关系。",
+      "positive_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。——可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你",
+      "modern_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。，可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好",
+      "source_work": "【第拾壹卷】爱至永恒",
+      "source_chapter": "第［213］封 蠢话",
+      "source_page": "1",
+      "source_segment_id": "seg_6e8ea343c5e943bc8e1fb6196507ca92",
+      "support_count": 10,
+      "distinct_works": 6,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [],
+      "evidence_level": "verified_multi_work",
+      "confidence": 0.5,
+      "status": "verified",
+      "extraction_method": "local_statistics_v1",
+      "evidence": {
+        "rule_kind": "appellation_consistency",
+        "modern_span": "",
+        "target_span": "",
+        "occurrences": [
+          {
+            "pair_id": "pair_33c7ad16ae8e44a480dff0c0920999ff",
+            "segment_id": "seg_260ef56e019e4b53b8bb1afe304f1fad",
+            "work_title": "【第拾壹卷】爱至永恒",
+            "chapter": "第［213］封 蠢话",
+            "page_label": "1",
+            "target_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切"
+          },
+          {
+            "pair_id": "pair_9a478aa3d27a4466978a578e2fc82ca7",
+            "segment_id": "seg_196a24708b974b03985d7ad382a9253d",
+            "work_title": "【第拾壹卷】爱至永恒",
+            "chapter": "第［219］封 秘书",
+            "page_label": "1",
+            "target_context": "你猜我要写些什么？鬼知道！要是我能写些漂亮的迷人的话，你一定会非常欢喜我的。\n我不知道我将要写些什么，当我在不曾写些什么之前；我不知道我正在写些什么，当我正在写些什么之时；我将不知道我已写了些什么，当我业已写些什么之后。然而我正要写了，我正在写了，我已经在写了，虽然我不知道我将要写些什么，正在写些什么，已写了些什么。——学Gertrude Stein (8) 的文体。\n我猜想我的中文程度跟我的英文程度一样蹩脚，我的英文程度跟我的日文程度"
+          },
+          {
+            "pair_id": "pair_a54b1b24cad24360ac3ce66125bba99a",
+            "segment_id": "seg_625beec9bfff41d098d816b194a33ca5",
+            "work_title": "【第拾壹卷】爱至永恒",
+            "chapter": "第［232］封 青梅",
+            "page_label": "1",
+            "target_context": "今天早上弄堂里叫卖青梅，喊着：“妹子要妹子？亲妹子，好妹子，好大格亲妹子要 ？”\n真的我这么许久不见你了，不知道几时才能托上帝的福再见你一次，今天是风雨凄凄，思想起来好不伤心人也。\n舍弟很客气地来信请我端午节到家里去做客人，但要我衣裳穿得楚楚一点，因为他的太太不大看得惯寒酸（或者好听一点说落拓不拘细节）的样子。实在，我对于故乡的姑娘儿们是只有叹气的，尤其是爆发户气息的小商人阶级的女儿。嘉兴是太充满商人味儿的城市，你走遍四城门也找不到一个"
+          },
+          {
+            "pair_id": "pair_fe0b399ac237486aa0ffe489afe67bfa",
+            "segment_id": "seg_50e5c28196c64a1695d525d9590321e2",
+            "work_title": "【第拾肆卷】爱的牵挂",
+            "chapter": "第［304］封 拼命",
+            "page_label": "1",
+            "target_context": "否则我今晚不会写信的，因为倦得很不能工作，所以写信。今晚开始抄《皆大欢喜》，同时白天已开始了《第十二夜》，都只弄了一点点。我决定拼命也要把《第十二夜》在十天以内把草稿打好，无论如何，第一分册《喜剧杰作集》要在六月底完成，因为我急着要换钱来买皮鞋、书架和一百块钱的莎士比亚书籍。等过了暑天，我想设法接洽在书局里只做半天工，一面月支稿费，这样生活可以写意一点，工作也可早点完成。\n今晚我真后悔不去看嘉宝的《茶花女》，其实这本片子我已经在一个多月"
+          },
+          {
+            "pair_id": "pair_a565d0d0e92547dcaa55dbc108f2d10b",
+            "segment_id": "seg_b7a9bf62baae48c9bde3cca62f2a9e38",
+            "work_title": "【第贰卷】衷情难抑",
+            "chapter": "第［016］封 欢喜",
+            "page_label": "1",
+            "target_context": "带着一半绝望的心，回来吃饭，谢谢天，我拾回了我的欢喜。别说冬天容易过，渴望着信来的时候，每一分钟是一个世纪，每一点钟是一个无穷。然而想着你是幸福的在家里，竚念的心，也总算有了安慰。\n你不会责备我说过的那些无聊话？\n我实在喜欢你那一身的诗劲儿，我爱你像爱一首诗一样。\n问你寒假里有没有计划的人，我不知是谁，大概是一位蠢货，一定。理想的人生，应当充满着神来之笔，那才酣畅有劲。计划，即使实现了也没趣。祝福你。\n告诉我几时开学，我将数着日子消遣儿"
+          },
+          {
+            "pair_id": "pair_6fd390ac7f674d1bbbd1ce41fdd9fe25",
+            "segment_id": "seg_7f70fa0bbaf340c1a91dc06f06716044",
+            "work_title": "【第叁卷】拌嘴抬杠",
+            "chapter": "第［042］封 无望",
+            "page_label": "1",
+            "target_context": "如果我向上帝祈求，我将说，给我充分的悠暇吧！看云的悠暇，听雨的悠暇，赤脚在椅背上打盹的悠暇，做诗、谈恋爱、自寻烦恼的悠暇，或者就是全无思虑的，在一两点钟内给朋友写一封无所不谈的随笔的信的悠暇。然而我的心是那么空虚又那么惶惑，那么寂寞又那么懒。实在我有许多偶然触及的思想，一些偶然忆起的琐事，我闷得很，我很需要告诉你，然而总似乎没有气力把这些搬到纸上。给你写信是乐事也是苦事，我也说不出我是如何思念你。\n生涯是全然的无望。"
+          },
+          {
+            "pair_id": "pair_49c94d686eed4bfb9077d328fe21a79a",
+            "segment_id": "seg_e3e970fd30604bca974ec5841992d956",
+            "work_title": "【第拾卷】命定爱你",
+            "chapter": "第［193］封 命缘",
+            "page_label": "1",
+            "target_context": "你那里下雪，我这里可是大晴天。如果你肯来上海，那么我就不来杭州了，我最怕到杭州来的理由是要拜访老师。而且到十五六里，我的钱又要用得差不多了。\n我不准你比我大，至少要让我大你一岁或三个月。要是你真比我大，那么我从今后每年长两岁，总会追及你。明天起我就自认廿五岁，到秋天我再变成廿六岁。其实我愿意我的年纪从遇见你以后才正式算起，一九三三年的秋天是我一岁的开始，生日待考，自从我们离别以后，我把每个月算作一年（如果照古老话一日三秋，那是太过分些）"
+          },
+          {
+            "pair_id": "pair_c5a493d1bcb6493382f09111b3e594c1",
+            "segment_id": "seg_1a7c730eeb9945678b4e22452103764e",
+            "work_title": "【第拾卷】命定爱你",
+            "chapter": "第［200］封 渺茫",
+            "page_label": "1",
+            "target_context": "我真想死了干净，做傻子太没趣。\n放开喉咙喊一阵，倒是很痛快。\n你如肯把我的信全部丢了，我一定很感谢你，免得丑话长留，已经写出的信再要向人讨还，那种是不男子气的举动，我不会的。你的信我也不会藏之名山，等我们友谊破裂的时候，我会把它们一起毁掉，要是我们到死都是好朋友，那么我将在临死前叫他们当我面把它们烧了。\n人生渺茫得很，不知几时走完这段寂寞的路。一颗血淋淋的心强装着笑脸。\n我们彼此走各人的路，总有一天会越走越离越远的吧？就是将来彼此成了陌"
+          },
+          {
+            "pair_id": "pair_4f0574b4f70e41d0a4e75267013948eb",
+            "segment_id": "seg_19803e2d8bd74f69b5aad1793d943c6a",
+            "work_title": "【第拾卷】命定爱你",
+            "chapter": "第［207］封 家事",
+            "page_label": "1",
+            "target_context": "在编辑室的火炉旁熏了这么半天，热得身上发痒。回到自己房间里，并不冷，可是有些发抖的样子。心里又气闷又寂寞，躺在床上淌了些泪，但不能哭个痛快。\n家里等着我寄钱去补充兄弟的学费，可是薪水又发不出，存款现在恐怕不好抽，只好让他们自己去设法了。郑天然叫我代买两部佛典，一调查价钱要十块左右，实在没法子买给他。自己要买书也没钱， War and Peace (15) 已经读完，此后的黄昏如何消磨又大成问题。写信又写不出新鲜的话儿，左右不过是我待你好"
+          },
+          {
+            "pair_id": "pair_ed1c7fc597434ef8aaafe72030e11b05",
+            "segment_id": "seg_dd3446ec99e74b79a6d132b11c52bc82",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［089］封 答问",
+            "page_label": "1",
+            "target_context": "今天曾到什么地方走过？\n四点半因为寄一封信出门去，茫然地坐Bus到外白渡桥下来，抄到北四川路邮政局前，摊头上买了一本《良友》（不好，印刷也大退步），旋即回来，总之，做人无趣。\n刚才吃过夜饭吧？\n是的，今夜饭菜有鸡，虾，咸肉等，虾是二阿姨从常州带来的，伯群先生也在座，看样子他们的婚期就在最近，青春过了的人，对于这种事，除了觉得必要这一个思想外，不会感到怎样的兴奋吧。总之，人生不过尔尔。\n请问，足下对于婚姻的意见。\n这是个无聊的发问。我只觉"
+          }
+        ],
+        "pair_ids": [
+          "pair_33c7ad16ae8e44a480dff0c0920999ff",
+          "pair_49c94d686eed4bfb9077d328fe21a79a",
+          "pair_4f0574b4f70e41d0a4e75267013948eb",
+          "pair_6fd390ac7f674d1bbbd1ce41fdd9fe25",
+          "pair_9a478aa3d27a4466978a578e2fc82ca7",
+          "pair_a54b1b24cad24360ac3ce66125bba99a",
+          "pair_a565d0d0e92547dcaa55dbc108f2d10b",
+          "pair_c5a493d1bcb6493382f09111b3e594c1",
+          "pair_ed1c7fc597434ef8aaafe72030e11b05",
+          "pair_fe0b399ac237486aa0ffe489afe67bfa"
+        ],
+        "works": [
+          "【第叁卷】拌嘴抬杠",
+          "【第拾卷】命定爱你",
+          "【第拾壹卷】爱至永恒",
+          "【第拾肆卷】爱的牵挂",
+          "【第肆卷】刻骨相思",
+          "【第贰卷】衷情难抑"
+        ],
+        "verification": {
+          "probe": "可实在难于应命你替我代做不好小弟此身",
+          "verified_at": "2026-11-20T14:37:35+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_6e8ea343c5e943bc8e1fb6196507ca92",
+          "matched_locator": {
+            "work": "【第拾壹卷】爱至永恒",
+            "chapter": "第［213］封 蠢话",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": false
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:35+00:00"
+    },
+    {
+      "id": "rule_134c0e60aad34136ab72f207d1c9fe5b",
+      "job_id": "train_0df60ed2c4fb4c03803d4db235a8df4d",
+      "pack_id": "pack_0620705cfed34f7d889524157ac5ad16",
+      "rule_code": "R-SCENE-DIALOGUE",
+      "writer_key": "zhu_shenghao_letters",
+      "name": "对话人称与话轮处理",
+      "trigger_scene": "对话",
+      "input_features": "包含引号、问答、命令、感叹或说话动词的段落。",
+      "action": "保留说话人、听话人、话轮顺序和信息内容；按语料中的对话标记、称谓和语气词重组句子，不得把对话改成作者概述，也不得新增笑点或立场。",
+      "positive_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。——可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+      "modern_example": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切艺术绝缘，想起来寂寞得很。\n你几时走？\n我不知道恋爱是否原来就是一件丑恶的东西，还是人把它弄丑恶了的，但无论如何这两字总不给人好感。我希望人家不要以为我和你发生了恋爱，而且我写给你的信也并不是情书。，可笑的蠢话！\n想要谈谈时局战争一类的话，可是谈不来，不谈了。\n如果天真能倒下来，就好了，省得我明天还要跟你写信。你觉得我讨不讨厌？\n我待你好，我待你好，我待你好，我待你好。",
+      "source_work": "【第拾壹卷】爱至永恒",
+      "source_chapter": "第［213］封 蠢话",
+      "source_page": "1",
+      "source_segment_id": "seg_6e8ea343c5e943bc8e1fb6196507ca92",
+      "support_count": 15,
+      "distinct_works": 10,
+      "period_scope": "语料未标注时期",
+      "genre_scope": "语料未标注文类",
+      "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+      "counter_examples": [],
+      "evidence_level": "verified_multi_work",
+      "confidence": 0.56,
+      "status": "verified",
+      "extraction_method": "local_scene_alignment_v1",
+      "evidence": {
+        "rule_kind": "dialogue",
+        "modern_span": "",
+        "target_span": "",
+        "occurrences": [
+          {
+            "pair_id": "pair_33c7ad16ae8e44a480dff0c0920999ff",
+            "segment_id": "seg_260ef56e019e4b53b8bb1afe304f1fad",
+            "work_title": "【第拾壹卷】爱至永恒",
+            "chapter": "第［213］封 蠢话",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切",
+            "target_context": "松江有一个教员位置，有人已向我说过，大概有六七分把握，不过如这学期就要去上任，想起来有些心慌，而且我也不甚喜欢松江，又小又寂寞。\n郑天然寄了三本《世界名曲文库》给我，门外汉买给门外汉，甚为抱歉。《俄罗斯歌曲集》和《Falla (1) 歌曲集》还可以念着日本字哼哼，那本Schubert (2) 就只好看着发呆。顾敦已敦促了几次纪念刊的稿子，而且特别指定要白话诗，“能此者甚少，非借重不可”，实在难于应命，你替我代做不好？小弟此身自问已和一切"
+          },
+          {
+            "pair_id": "pair_a54b1b24cad24360ac3ce66125bba99a",
+            "segment_id": "seg_625beec9bfff41d098d816b194a33ca5",
+            "work_title": "【第拾壹卷】爱至永恒",
+            "chapter": "第［232］封 青梅",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "今天早上弄堂里叫卖青梅，喊着：“妹子要妹子？亲妹子，好妹子，好大格亲妹子要 ？”\n真的我这么许久不见你了，不知道几时才能托上帝的福再见你一次，今天是风雨凄凄，思想起来好不伤心人。\n舍弟很客气地来信请我端午节到家里去做客人，但要我衣裳穿得楚楚一点，因为他的太太不大看得惯寒酸（或者好听一点说落拓不拘细节）的样子。实在，我对于故乡的姑娘儿们是只有叹气的，尤其是爆发户气息的小商人阶级的女儿。嘉兴是太充满商人味儿的城市，你走遍四城门也找不到一个高",
+            "target_context": "今天早上弄堂里叫卖青梅，喊着：“妹子要妹子？亲妹子，好妹子，好大格亲妹子要 ？”\n真的我这么许久不见你了，不知道几时才能托上帝的福再见你一次，今天是风雨凄凄，思想起来好不伤心人也。\n舍弟很客气地来信请我端午节到家里去做客人，但要我衣裳穿得楚楚一点，因为他的太太不大看得惯寒酸（或者好听一点说落拓不拘细节）的样子。实在，我对于故乡的姑娘儿们是只有叹气的，尤其是爆发户气息的小商人阶级的女儿。嘉兴是太充满商人味儿的城市，你走遍四城门也找不到一个"
+          },
+          {
+            "pair_id": "pair_fb3ab054b6dd4a0db1c0e1bfc5f76e7d",
+            "segment_id": "seg_587c5cb90b7a4d2985d5dbc9bb775098",
+            "work_title": "【第拾肆卷】爱的牵挂",
+            "chapter": "第［291］封 佛法",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "在一处大寺院里巡礼，果然香火鼎盛，规模宏大，深叹佛法的无边，方丈名叶天士，用斋时请李培恩院长 (7) 向全体僧徒演说。请他教以公民常识，际此壮丁训练举行的时，如何致力国防，宣劳党国，大家肃听，佛说如是云云。出了山门，跨下梯阶，和一头小羊交了朋友，他告诉我石阶甚滑且峻，不信佛者，常遭颠踬。余谓余身有佛骨，闭目信步随所之，一脚跨三步而行，竟得无事。时有一队马乱冲直撞地奔上山坡，大家狼狈惊窜。小犬向小羊虐扰，小羊苦之，余不知是戏，怒以石子投犬",
+            "target_context": "在一处大寺院里巡礼，果然香火鼎盛，规模宏大，深叹佛法之无边，方丈名叶天士，用斋时请李培恩院长 (7) 向全体僧徒演说。请他教以公民常识，际此壮丁训练举行之时，如何致力国防，宣劳党国，大家肃听，佛说如是云云。出了山门，跨下梯阶，和一头小羊交了朋友，他告诉我石阶甚滑且峻，不信佛者，常遭颠踬。余谓余身有佛骨，闭目信步随所之，一脚跨三步而行，竟得无事。时有一队马乱冲直撞地奔上山坡，大家狼狈惊窜。小犬向小羊虐扰，小羊苦之，余不知是戏，怒以石子投犬"
+          },
+          {
+            "pair_id": "pair_a3329efd17ad4b22822b3b69a18e6173",
+            "segment_id": "seg_6589b84c84ca4fc3bf4a99680fe98be7",
+            "work_title": "【第贰卷】衷情难抑",
+            "chapter": "第［023］封 耍赖",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "昨夜写了一封信，因天冷不跑出去寄，今天因为觉得那信写得……呃，这个……那个……呢？有点……呃，所以，……所以扣留不发。\n天好像是很冷是不是？你有没有吱吱叫？\n因为……虽则……但是……所以……但是……然后……哈哈哈！\n做人顶好不要发表任何意见，是不是？\n我不懂你为什么要……你猜要什么？\n有人喜欢说这样的话，“今天天气好像似乎有点不大十分很热”，“他们两口子好像似乎颇颇有点不大十分很要好似地的样子”。\n你如不爱我，我一定要哭。你总不肯陪我玩",
+            "target_context": "昨夜写了一封信，因天冷不跑出去寄，今天因为觉得那信写得……呃，这个……那个……呢？有点……呃，所以，……所以扣留不发。\n天好像是很冷是不是？你有没有吱吱叫？\n因为……虽则……但是……所以……然而……于是……哈哈哈！\n做人顶好不要发表任何意见，是不是？\n我不懂你为什么要……你猜要什么？\n有人喜欢说这样的话，“今天天气好像似乎有点不大十分很热”，“他们两口子好像似乎颇颇有点不大十分很要好似地的样子”。\n你如不爱我，我一定要哭。你总不肯陪我玩"
+          },
+          {
+            "pair_id": "pair_23a3e25cc4c04be7bb75fbf61c59820f",
+            "segment_id": "seg_69066d363f564ca2bc8a4850b1a8d3a7",
+            "work_title": "【第贰卷】衷情难抑",
+            "chapter": "第［029］封 负气",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "本来是不该再写这信了，因为昨夜气了一夜，原谅我没有人可以告诉。\n话太多，实不知从何说起。只恨自己太不懂事，以后该明白一些，我是男人，你该得疑惧我的。一向太信任朋友两个字，以为既然是朋友，当然是由于彼此好感的结合，至于好感的到何程度，那当然不是勉强而来。但爱一个朋友，总不算是一件错的事，现在才知道要好是真不应该“太”的。我心里有无限的屈辱。\n愿你相信我一向是骗你，我没有待你好过，现在也不待你好，将来也不会待你好，这样也许你可以安心一点。交",
+            "target_context": "本来是不该再写这信了，因为昨夜气了一夜，原谅我没有人可以告诉。\n话太多，实不知从何说起。只恨自己太不懂事，以后该明白一些，我是男人，你该得疑惧我的。一向太信任朋友两个字，以为既然是朋友，当然是由于彼此好感的结合，至于好感的到何程度，那当然不是勉强而来。但爱一个朋友，总不算是一件错的事，现在才晓得要好是真不应该“太”的。我心里有无限的屈辱。\n愿你相信我一向是骗你，我没有待你好过，现在也不待你好，将来也不会待你好，这样也许你可以安心一点。交"
+          },
+          {
+            "pair_id": "pair_56f7902cdde04197933709bb74c2d340",
+            "segment_id": "seg_56bed8ace81b4c1ea2567b93ca647fd6",
+            "work_title": "【第叁卷】拌嘴抬杠",
+            "chapter": "第［062］封 不许",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "来信只有“ 若说没有写别字的先生，那来写别字的学生”一句话算是可爱的诡辩，此外似乎很有些缺少sportsmanship (22) 的样子。\n你自己对于自己的批评我是向来不要听的，你说你笨，你坏，你不好，你无情，你凶，都是太恭维了你自己，因为我最佩服这类人，而你则尚不够资格。至于说我给你装饰，那么不知道几时我曾给你涂过脂粉画过眉毛？\n你知不知道一句古老的话，太阳底下没有新的事物？我不用再告诉你宇宙是一个大的鸟笼了，你是年青得可怕！\n我不许",
+            "target_context": "来信只有“ 若说没有写别字的先生，那来写别字的学生”一句话算是可爱的诡辩，此外似乎很有些缺少sportsmanship (22) 的样子。\n你自己对于自己的批评我是向来不要听的，你说你笨，你坏，你不好，你无情，你凶，都是太恭维了你自己，因为我最佩服这类人，而你则尚不够资格。至于说我给你装饰，那么不知道几时我曾给你涂过脂粉画过眉毛？\n你知不知道一句古老的话，太阳底下没有新的事物？我不用再告诉你宇宙是一个大的鸟笼了，你是年青得可怕！\n我不许"
+          },
+          {
+            "pair_id": "pair_4f0574b4f70e41d0a4e75267013948eb",
+            "segment_id": "seg_19803e2d8bd74f69b5aad1793d943c6a",
+            "work_title": "【第拾卷】命定爱你",
+            "chapter": "第［207］封 家事",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "在编辑室的火炉旁熏了这么半天，热得身上发痒。回到自己房间里，并不冷，可是有些发抖的样子。心里又气闷又寂寞，躺在床上淌了些泪，但不能哭个痛快。\n家里等着我寄钱去补充兄弟的学费，可是薪水又发不出，存款现在恐怕不好抽，只好让他们自己去设法了。郑天然叫我代买两部佛典，一调查价钱要十块左右，实在没法子买给他。自己要买书也没钱， War and Peace (15) 已经读完，此后的黄昏如何消磨又大成问题。写信又写不出新鲜的话儿，左右不过是我待你好",
+            "target_context": "在编辑室的火炉旁熏了这么半天，热得身上发痒。回到自己房间里，并不冷，可是有些发抖的样子。心里又气闷又寂寞，躺在床上淌了些泪，但不能哭个痛快。\n家里等着我寄钱去补充兄弟的学费，可是薪水又发不出，存款现在恐怕不好抽，只好让他们自己去设法了。郑天然叫我代买两部佛典，一调查价钱要十块左右，实在没法子买给他。自己要买书也没钱， War and Peace (15) 已经读完，此后的黄昏如何消磨又大成问题。写信又写不出新鲜的话儿，左右不过是我待你好"
+          },
+          {
+            "pair_id": "pair_73e49bc23ca04a9b9fe32dc41c68e1c7",
+            "segment_id": "seg_adb0e8adac6742db8114afb17fc4b525",
+            "work_title": "【第肆卷】刻骨相思",
+            "chapter": "第［077］封 乏味",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "挨过了一个无聊的聚餐，回到斗室里剥去衣裳（我不想对你讲究无聊的礼貌，一定要衣冠端正而写信），就在纸上写上了好人两个字，这光景正像受了委屈的孩子扑到娘怀里就哇的一声哭起来一样，除了这我也想不出什么安慰自己的办法了。\n委屈是并没有什么委屈，不过觉得乏味得很，跟别人在一起的时候，我总是格外厌世的。今晚是本级在上海的同学欢送陈尧圣出国，虽然都是老同学，我倒觉得说不出的生疏；坐在那里，尽可能地一言不发，如果别人问我什么，就用最简短的字句回答，能用",
+            "target_context": "挨过了一个无聊的聚餐，回到斗室里剥去衣裳（我不想对你讲究无聊的礼貌，一定要衣冠端正而写信），便在纸上写上了好人两个字，这光景正像受了委屈的孩子扑到娘怀里便哇的一声哭起来一样，除了这我也想不出什么安慰自己的办法了。\n委屈是并没有什么委屈，不过觉得乏味得很，跟别人在一起的时候，我总是格外厌世的。今晚是本级在上海的同学欢送陈尧圣出国，虽然都是老同学，我却觉得说不出的生疏；坐在那里，尽可能地一言不发，如果别人问我什么，便用最简短的字句回答，能用"
+          },
+          {
+            "pair_id": "pair_bed9a069756c4920b49ca40e3c7ab984",
+            "segment_id": "seg_2d671a5d1f5d4835bba580a69c3c33ca",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［177］封 梦你",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "星期日，今天我比平日早起半点钟，开开窗，先让外面的冷风洗我那留着泪痕的脸，默默地回味着甜蜜而感伤的梦境，感觉到真正的幸福。\n因为昨夜我曾梦着你，梦得那么清楚而分明，虽然仍不免很有些傻气。我是到杭州来了，他们（我不知道他们是谁，但总之是他们）为着欢迎我，特为我开映卓别林的影片，你同着张荃也来了。我很想坐在你的身旁，但是座位都已占据满了，然后他们把我葬在坟墓里，连着坟墓把我扛到你的跟前。我可以隔着坟墓和你说话，但是看不见你，眼前只是一片黑，",
+            "target_context": "星期日，今天我比平日早起半点钟，开开窗，先让外面的冷风洗我那留着泪痕的脸，默默地回味着甜蜜而感伤的梦境，感觉到真正的幸福。\n因为昨夜我曾梦着你，梦得那么清楚而分明，虽然仍不免很有些傻气。我是到杭州来了，他们（我不知道他们是谁，但总之是他们）为着欢迎我，特为我开映卓别林的影片，你同着张荃也来了。我很想坐在你的身旁，但是座位都已占据满了，于是他们把我葬在坟墓里，连着坟墓把我扛到你的跟前。我可以隔着坟墓和你说话，但是看不见你，眼前只是一片黑，"
+          },
+          {
+            "pair_id": "pair_c2eade35f42646f5a3f36c0f362c4bd5",
+            "segment_id": "seg_43e4e3dd47df4d21af3ce5808f386bc5",
+            "work_title": "【第玖卷】红颜知己",
+            "chapter": "第［184］封 科学",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "昨天我看了一本一个美国新闻记者论苏联的书，其中多说苏联的坏话，虽然“也许”是一种反宣传，但我相信他所说的并非全是诳话。因为我们自己也能想像得到，在那里个人的言论和行动的自由，即使不是完全被剥夺，多少是被轻视了的，在革命时期中，相当残酷的事也不免要发生，况且社会主义的“道德”原来和人道主义的妇人的仁并不一致。在那里的人民生活，当然是很刻苦的，尤其比较起物质文明的美国来。因此在一个过惯安适生活，极端尊重个人自由的美国人眼中，不免要出怨言，这",
+            "target_context": "昨天我看了一本一个美国新闻记者论苏联的书，其中多说苏联的坏话，虽然“也许”是一种反宣传，但我相信他所说的并非全是诳话。因为我们自己也能想像得到，在那里个人的言论和行动的自由，即使不是完全被剥夺，多少是被轻视了的，在革命时期中，相当残酷的事也不免要发生，况且社会主义的“道德”原来和人道主义的妇人之仁并不一致。在那里的人民生活，当然是很刻苦的，尤其比较起物质文明的美国来。因此在一个过惯安适生活，极端尊重个人自由的美国人眼中，不免要出怨言，这"
+          },
+          {
+            "pair_id": "pair_d44a31ff619a4879ac4b24d04eafb8ec",
+            "segment_id": "seg_9de6bd91c8924c9c985ed1b5f9580af9",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［114］封 电影",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "我觉得，“小姐”比“女士”不肉麻得多，你以为如何？\n“她”字完全是多事；“他对她说”固然明白，“她对她说”岂不仍旧弄不清楚，还要分写作“枕 ”和“ ”？\n今晚没事做，因此写信，虽然并不高兴写。\n从前星期日也可以整天住在家里，近来老想“到上海去”（在我们这里是这样说的），太费时间，从提篮桥到抛球场一段电车总得一二十分钟，等车子的时间不算，到法租界去得四十分钟，没有特别的事总不大上算。我最常到的两条路是四马路和北四川路，四马路自然是因为书店",
+            "target_context": "我觉得，“小姐”比“女士”不肉麻得多，你以为如何？\n“她”字完全是多事；“他对她说”固然明白，“她对她说”岂不仍旧弄不清楚，还要分写作“枕 ”和“ ”？\n今晚没事做，因此写信，虽然并不高兴写。\n从前星期日也可以整天住在家里，近来老想“到上海去”（在我们这里是这样说的），太费时间，从提篮桥到抛球场一段电车总得一二十分钟，等车子的时间不算，到法租界去得四十分钟，没有特别的事总不大上算。我最常到的两条路是四马路和北四川路，四马路自然是因为书店"
+          },
+          {
+            "pair_id": "pair_856506a9b94648f189a3983e0975cb8f",
+            "segment_id": "seg_b0d3570e32734bfab4be4711db224b0e",
+            "work_title": "【第陆卷】切磋诗词",
+            "chapter": "第［120］封 生熟",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "昨夜又受了一夜难，今天头颈的两侧肿了起来，仍然没有死。\n因为放假，在房间里躲了一天，看皇家电影画报，即使是电影杂志，英国人出的也要比美国人出的文章漂亮得多。比如说《卡尔门要不要剃掉他的小胡子》这一个卑琐的题目，也会写得颇生动。\n似乎我很好辩，昨夜醒着时，专在想辩驳你的话，我想你说的“没有恋爱经验的人决不会心跳”这句话确实是异样重大的错误，很简单地反问你一句，那么富有恋爱经验的人反而会心跳吗？从未上过战场的人不会心跳，久历战场的人反会心跳",
+            "target_context": "昨夜又受了一夜难，今天头颈的两侧肿了起来，仍然没有死。\n因为放假，在房间里躲了一天，看皇家电影画报，即使是电影杂志，英国人出的也要比美国人出的文章漂亮得多。比如说《卡尔门要不要剃掉他的小胡子》这一个卑琐的题目，也会写得颇生动。\n似乎我很好辩，昨夜醒着时，专在想辩驳你的话，我想你说的“没有恋爱经验的人决不会心跳”这句话确实是异样重大的错误，很简单地反问你一句，那么富有恋爱经验的人反而会心跳吗？从未上过战场的人不会心跳，久历战场的人反会心跳"
+          },
+          {
+            "pair_id": "pair_09e9a50b9a354541b01c3ab77b93b56c",
+            "segment_id": "seg_aa69310ff90149f782c5859074812bde",
+            "work_title": "【第捌卷】爱到深处",
+            "chapter": "第［155］封 幼稚",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "我对于一切的意见，都脱不了幼稚两个字，想起来要脸孔红。\n世上最傻不过的人就是母亲（这又是一个意见），要是我做女人生了一个儿子（或女儿），我一定不高兴爱他。\n天晴使人不快活，因为又要烦闷。\n你如肯做我干女儿，我一定把你掌上珠样看待，肯不肯呢？\n今天早上跑出来，看见厂屋顶下半旗，想了一想，才知道今天是九一八。其实这种仪式也不过空感慨一下，毫无用处。\n活着无趣味，一点点使自己满足的事都没有，而就此死了，又不能甘心。\n想来想去只觉得你比我更可怜",
+            "target_context": "我对于一切的意见，都脱不了幼稚两个字，想起来要脸孔红。\n世上最傻不过的人就是母亲（这又是一个意见），要是我做女人生了一个儿子（或女儿），我一定不高兴爱他。\n天晴使人不快活，因为又要烦闷。\n你如肯做我干女儿，我一定把你掌上珠样看待，肯不肯呢？\n今天早上跑出来，看见厂屋顶下半旗，想了一想，才知道今天是九一八。其实这种仪式也不过空感慨一下，毫无用处。\n活着无趣味，一点点使自己满足的事都没有，而就此死了，又不能甘心。\n想来想去只觉得你比我更可怜"
+          },
+          {
+            "pair_id": "pair_b7668e1146c148b0aefbd29364efe7d3",
+            "segment_id": "seg_73e5858c7fb24941a2a885c8cde3c1bb",
+            "work_title": "【第捌卷】爱到深处",
+            "chapter": "第［160］封 史记",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "心烦得想死，可是不再见你一面而死，又有些不甘心。\n昨夜梦见汉高祖，他要我把《史记》译为英文，费了整天工夫，我把《史记菁华录》上的《项羽本纪》译完，最后一段译不出，我就对他说可以不用译。我告诉了他两句诗句，他大为得意，连忙召集群臣，大开宴会，席上把这两句诗念了出来，说是自己做的（“年年老我春光里，片片花飞是异乡”），大家一齐喝彩。我说：“陛下，你忘了，这两句诗是我告诉你的。”他恼羞成怒，就把我的手指头都斫去了。他的女儿因为她父亲太残忍，和",
+            "target_context": "心烦得想死，可是不再见你一面而死，又有些不甘心。\n昨夜梦见汉高祖，他要我把《史记》译为英文，费了整天工夫，我把《史记菁华录》上的《项羽本纪》译完，最后一段译不出，我便对他说可以不用译。我告诉了他两句诗句，他大为得意，连忙召集群臣，大开宴会，席上把这两句诗念了出来，说是自己做的（“年年老我春光里，片片花飞是异乡”），大家一齐喝彩。我说：“陛下，你忘了，这两句诗是我告诉你的。”他恼羞成怒，便把我的手指头都斫去了。他的女儿因为她父亲太残忍，和"
+          },
+          {
+            "pair_id": "pair_514d6a6ef64648cfade3ca039beda9e1",
+            "segment_id": "seg_bbd0057b145a44499f04f8b49aa7d614",
+            "work_title": "【第伍卷】畅聊人生",
+            "chapter": "四、我叫任铭善到我家来玩，他想了好几天，终于决定不来。",
+            "page_label": "1",
+            "scene_tags": [
+              "对话"
+            ],
+            "modern_context": "苦笑，云何哉。\n看见太阳，心里就有了春天，天气真有暖意，即使不怎样暖（否则室内不用生火炉），至少有这么一点“意”。可是上海是没有春天的，多么想在一块无人的青草地上倒下来做梦呢。手心里确是润着汗，今年的冬天是无需乎皮袍子的，只是不知几时才会下雪，虽然我并不盼望。\n你的来看你的朋友，如果不是一个古怪的人，就是一个平常的人，因为你要叫我猜，我就猜她（不是他吧）是一个古怪（means (2) 有些特殊的地方）的人，否则你没有向我特别提说的必要。",
+            "target_context": "苦笑而已，云何哉。\n看见太阳，心里便有了春天，天气真有暖意，即使不怎样暖（否则室内不用生火炉），至少有这么一点“意”。可是上海是没有春天的，多么想在一块无人的青草地上倒下来做梦哩。手心里确是润着汗，今年的冬天是无需乎皮袍子的，只是不知几时才会下雪，虽然我并不盼望。\n你的来看你的朋友，如果不是一个古怪的人，便是一个平常的人，因为你要叫我猜，我便猜她（不是他吧）是一个古怪（means (2) 有些特殊的地方）的人，否则你没有向我特别提说的必"
+          }
+        ],
+        "pair_ids": [
+          "pair_09e9a50b9a354541b01c3ab77b93b56c",
+          "pair_23a3e25cc4c04be7bb75fbf61c59820f",
+          "pair_33c7ad16ae8e44a480dff0c0920999ff",
+          "pair_4f0574b4f70e41d0a4e75267013948eb",
+          "pair_514d6a6ef64648cfade3ca039beda9e1",
+          "pair_56f7902cdde04197933709bb74c2d340",
+          "pair_73e49bc23ca04a9b9fe32dc41c68e1c7",
+          "pair_856506a9b94648f189a3983e0975cb8f",
+          "pair_a3329efd17ad4b22822b3b69a18e6173",
+          "pair_a54b1b24cad24360ac3ce66125bba99a",
+          "pair_b7668e1146c148b0aefbd29364efe7d3",
+          "pair_bed9a069756c4920b49ca40e3c7ab984",
+          "pair_c2eade35f42646f5a3f36c0f362c4bd5",
+          "pair_d44a31ff619a4879ac4b24d04eafb8ec",
+          "pair_fb3ab054b6dd4a0db1c0e1bfc5f76e7d"
+        ],
+        "works": [
+          "【第伍卷】畅聊人生",
+          "【第叁卷】拌嘴抬杠",
+          "【第拾卷】命定爱你",
+          "【第拾壹卷】爱至永恒",
+          "【第拾肆卷】爱的牵挂",
+          "【第捌卷】爱到深处",
+          "【第玖卷】红颜知己",
+          "【第肆卷】刻骨相思",
+          "【第贰卷】衷情难抑",
+          "【第陆卷】切磋诗词"
+        ],
+        "verification": {
+          "probe": "在难于应命你替我代做不好小弟此身自问",
+          "verified_at": "2026-11-20T14:37:35+00:00",
+          "source_verified": true,
+          "match_method": "fuzzy_text_search",
+          "matched_segment_id": "seg_6e8ea343c5e943bc8e1fb6196507ca92",
+          "matched_locator": {
+            "work": "【第拾壹卷】爱至永恒",
+            "chapter": "第［213］封 蠢话",
+            "page_start": 0,
+            "page_end": 0
+          }
+        },
+        "core_eligible": true
+      },
+      "created_at": "2026-11-20T14:36:54+00:00",
+      "updated_at": "2026-11-20T14:37:35+00:00"
+    }
+  ],
+  "research_hypotheses": []
+}

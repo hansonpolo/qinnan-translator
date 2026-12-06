@@ -1,0 +1,3450 @@
+[
+  {
+    "id": "rule_a7bdd167038340caa58372329215be86",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-001",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“倒”→“却”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“倒”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“倒”按目标语料习惯重组为“却”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "爱的人去赴他情人的约会，像一个放学归来的儿童；可是当他和情人分别的时候，却像上学去一般满脸懊丧。 (退后) 【朱丽叶自上方重上。 朱嘘! 罗密欧!",
+    "modern_example": "爱的人去赴他情人的约会，像一个放学归来的儿童；可是当他和情人分别的时候，倒像上学去一般满脸懊丧。 (退后) 【朱丽叶自上方重上。 朱嘘! 罗密欧!",
+    "source_work": "三 罗密欧与朱丽叶",
+    "source_chapter": "三 罗密欧与朱丽叶",
+    "source_page": "1",
+    "source_segment_id": "seg_4bb501eb71db47219896d57d7f3a101e",
+    "support_count": 18,
+    "distinct_works": 4,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_cba066fe3a9a409087ccb0c99a099067",
+        "segment_id": "seg_ddd0ce241a7749ce9e825c92548c803f",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "幽默",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "泰正是他，正是罗密欧这小杂种。 凯别生气，好侄儿，让他去吧。 瞧他的举动倒也规规矩矩；说句老实话，在维洛那城里，他也算得一个品行很好的青年。 我无",
+        "target_context": "凯诸位朋友，欢迎欢迎! 足趾上不生茧的小姐太太们要跟你们跳一回儿舞呢。 啊",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_8ffdec44c46e4e8380a796e718aa058e",
+        "segment_id": "seg_7e02e609f5574b8ea7273be05bf0cd6a",
+        "work_title": "四 汉姆莱脱",
+        "chapter": "四 汉姆莱脱",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "幽默",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "汉睡在姑娘大腿的中间，想起来倒是很有趣的。 汉没有什么。 莪您在开玩笑呢，殿下。 莪嗯，殿下。 汉上帝",
+        "target_context": "汉睡在姑娘大腿的中间，想起来倒是很有趣的。 汉没有什么。 莪您在开玩笑哩，",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "verified_multi_work",
+    "confidence": 0.82,
+    "status": "verified",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "倒",
+      "target_span": "却",
+      "occurrences": [
+        {
+          "pair_id": "pair_370d0438eaba4810a9e85417b428b56b",
+          "segment_id": "seg_68a23579020c443c8f0e2cf57a2904e5",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "爱的人去赴他情人的约会，像一个放学归来的儿童；可是当他和情人分别的时候，倒像上学去一般满脸懊丧。 (退后) 【朱丽叶自上方重上。 朱嘘! 罗密欧!",
+          "target_context": "爱的人去赴他情人的约会，像一个放学归来的儿童；可是当他和情人分别的时候，却像上学去一般满脸懊丧。 (退后) 【朱丽叶自上方重上。 朱嘘! 罗密欧!"
+        },
+        {
+          "pair_id": "pair_370d0438eaba4810a9e85417b428b56b",
+          "segment_id": "seg_68a23579020c443c8f0e2cf57a2904e5",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "充实我的青囊。 都含着玄妙的造化生机。 罪恶有时反会造成善果。 吃下腹中倒会昏迷不醒。 死就会蛀蚀进它的心中。 【罗密欧上。 罗早安，神父。 劳上",
+          "target_context": "充实我的青囊。 都含着玄妙的造化生机。 罪恶有时反会造成善果。 吃下腹中却会昏迷不醒。 死便会蛀蚀进它的心中。 【罗密欧上。 罗早安，神父。 劳上"
+        },
+        {
+          "pair_id": "pair_c8c30ff0050344429626d9bc107f351a",
+          "segment_id": "seg_a95310934e9a4fc398ebfc2bcc22068d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "我的顶好的朋友! 啊，温文的泰保尔脱，正直的绅士! 想不到我活到今天，倒会看见你死去!",
+          "target_context": "我的顶好的朋友! 啊，温文的泰保尔脱，正直的绅士! 想不到我活到今天，却会看见你死去!"
+        },
+        {
+          "pair_id": "pair_9f0081cba96549c39816ea7c71167929",
+          "segment_id": "seg_430ead6e057148e8a330b23bee731a8d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "劳放下你的卤莽的手! 你是一个男子吗? 你的形状是一个男子，你倒流着妇人的眼泪；你的狂暴的举动，实在是一头野兽的无可理喻的咆哮。 你这须",
+          "target_context": "劳放下你的卤莽的手! 你是一个男子吗? 你的形状是一个男子，你却流着妇人的眼泪；你的狂暴的举动，简直是一头野兽的无可理喻的咆哮。 你这须"
+        },
+        {
+          "pair_id": "pair_9f0081cba96549c39816ea7c71167929",
+          "segment_id": "seg_430ead6e057148e8a330b23bee731a8d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "什么你要怨恨天地，怨恨你自己的生不逢辰? 天地好容易生下你这一个人来，你倒要亲手把你自己摧毁! 呸!呸! 你有的是一副堂堂的七尺的躯，有的是热情和",
+          "target_context": "什么你要怨恨天地，怨恨你自己的生不逢辰? 天地好容易生下你这一个人来，你却要亲手把你自己摧毁! 呸!呸! 你有的是一副堂堂的七尺之躯，有的是热情和"
+        },
+        {
+          "pair_id": "pair_9f0081cba96549c39816ea7c71167929",
+          "segment_id": "seg_430ead6e057148e8a330b23bee731a8d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "你自己摧毁! 呸!呸! 你有的是一副堂堂的七尺的躯，有的是热情和智慧，你倒不知道把它们好好利用，这岂不是辜负了你的七尺的躯，辜负了你的热情和智慧?",
+          "target_context": "你自己摧毁! 呸!呸! 你有的是一副堂堂的七尺之躯，有的是热情和智慧，你却不知道把它们好好利用，这岂不是辜负了你的七尺之躯，辜负了你的热情和智慧?"
+        },
+        {
+          "pair_id": "pair_9f0081cba96549c39816ea7c71167929",
+          "segment_id": "seg_430ead6e057148e8a330b23bee731a8d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "杀，可是她现在好好活着，这是你的第一件幸事。 泰保尔脱要把你杀死，可是你倒杀死了泰保尔脱，这是你的第二件幸事。 法律上本来规定杀人抵命，可是它对你",
+          "target_context": "杀，可是她现在好好活着，这是你的第一件幸事。 泰保尔脱要把你杀死，可是你却杀死了泰保尔脱，这是你的第二件幸事。 法律上本来规定杀人抵命，可是它对你"
+        },
+        {
+          "pair_id": "pair_9f0081cba96549c39816ea7c71167929",
+          "segment_id": "seg_430ead6e057148e8a330b23bee731a8d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "处分，这是你的第三件幸事。 这许多幸事照顾着你，幸福穿着盛装向你献媚，你倒像一个倔强乖僻的女孩，向你的命运和爱情撅起了嘴唇。 留心，留心，像这样不",
+          "target_context": "处分，这是你的第三件幸事。 这许多幸事照顾着你，幸福穿着盛装向你献媚，你却像一个倔强乖僻的女孩，向你的命运和爱情撅起了嘴唇。 留心，留心，像这样不"
+        },
+        {
+          "pair_id": "pair_d0ecaeec6f964afd89fa33437bc1af8f",
+          "segment_id": "seg_ba4b19fe13564d7a8f5bb58e548326a9",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "一切都传给他；我的生命，财产，一切都是死神的! 巴难道我眼巴巴望到天明，倒让我看见这一个凄惨的情景吗? 凯妻倒霉的，不幸的，可恨的日子! 永无休止",
+          "target_context": "一切都传给他；我的生命，财产，一切都是死神的! 巴难道我眼巴巴望到天明，却让我看见这一个凄惨的情景吗? 凯妻倒霉的，不幸的，可恨的日子! 永无休止"
+        },
+        {
+          "pair_id": "pair_d0ecaeec6f964afd89fa33437bc1af8f",
+          "segment_id": "seg_ba4b19fe13564d7a8f5bb58e548326a9",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "我就生了这一个孩子，这一个可怜的疼爱的孩子，她是我唯一的欢喜和安慰，现在倒被残酷的死神从我眼前夺了去啦! 乳媪好苦啊! 好苦的，好苦的，好苦的日子",
+          "target_context": "我就生了这一个孩子，这一个可怜的疼爱的孩子，她是我唯一的欢喜和安慰，现在却被残酷的死神从我眼前夺了去啦! 乳媪好苦啊! 好苦的，好苦的，好苦的日子"
+        },
+        {
+          "pair_id": "pair_f692e37999b04481af65d8074a494f09",
+          "segment_id": "seg_d88ca7d74cee44f2aae1c54174ec8a43",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "所以要跑下这个坟墓里去，一部分的原因是要探望探望我的爱人，可是主要的理由倒是要从她的手指上取下一个宝贵的指环，因为我有一个很重要的用途。 所以你赶",
+          "target_context": "所以要跑下这个坟墓里去，一部分的原因是要探望探望我的爱人，可是主要的理由却是要从她的手指上取下一个宝贵的指环，因为我有一个很重要的用途。 所以你赶"
+        },
+        {
+          "pair_id": "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+          "segment_id": "seg_0e049783ad0b4d9ca9591d136d4cc76e",
+          "work_title": "三 一个教师所说的故事",
+          "chapter": "三 一个教师所说的故事",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "静! 我还能够想象出他的样子来，可怜的任性的乔。 天知道他虽然私离行伍，倒不是懦怯! 无论什么人一看他那双正直的碧眼会那样相信的。 但是我想他们把",
+          "target_context": "静! 我还能够想象出他的样子来，可怜的任性的乔。 天知道他虽然私离行伍，却不是懦怯! 无论什么人一看他那双正直的碧眼会那样相信的。 但是我想他们把"
+        },
+        {
+          "pair_id": "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+          "segment_id": "seg_0e049783ad0b4d9ca9591d136d4cc76e",
+          "work_title": "三 一个教师所说的故事",
+          "chapter": "三 一个教师所说的故事",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "于黄土了。 想起来是有些讽刺性的，他在一个月之前不愿去做合法的炮灰，现在倒是他自己一方面的人打死了他! 也许是有些讽刺性的，他把他这儿子遗留给这样",
+          "target_context": "于黄土了。 想起来是有些讽刺性的，他在一个月之前不愿去做合法的炮灰，现在却是他自己一方面的人打死了他! 也许是有些讽刺性的，他把他这儿子遗留给这样"
+        },
+        {
+          "pair_id": "pair_98f5bc81feda4a468b2cbef044e3301c",
+          "segment_id": "seg_5c7a61f1f4e24e81bf65d2155de03d33",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "死的儿子为了尽他的孝道起见，必须有一个时期服丧守制，但是固执不变的哀伤，倒是一种逆天背理的愚行，不是堂堂男子所应有的举止；它表显出一个不肯安于天命",
+          "target_context": "死的儿子为了尽他的孝道起见，必须有一个时期服丧守制，然而固执不变的哀伤，却是一种逆天背理的愚行，不是堂堂男子所应有的举止；它表显出一个不肯安于天命"
+        },
+        {
+          "pair_id": "pair_b9d7193136074d3cb8d2b00d79764cef",
+          "segment_id": "seg_7ef5efa884eb43349efde15b0b7bb2dc",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "喇叭就吹打起来，欢祝万寿。 汉嗯，是的。 可是我虽然从小就熟习这种风俗，倒也不是常常举行的。这一种酗酒纵乐的风俗，使我们在东西各国受到许多诽毁；他",
+          "target_context": "喇叭便吹打起来，欢祝万寿。 汉嗯，是的。 可是我虽然从小就熟习这种风俗，却也不是常常举行的。这一种酗酒纵乐的风俗，使我们在东西各国受到许多诽毁；他"
+        }
+      ],
+      "pair_ids": [
+        "pair_065807ba929c4bb0818576d3112f17d9",
+        "pair_28062a97f30a4c73bfcb4c728d5c9003",
+        "pair_370d0438eaba4810a9e85417b428b56b",
+        "pair_49c91e8a56c9449e85efa91acce941cd",
+        "pair_699722ab99e94c13bda72e21eeb37e4f",
+        "pair_6d513fc0abd34c779eda9cc4e2057847",
+        "pair_7aad767c4247454bb145027f12aec796",
+        "pair_98f5bc81feda4a468b2cbef044e3301c",
+        "pair_9f0081cba96549c39816ea7c71167929",
+        "pair_b907594b3b4b44a98e61c8ace02d70eb",
+        "pair_b9d7193136074d3cb8d2b00d79764cef",
+        "pair_bde5f5f226b04a7e910c8b1a88392b78",
+        "pair_c8c30ff0050344429626d9bc107f351a",
+        "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+        "pair_d0ecaeec6f964afd89fa33437bc1af8f",
+        "pair_df6afdaf45124f6c853b50ad119133a5",
+        "pair_eef8bcb363e24ad8a9db9ddf57e3bb79",
+        "pair_f692e37999b04481af65d8074a494f09"
+      ],
+      "works": [
+        "三 一个教师所说的故事",
+        "三 罗密欧与朱丽叶",
+        "五 理查二世的悲剧",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "童可是当他和情人分别的时候却像上学去",
+        "verified_at": "2026-11-20T14:42:51+00:00",
+        "source_verified": true,
+        "match_method": "fuzzy_text_search",
+        "matched_segment_id": "seg_4bb501eb71db47219896d57d7f3a101e",
+        "matched_locator": {
+          "work": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": true
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:42:51+00:00"
+  },
+  {
+    "id": "rule_b0fc2a04104448e597d47ddf589c8572",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-002",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“的”→“之”",
+    "trigger_scene": "叙述",
+    "input_features": "普通中文片段包含“的”；常见场景：叙述。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的”按目标语料习惯重组为“之”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "这是《仲夏夜之梦》第二幕第二场中众小仙给仙后蒂泰妮娅催眠时所唱的歌。 仔细毒害了她的宁",
+    "modern_example": "这是《仲夏夜的梦》第二幕第二场中众小仙给仙后蒂泰妮娅催眠时所唱的歌。 仔细毒害了她的宁",
+    "source_work": "二 晚安，睡睡吧",
+    "source_chapter": "二 晚安，睡睡吧",
+    "source_page": "1",
+    "source_segment_id": "seg_a41161e024d14e31b8d0885d2b0a3352",
+    "support_count": 16,
+    "distinct_works": 6,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_e3e7cd382ce04d8faa25ae37ecc19f45",
+        "segment_id": "seg_91369ca030ca4445a6d53fd3f274bd2b",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "卞我说你一定有了恋爱，果然猜得不错。 罗好一个每发必中的射手! 我所爱的是一位美貌的姑娘。 卞好兄弟，只要目标准确，不怕发而不中",
+        "target_context": "卞我说你一定有了恋爱，果然猜得不错。 罗好一个每发必中的射手! 我所爱的是",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_cba066fe3a9a409087ccb0c99a099067",
+        "segment_id": "seg_ddd0ce241a7749ce9e825c92548c803f",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "幽默",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "凯诸位朋友，欢迎欢迎! 足趾上不生茧的小姐太太们要跟你们跳一回儿舞呢。 啊哈! 我的小姐们，你们中间现在有什么",
+        "target_context": "凯诸位朋友，欢迎欢迎! 足趾上不生茧的小姐太太们要跟你们跳一回儿舞呢。 啊",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "verified_multi_work",
+    "confidence": 0.82,
+    "status": "verified",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "的",
+      "target_span": "之",
+      "occurrences": [
+        {
+          "pair_id": "pair_1d13437a564f46d89b5819a7381328ac",
+          "segment_id": "seg_a41161e024d14e31b8d0885d2b0a3352",
+          "work_title": "二 晚安，睡睡吧",
+          "chapter": "二 晚安，睡睡吧",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "叙述",
+            "抒情"
+          ],
+          "modern_context": "这是《仲夏夜的梦》第二幕第二场中众小仙给仙后蒂泰妮娅催眠时所唱的歌。 仔细毒害了她的宁",
+          "target_context": "这是《仲夏夜之梦》第二幕第二场中众小仙给仙后蒂泰妮娅催眠时所唱的歌。 仔细毒害了她的宁"
+        },
+        {
+          "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+          "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+          "work_title": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "轨。 他开始惶恐地流起汗来。 老周向他蔼然一笑，从他的旧书上读出一句圣人的言：“现在听我读吧。 我的书上说‘在家千日安，出外无穷苦’。” OA 受",
+          "target_context": "轨。 他开始惶恐地流起汗来。 老周向他蔼然一笑，从他的旧书上读出一句圣人之言：“现在听我读吧。 我的书上说‘在家千日安，出外无穷苦’。” OA 受"
+        },
+        {
+          "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+          "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+          "work_title": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "愿走一条枯烂的木板桥。 在那边长城之下埋葬着无数的秘密。 那边有你的容身的处。 在那更楼之下有一条秘密的路，通到一间密室，你可以安全地躲藏起来，直",
+          "target_context": "愿走一条枯烂的木板桥。 在那边长城之下埋葬着无数的秘密。 那边有你的容身之处。 在那更楼之下有一条秘密的路，通到一间密室，你可以安全地躲藏起来，直"
+        },
+        {
+          "pair_id": "pair_0da42571baa2414baa663079dd64e234",
+          "segment_id": "seg_12a2917d03f8430faf1ea2d67658149c",
+          "work_title": "一 茴香盛开的水滩",
+          "chapter": "一 茴香盛开的水滩",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "这是《仲夏夜的梦》第二幕第一场中仙王奥布朗向下属迫克布置任务时的唱词。这首诗和下面的一",
+          "target_context": "这是《仲夏夜之梦》第二幕第一场中仙王奥布朗向下属迫克布置任务时的唱词。这首诗和下面的一"
+        },
+        {
+          "pair_id": "pair_c8c30ff0050344429626d9bc107f351a",
+          "segment_id": "seg_a95310934e9a4fc398ebfc2bcc22068d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "赶快碎裂了吧! 失去了光明的眼睛，你从此不能再见天日了! 你这俗恶的泥土的躯，赶快停止了呼吸，复归于泥土，去和罗密欧同眠在一个圹穴里吧! 乳媪啊!",
+          "target_context": "赶快碎裂了吧! 失去了光明的眼睛，你从此不能再见天日了! 你这俗恶的泥土之躯，赶快停止了呼吸，复归于泥土，去和罗密欧同眠在一个圹穴里吧! 乳媪啊!"
+        },
+        {
+          "pair_id": "pair_9f0081cba96549c39816ea7c71167929",
+          "segment_id": "seg_430ead6e057148e8a330b23bee731a8d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "你这一个人来，你倒要亲手把你自己摧毁! 呸!呸! 你有的是一副堂堂的七尺的躯，有的是热情和智慧，你倒不知道把它们好好利用，这岂不是辜负了你的七尺的",
+          "target_context": "你这一个人来，你却要亲手把你自己摧毁! 呸!呸! 你有的是一副堂堂的七尺之躯，有的是热情和智慧，你却不知道把它们好好利用，这岂不是辜负了你的七尺之"
+        },
+        {
+          "pair_id": "pair_9f0081cba96549c39816ea7c71167929",
+          "segment_id": "seg_430ead6e057148e8a330b23bee731a8d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "的躯，有的是热情和智慧，你倒不知道把它们好好利用，这岂不是辜负了你的七尺的躯，辜负了你的热情和智慧? 你的堂堂的仪表不过是一尊蜡塑的形像，没有一点",
+          "target_context": "之躯，有的是热情和智慧，你却不知道把它们好好利用，这岂不是辜负了你的七尺之躯，辜负了你的热情和智慧? 你的堂堂的仪表不过是一尊蜡塑的形像，没有一点"
+        },
+        {
+          "pair_id": "pair_98f5bc81feda4a468b2cbef044e3301c",
+          "segment_id": "seg_5c7a61f1f4e24e81bf65d2155de03d33",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "王汉姆莱脱，你这样孝思不匮，原是你天性中纯笃过人的处；可是你要知道，你的父亲也曾失去过一个父亲，那失去的父亲自己也失去过父",
+          "target_context": "王汉姆莱脱，你这样孝思不匮，原是你天性中纯笃过人之处；可是你要知道，你的父亲也曾失去过一个父亲，那失去的父亲自己也失去过父"
+        },
+        {
+          "pair_id": "pair_98f5bc81feda4a468b2cbef044e3301c",
+          "segment_id": "seg_5c7a61f1f4e24e81bf65d2155de03d33",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "知道，你是王位的直接的继承者，我要给你尊荣和恩宠，不亚于一个最慈爱的父亲的于他的儿子。 至于你要回到威登堡去继续求学的意思，那是完全违反我们的愿望",
+          "target_context": "知道，你是王位的直接的继承者，我要给你尊荣和恩宠，不亚于一个最慈爱的父亲之于他的儿子。 至于你要回到威登堡去继续求学的意思，那是完全违反我们的愿望"
+        },
+        {
+          "pair_id": "pair_98f5bc81feda4a468b2cbef044e3301c",
+          "segment_id": "seg_5c7a61f1f4e24e81bf65d2155de03d33",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "，正像我一点不像赫邱利斯 [1] 一样。 只有一个月的时间，她那流着虚伪的泪的眼睛还没有消去它们的红肿，她就嫁了人了。 啊，罪恶的匆促，这样迫不及",
+          "target_context": "，正像我一点不像赫邱利斯 [1] 一样。 只有一个月的时间，她那流着虚伪之泪的眼睛还没有消去它们的红肿，她就嫁了人了。 啊，罪恶的匆促，这样迫不及"
+        },
+        {
+          "pair_id": "pair_b9d7193136074d3cb8d2b00d79764cef",
+          "segment_id": "seg_7ef5efa884eb43349efde15b0b7bb2dc",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "它去。 霍殿下，要是它把您诱到潮水里去，或者把您领到下临大海的峻峭的悬崖的巅，在那边它现出了狰狞的化形，使您丧失理智，变成疯狂，那可怎么好呢? 您",
+          "target_context": "它去。 霍殿下，要是它把您诱到潮水里去，或者把您领到下临大海的峻峭的悬崖之巅，在那边它现出了狰狞的化形，使您丧失理智，变成疯狂，那可怎么好呢? 您"
+        },
+        {
+          "pair_id": "pair_b9d7193136074d3cb8d2b00d79764cef",
+          "segment_id": "seg_7ef5efa884eb43349efde15b0b7bb2dc",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "的筋骨一样坚硬。 (鬼招手)它仍旧在招我去。 放开我，朋友们；(挣脱二人的手)凭着上天起誓，谁要是拉住了我，我要叫他变成一个鬼!走开! 去吧，我跟",
+          "target_context": "的筋骨一样坚硬。 (鬼招手)它仍旧在招我去。 放开我，朋友们；(挣脱二人之手)凭着上天起誓，谁要是拉住了我，我要叫他变成一个鬼!走开! 去吧，我跟"
+        },
+        {
+          "pair_id": "pair_699722ab99e94c13bda72e21eeb37e4f",
+          "segment_id": "seg_4b83311d6ef84856be505df6c388f90d",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "什么? 人类不能使我发生兴趣；不，女人也不能使我发生兴趣，虽然从你的微笑的中，我可以看到你的意思。 罗殿下，我心里并没有这样的思想。 汉那么当我说",
+          "target_context": "什么? 人类不能使我发生兴趣；不，女人也不能使我发生兴趣，虽然从你的微笑之中，我可以看到你的意思。 罗殿下，我心里并没有这样的思想。 汉那么当我说"
+        },
+        {
+          "pair_id": "pair_b907594b3b4b44a98e61c8ace02d70eb",
+          "segment_id": "seg_5e5d69f68d23410ea1018fe2631b04da",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "是一个多么不中用的蠢才! 这一个伶人不过在一本虚构的故事，一场激昂的幻梦的中，倒能够使他的灵魂融化在他的意象里，在它的影响之下，他的整个的脸色变成",
+          "target_context": "是一个多么不中用的蠢才! 这一个伶人不过在一本虚构的故事，一场激昂的幻梦之中，却能够使他的灵魂融化在他的意象里，在它的影响之下，他的整个的脸色变成"
+        },
+        {
+          "pair_id": "pair_b907594b3b4b44a98e61c8ace02d70eb",
+          "segment_id": "seg_5e5d69f68d23410ea1018fe2631b04da",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "为我是一个没有心肝，逆来顺受的怯汉，否则我早已用这奴才的尸肉，喂肥了四境的内的乌鸢了。 嗜血的，荒淫的恶贼! 狠心的，奸诈的，淫邪的，悖逆的恶贼!",
+          "target_context": "为我是一个没有心肝，逆来顺受的怯汉，否则我早已用这奴才的尸肉，喂肥了四境之内的乌鸢了。 嗜血的，荒淫的恶贼! 狠心的，奸诈的，淫邪的，悖逆的恶贼!"
+        }
+      ],
+      "pair_ids": [
+        "pair_0da42571baa2414baa663079dd64e234",
+        "pair_1d13437a564f46d89b5819a7381328ac",
+        "pair_49c91e8a56c9449e85efa91acce941cd",
+        "pair_699722ab99e94c13bda72e21eeb37e4f",
+        "pair_7aad767c4247454bb145027f12aec796",
+        "pair_8ffdec44c46e4e8380a796e718aa058e",
+        "pair_98f5bc81feda4a468b2cbef044e3301c",
+        "pair_9f0081cba96549c39816ea7c71167929",
+        "pair_b907594b3b4b44a98e61c8ace02d70eb",
+        "pair_b9d7193136074d3cb8d2b00d79764cef",
+        "pair_bde5f5f226b04a7e910c8b1a88392b78",
+        "pair_c8c30ff0050344429626d9bc107f351a",
+        "pair_cf2683fccf24400f8c1dfa0bc369b19e",
+        "pair_ddc74619ccaf4ca2abdb07482818a920",
+        "pair_df6afdaf45124f6c853b50ad119133a5",
+        "pair_eef8bcb363e24ad8a9db9ddf57e3bb79"
+      ],
+      "works": [
+        "一 如汤沃雪",
+        "一 茴香盛开的水滩",
+        "三 罗密欧与朱丽叶",
+        "二 晚安，睡睡吧",
+        "五 理查二世的悲剧",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "第二场中众小仙给仙后蒂泰妮娅催眠时所",
+        "verified_at": "2026-11-20T14:42:53+00:00",
+        "source_verified": true,
+        "match_method": "source_id_and_text",
+        "matched_segment_id": "seg_a41161e024d14e31b8d0885d2b0a3352",
+        "matched_locator": {
+          "work": "二 晚安，睡睡吧",
+          "chapter": "二 晚安，睡睡吧",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": true
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:42:53+00:00"
+  },
+  {
+    "id": "rule_2b0cdb7b4852477b8382738ce188bb48",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-003",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“实在”→“简直”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“实在”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“实在”按目标语料习惯重组为“简直”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "碎的手册拿回来重新糊好，他的使命也已经失败，因为对于像老周这样一个长老，简直毫无办法。 失败即耻辱。耻辱甚于死。 他的民族从古以来有一种解脱耻辱的方",
+    "modern_example": "碎的手册拿回来重新糊好，他的使命也已经失败，因为对于像老周这样一个长老，实在毫无办法。 失败即耻辱。耻辱甚于死。 他的民族从古以来有一种解脱耻辱的方",
+    "source_work": "一 如汤沃雪",
+    "source_chapter": "一 如汤沃雪",
+    "source_page": "1",
+    "source_segment_id": "seg_bac2cd75aee94609891f1ee76509519d",
+    "support_count": 9,
+    "distinct_works": 5,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_a449fd2d83054ca7b3938b1206f4b656",
+        "segment_id": "seg_0a326a1ba23242a5a32beba487ffc355",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "心理",
+          "抒情"
+        ],
+        "modern_context": "已经够丑了。 巴你不该说这样的话诽谤你的美貌。 朱这不是诽谤，伯爵，这是实在的话，我当着我自己的脸说的。 巴你的脸是我的，你不该侮辱它。 朱也许是的",
+        "target_context": "第一场维洛那；劳伦斯神父的庵院 【劳伦斯神父及巴里斯上。 劳在星期四吗，伯爵",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_699722ab99e94c13bda72e21eeb37e4f",
+        "segment_id": "seg_4b83311d6ef84856be505df6c388f90d",
+        "work_title": "四 汉姆莱脱",
+        "chapter": "四 汉姆莱脱",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "幽默",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "们的帝王和大言不惭的英雄，倒是乞丐的影子了。 我们进宫去好不好? 因为我实在不能陪着你们谈玄说理。 罗、基我们愿意伺候殿下。 汉没有的事，我不愿把你",
+        "target_context": "汉上帝啊! 倘不是因为我有了恶梦，那么即使把我关在一个果壳里，我也会把自己当",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "verified_multi_work",
+    "confidence": 0.82,
+    "status": "verified",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "实在",
+      "target_span": "简直",
+      "occurrences": [
+        {
+          "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+          "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+          "work_title": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "碎的手册拿回来重新糊好，他的使命也已经失败，因为对于像老周这样一个长老，实在毫无办法。 失败即耻辱。耻辱甚于死。 他的民族从古以来有一种解脱耻辱的方",
+          "target_context": "碎的手册拿回来重新糊好，他的使命也已经失败，因为对于像老周这样一个长老，简直毫无办法。 失败即耻辱。耻辱甚于死。 他的民族从古以来有一种解脱耻辱的方"
+        },
+        {
+          "pair_id": "pair_c8c30ff0050344429626d9bc107f351a",
+          "segment_id": "seg_a95310934e9a4fc398ebfc2bcc22068d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "谁想得到会有这样的事情? 罗密欧! 朱你是个什么鬼，这样煎熬着我? 这实在就是地狱里的酷刑。 罗密欧把他自己杀死了吗? 你只要回答我一个是字，这一",
+          "target_context": "谁想得到会有这样的事情? 罗密欧! 朱你是个什么鬼，这样煎熬着我? 这简直就是地狱里的酷刑。 罗密欧把他自己杀死了吗? 你只要回答我一个是字，这一"
+        },
+        {
+          "pair_id": "pair_9f0081cba96549c39816ea7c71167929",
+          "segment_id": "seg_430ead6e057148e8a330b23bee731a8d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "是一个男子吗? 你的形状是一个男子，你倒流着妇人的眼泪；你的狂暴的举动，实在是一头野兽的无可理喻的咆哮。 你这须眉的贱妇，你这人头的畜类! 我真想不",
+          "target_context": "是一个男子吗? 你的形状是一个男子，你却流着妇人的眼泪；你的狂暴的举动，简直是一头野兽的无可理喻的咆哮。 你这须眉的贱妇，你这人头的畜类! 我真想不"
+        },
+        {
+          "pair_id": "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+          "segment_id": "seg_0e049783ad0b4d9ca9591d136d4cc76e",
+          "work_title": "三 一个教师所说的故事",
+          "chapter": "三 一个教师所说的故事",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "了消息，从军队中的牧师寄来的信，一见了这，我把它塞在口袋里，溜到了河边，实在不敢当着别人的眼前把它拆开来。 坐在地上，背倚着禾堆，我颤颤地把信拿出来",
+          "target_context": "消息——从军队中的牧师寄来的信，一见了这，我把它塞在口袋里，溜到了河边，简直不敢当着别人的眼前把它拆开来。 坐在地上，背倚着禾堆，我颤颤地把信拿出来"
+        },
+        {
+          "pair_id": "pair_98f5bc81feda4a468b2cbef044e3301c",
+          "segment_id": "seg_5c7a61f1f4e24e81bf65d2155de03d33",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "情!刚死了两个月! 不，两个月还不满! 这样好的一个国王，比起这一个来，实在是天神和丑怪；这样爱我的母亲，甚至于不愿让天风吹痛了她的脸庞。 天上和地",
+          "target_context": "情!刚死了两个月! 不，两个月还不满! 这样好的一个国王，比起这一个来，简直是天神和丑怪；这样爱我的母亲，甚至于不愿让天风吹痛了她的脸庞。 天上和地"
+        },
+        {
+          "pair_id": "pair_f48ad54d8dc645dcac7ae0d39d034619",
+          "segment_id": "seg_f02c72f0600b44f292be558cda2c8556",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "(以剑刺穿帏幕) 汉我也不知道；那不是国王吗? 汉残酷的行为! 好妈妈，实在就跟杀了一个国王，再去嫁给他的兄弟一样坏。 汉嗯，母亲，我正是这样说。",
+          "target_context": "(以剑刺穿帏幕) 汉我也不知道；那不是国王吗? 汉残酷的行为! 好妈妈，简直就跟杀了一个国王，再去嫁给他的兄弟一样坏。 汉嗯，母亲，我正是这样说。"
+        },
+        {
+          "pair_id": "pair_f48ad54d8dc645dcac7ae0d39d034619",
+          "segment_id": "seg_f02c72f0600b44f292be558cda2c8556",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "它盖上一个烙印；使婚姻的盟约变成博徒的誓言一样虚伪；啊! 这样一种行为，实在使盟约成为一个没有灵魂的躯壳，神圣的宗教变成一串谵妄的狂言；苍天的脸上也",
+          "target_context": "它盖上一个烙印；使婚姻的盟约变成博徒的誓言一样虚伪；啊! 这样一种行为，简直使盟约成为一个没有灵魂的躯壳，神圣的宗教变成一串谵妄的狂言；苍天的脸上也"
+        },
+        {
+          "pair_id": "pair_7acbd98758dc4ed380c85c2b80ae2196",
+          "segment_id": "seg_fe43dc3733a44e5ba2115f99d9dd2c2f",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "? 甲丑假如他不是在未死以前就已经腐烂，，现在多的是害杨梅疮死去的尸体，实在抬都抬不下去，，他大概可以过八九年；一个硝皮匠在九年以内不会腐烂。 汉为",
+          "target_context": "甲丑假如他不是在未死以前就已经腐烂，——现在多的是害杨梅疮死去的尸体，简直抬都抬不下去，——他大概可以过八九年；一个硝皮匠在九年以内不会腐烂。 汉"
+        },
+        {
+          "pair_id": "pair_1a15330f6e4b4f89b67cfe9c8a7129ef",
+          "segment_id": "seg_e6f008e5f7b6443786cc8b31a27c6de0",
+          "work_title": "五 理查二世的悲剧",
+          "chapter": "五 理查二世的悲剧",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "景物"
+          ],
+          "modern_context": "重上。 理唉! 我还没有忘记我是一个国王，为什么就要叫我来参见新君呢?我实在还没有开始学习逢迎献媚，弯腰屈膝这一套本领；你们应该多给我一些时间，让悲",
+          "target_context": "重上。 理唉! 我还没有忘记我是一个国王，为什么就要叫我来参见新君呢?我简直还没有开始学习逢迎献媚，弯腰屈膝这一套本领；你们应该多给我一些时间，让悲"
+        },
+        {
+          "pair_id": "pair_fc1b25c431ae4fe9bdfefcba4f238d83",
+          "segment_id": "seg_eadd1d96fd504b6eaf4210d8f953568b",
+          "work_title": "五 理查二世的悲剧",
+          "chapter": "五 理查二世的悲剧",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "到我自己的心，去吧，我要竭力用一声惨叫把它杀死。 理我们这样痴心的留恋，实在在玩弄着痛苦。 再会吧，让悲哀代替我们诉说一切不尽的余言。 (各下) 第",
+          "target_context": "到我自己的心，去吧，我要竭力用一声惨叫把它杀死。 理我们这样痴心的留恋，简直在玩弄着痛苦。 再会吧，让悲哀代替我们诉说一切不尽的余言。 (各下) 第"
+        }
+      ],
+      "pair_ids": [
+        "pair_1a15330f6e4b4f89b67cfe9c8a7129ef",
+        "pair_7acbd98758dc4ed380c85c2b80ae2196",
+        "pair_98f5bc81feda4a468b2cbef044e3301c",
+        "pair_9f0081cba96549c39816ea7c71167929",
+        "pair_c8c30ff0050344429626d9bc107f351a",
+        "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+        "pair_ddc74619ccaf4ca2abdb07482818a920",
+        "pair_f48ad54d8dc645dcac7ae0d39d034619",
+        "pair_fc1b25c431ae4fe9bdfefcba4f238d83"
+      ],
+      "works": [
+        "一 如汤沃雪",
+        "三 一个教师所说的故事",
+        "三 罗密欧与朱丽叶",
+        "五 理查二世的悲剧",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "像老周这样一个长老简直毫无办法失败即",
+        "verified_at": "2026-11-20T14:42:54+00:00",
+        "source_verified": true,
+        "match_method": "fuzzy_text_search",
+        "matched_segment_id": "seg_bac2cd75aee94609891f1ee76509519d",
+        "matched_locator": {
+          "work": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": true
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:42:55+00:00"
+  },
+  {
+    "id": "rule_1eb08ad192a4437da8019cdb0ba8f091",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-004",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“到底”→“究竟”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“到底”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“到底”按目标语料习惯重组为“究竟”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": ")虽然这么说，我还是要躲在附近的地方看着他；他的脸色使我害怕，我不知道他究竟打算做些什么出来。 (退后) 罗你无情的泥土，吞噬了世上最可爱的人儿，我",
+    "modern_example": ")虽然这么说，我还是要躲在附近的地方看着他；他的脸色使我害怕，我不知道他到底打算做些什么出来。 (退后) 罗你无情的泥土，吞噬了世上最可爱的人儿，我",
+    "source_work": "三 罗密欧与朱丽叶",
+    "source_chapter": "三 罗密欧与朱丽叶",
+    "source_page": "1",
+    "source_segment_id": "seg_348251e13eae4377843d0b0770a7dcf9",
+    "support_count": 7,
+    "distinct_works": 3,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [],
+    "evidence_level": "verified_multi_work",
+    "confidence": 0.82,
+    "status": "verified",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "到底",
+      "target_span": "究竟",
+      "occurrences": [
+        {
+          "pair_id": "pair_f692e37999b04481af65d8074a494f09",
+          "segment_id": "seg_d88ca7d74cee44f2aae1c54174ec8a43",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": ")虽然这么说，我还是要躲在附近的地方看着他；他的脸色使我害怕，我不知道他到底打算做些什么出来。 (退后) 罗你无情的泥土，吞噬了世上最可爱的人儿，我",
+          "target_context": ")虽然这么说，我还是要躲在附近的地方看着他；他的脸色使我害怕，我不知道他究竟打算做些什么出来。 (退后) 罗你无情的泥土，吞噬了世上最可爱的人儿，我"
+        },
+        {
+          "pair_id": "pair_b9d7193136074d3cb8d2b00d79764cef",
+          "segment_id": "seg_7ef5efa884eb43349efde15b0b7bb2dc",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "，使黑夜变得这样阴森，使我们这些为造化所玩弄的愚人充满了不可思议的恐怖，到底是什么意思呢? 说，这是为了什么? 你要我们怎样? (鬼向汉招手) 霍它",
+          "target_context": "，使黑夜变得这样阴森，使我们这些为造化所玩弄的愚人充满了不可思议的恐怖，究竟是什么意思呢? 说，这是为了什么? 你要我们怎样? (鬼向汉招手) 霍它"
+        },
+        {
+          "pair_id": "pair_699722ab99e94c13bda72e21eeb37e4f",
+          "segment_id": "seg_4b83311d6ef84856be505df6c388f90d",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "渝的友好的精神，凭着其他一切更有力量的理由，让我要求你们开诚布公，告诉我到底你们是不是奉命而来的? 汉 (旁白)好，那么我看透你们的行动了。 ，要是",
+          "target_context": "渝的友好的精神，凭着其他一切更有力量的理由，让我要求你们开诚布公，告诉我究竟你们是不是奉命而来的? 汉 (旁白)好，那么我看透你们的行动了。 ——要"
+        },
+        {
+          "pair_id": "pair_f48ad54d8dc645dcac7ae0d39d034619",
+          "segment_id": "seg_f02c72f0600b44f292be558cda2c8556",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "为痛心这样的行为，也罩上满面的愁容，好像世界末日就要到来一般。 后唉! 到底是什么极恶重罪，你把它说得这样惊人呢?",
+          "target_context": "为痛心这样的行为，也罩上满面的愁容，好像世界末日就要到来一般。 后唉! 究竟是什么极恶重罪，你把它说得这样惊人呢?"
+        },
+        {
+          "pair_id": "pair_7acbd98758dc4ed380c85c2b80ae2196",
+          "segment_id": "seg_fe43dc3733a44e5ba2115f99d9dd2c2f",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "所取得的最后的赔偿了吗? 除了两张契约大小的一方地面以外，谁能替他证明他到底有多少地产? 这一抔黄土，就是他所有的一切了吗，吓? 霍这就是他所有的一",
+          "target_context": "所取得的最后的赔偿了吗? 除了两张契约大小的一方地面以外，谁能替他证明他究竟有多少地产? 这一抔黄土，就是他所有的一切了吗，吓? 霍这就是他所有的一"
+        },
+        {
+          "pair_id": "pair_eef8bcb363e24ad8a9db9ddf57e3bb79",
+          "segment_id": "seg_5f70f55a46ff435fa5ddf62b9f338f60",
+          "work_title": "五 理查二世的悲剧",
+          "chapter": "五 理查二世的悲剧",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "下去。 刚我把他带来了，陛下。 理再请你告诉我，你有没有试探过他的口气，到底他控诉这位公爵，是出于私人的宿怨呢，还是因为尽一个忠臣的本分，知道他确实",
+          "target_context": "下去。 刚我把他带来了，陛下。 理再请你告诉我，你有没有试探过他的口气，究竟他控诉这位公爵，是出于私人的宿怨呢，还是因为尽一个忠臣的本分，知道他确实"
+        },
+        {
+          "pair_id": "pair_7aad767c4247454bb145027f12aec796",
+          "segment_id": "seg_4a6ff6db13cb4e68bffd09241dab80ec",
+          "work_title": "五 理查二世的悲剧",
+          "chapter": "五 理查二世的悲剧",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "我们同祖的兄弟，可是他什么时候才能从放逐的生涯中被召回国，我们这一位亲人到底能不能回来重见他的朋友，还是一个大大的疑问。 我自己和这儿的布希，巴谷脱",
+          "target_context": "我们同祖的兄弟，可是他什么时候才能从放逐的生涯中被召回国，我们这一位亲人究竟能不能回来重见他的朋友，还是一个大大的疑问。 我自己和这儿的布希，巴谷脱"
+        }
+      ],
+      "pair_ids": [
+        "pair_699722ab99e94c13bda72e21eeb37e4f",
+        "pair_7aad767c4247454bb145027f12aec796",
+        "pair_7acbd98758dc4ed380c85c2b80ae2196",
+        "pair_b9d7193136074d3cb8d2b00d79764cef",
+        "pair_eef8bcb363e24ad8a9db9ddf57e3bb79",
+        "pair_f48ad54d8dc645dcac7ae0d39d034619",
+        "pair_f692e37999b04481af65d8074a494f09"
+      ],
+      "works": [
+        "三 罗密欧与朱丽叶",
+        "五 理查二世的悲剧",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "色使我害怕我不知道他究竟打算做些什么",
+        "verified_at": "2026-11-20T14:42:56+00:00",
+        "source_verified": true,
+        "match_method": "fuzzy_text_search",
+        "matched_segment_id": "seg_348251e13eae4377843d0b0770a7dcf9",
+        "matched_locator": {
+          "work": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": true
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:42:56+00:00"
+  },
+  {
+    "id": "rule_1048cce06e6747b68a234ab966f4e13e",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-005",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“如果”→“倘”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“倘”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "种可憎的幻象。 其余的你带了去在林中访寻， 一个娇好的少女见弃于情人； 倘见那薄幸的青年在她近前， 就把它轻轻地点上他的眼边。 他的身上穿着雅典人",
+    "modern_example": "种可憎的幻象。 其余的你带了去在林中访寻， 一个娇好的少女见弃于情人； 如果见那薄幸的青年在她近前， 就把它轻轻地点上他的眼边。 他的身上穿着雅典人",
+    "source_work": "一 茴香盛开的水滩",
+    "source_chapter": "一 茴香盛开的水滩",
+    "source_page": "1",
+    "source_segment_id": "seg_12a2917d03f8430faf1ea2d67658149c",
+    "support_count": 6,
+    "distinct_works": 3,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_9e1b8c599a8a43b08febbde07b060b69",
+        "segment_id": "seg_daa105f57fc8494ca9d6705bb29ebb3f",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "幽默",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "奶妈，，嗳呀! 你怎么一脸孔的懊恼? 即使是坏消息，你也应该装着笑容说；如果是好消息，你就不该用这副难看的脸孔奏出美妙的音乐来。 乳媪我累死了，让我",
+        "target_context": "朱亲爱的好奶妈，——嗳呀! 你怎么一脸孔的懊恼? 即使是坏消息，你也应该装",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_f75f0b68a43f4652b851d0cd63447d46",
+        "segment_id": "seg_b779849863d04a8a933f03b8825ef200",
+        "work_title": "四 汉姆莱脱",
+        "chapter": "四 汉姆莱脱",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "老爷。 普 “对他也略为有点认识，可是，”你可以说，“不怎么熟悉，不过假如果然是他的话，那么他是个很放浪的人，有些怎么怎么的坏习惯。”说到这里，你就",
+        "target_context": "普很好，很好，好得很。 你先给我调查调查有些什么丹麦人在巴黎，他们是干什么",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "unverified",
+    "confidence": 0.15,
+    "status": "unverified",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "如果",
+      "target_span": "倘",
+      "occurrences": [
+        {
+          "pair_id": "pair_0da42571baa2414baa663079dd64e234",
+          "segment_id": "seg_12a2917d03f8430faf1ea2d67658149c",
+          "work_title": "一 茴香盛开的水滩",
+          "chapter": "一 茴香盛开的水滩",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "种可憎的幻象。 其余的你带了去在林中访寻， 一个娇好的少女见弃于情人； 如果见那薄幸的青年在她近前， 就把它轻轻地点上他的眼边。 他的身上穿着雅典人",
+          "target_context": "种可憎的幻象。 其余的你带了去在林中访寻， 一个娇好的少女见弃于情人； 倘见那薄幸的青年在她近前， 就把它轻轻地点上他的眼边。 他的身上穿着雅典人"
+        },
+        {
+          "pair_id": "pair_370d0438eaba4810a9e85417b428b56b",
+          "segment_id": "seg_68a23579020c443c8f0e2cf57a2904e5",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "往往容易失眠，可是身心壮健的青年，一上了床就应该酣然入睡；所以你的早起，如果不是因为有什么烦恼，一定是昨夜没有睡过觉。",
+          "target_context": "往往容易失眠，可是身心壮健的青年，一上了床就应该酣然入睡；所以你的早起，倘不是因为有什么烦恼，一定是昨夜没有睡过觉。"
+        },
+        {
+          "pair_id": "pair_9f0081cba96549c39816ea7c71167929",
+          "segment_id": "seg_430ead6e057148e8a330b23bee731a8d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "的好消息，我会叫他随时通知你。 把你的手给我。 时候不早了，再会吧。 罗如果不是一个超乎一切喜悦的喜悦在招呼着我，像这样匆匆的离别，一定会使我黯然神",
+          "target_context": "的好消息，我会叫他随时通知你。 把你的手给我。 时候不早了，再会吧。 罗倘不是一个超乎一切喜悦的喜悦在招呼着我，像这样匆匆的离别，一定会使我黯然神"
+        },
+        {
+          "pair_id": "pair_f692e37999b04481af65d8074a494f09",
+          "segment_id": "seg_d88ca7d74cee44f2aae1c54174ec8a43",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "他们打起来了；我去叫巡逻的人来! (下) 巴 (倒下)啊，我死了! ，你如果有几分仁慈，打开墓门来，把我放在朱丽叶的身旁吧! (死)",
+          "target_context": "们打起来了；我去叫巡逻的人来! (下) 巴 (倒下)啊，我死了! ——你倘有几分仁慈，打开墓门来，把我放在朱丽叶的身旁吧! (死)"
+        },
+        {
+          "pair_id": "pair_699722ab99e94c13bda72e21eeb37e4f",
+          "segment_id": "seg_4b83311d6ef84856be505df6c388f90d",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "汉上帝啊! 如果不是因为我有了恶梦，那么即使把我关在一个果壳里，我也会把自己当作一个拥有",
+          "target_context": "汉上帝啊! 倘不是因为我有了恶梦，那么即使把我关在一个果壳里，我也会把自己当作一个拥有"
+        },
+        {
+          "pair_id": "pair_f48ad54d8dc645dcac7ae0d39d034619",
+          "segment_id": "seg_f02c72f0600b44f292be558cda2c8556",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "闲事的危险了。 ，别尽扭着你的手。 静一静，坐下来，让我扭你的心；你的心如果不是铁石打成的，万恶的习惯如果不曾把它硬化得透不进一点感情，那么我的话一",
+          "target_context": "事的危险了。 ——别尽扭着你的手。 静一静，坐下来，让我扭你的心；你的心倘不是铁石打成的，万恶的习惯倘不曾把它硬化得透不进一点感情，那么我的话一定"
+        },
+        {
+          "pair_id": "pair_f48ad54d8dc645dcac7ae0d39d034619",
+          "segment_id": "seg_f02c72f0600b44f292be558cda2c8556",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "手。 静一静，坐下来，让我扭你的心；你的心如果不是铁石打成的，万恶的习惯如果不曾把它硬化得透不进一点感情，那么我的话一定可以把它刺痛。 后我干了些什",
+          "target_context": "的手。 静一静，坐下来，让我扭你的心；你的心倘不是铁石打成的，万恶的习惯倘不曾把它硬化得透不进一点感情，那么我的话一定可以把它刺痛。 后我干了些什"
+        }
+      ],
+      "pair_ids": [
+        "pair_0da42571baa2414baa663079dd64e234",
+        "pair_370d0438eaba4810a9e85417b428b56b",
+        "pair_699722ab99e94c13bda72e21eeb37e4f",
+        "pair_9f0081cba96549c39816ea7c71167929",
+        "pair_f48ad54d8dc645dcac7ae0d39d034619",
+        "pair_f692e37999b04481af65d8074a494f09"
+      ],
+      "works": [
+        "一 茴香盛开的水滩",
+        "三 罗密欧与朱丽叶",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "的少女见弃于情人倘见那薄幸的青年在她",
+        "verified_at": "2026-11-20T14:42:58+00:00",
+        "source_verified": false,
+        "match_method": "",
+        "matched_segment_id": "",
+        "matched_locator": {},
+        "reason": "未能在训练集原文中定位 positive_example；规则保留为未验证候选，默认不进入核心提示词。"
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:42:58+00:00"
+  },
+  {
+    "id": "rule_c69c52b8ac6d4cbdb6bbc719bfa9cc95",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-006",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“就”→“便”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“就”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“就”按目标语料习惯重组为“便”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "别人略短些的和平的乡人，和一个知足的村妇一起在那儿用犁头耕田。 空下来他便读那历世相传的圣贤经典。 有市集的日子，他驱着牛车，经过他曾想要使它近代",
+    "modern_example": "别人略短些的和平的乡人，和一个知足的村妇一起在那儿用犁头耕田。 空下来他就读那历世相传的圣贤经典。 有市集的日子，他驱着牛车，经过他曾想要使它近代",
+    "source_work": "一 如汤沃雪",
+    "source_chapter": "一 如汤沃雪",
+    "source_page": "1",
+    "source_segment_id": "seg_02cbcade38c34319948a111a9d58cb37",
+    "support_count": 5,
+    "distinct_works": 3,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_0da42571baa2414baa663079dd64e234",
+        "segment_id": "seg_12a2917d03f8430faf1ea2d67658149c",
+        "work_title": "一 茴香盛开的水滩",
+        "chapter": "一 茴香盛开的水滩",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "在林中访寻， 一个娇好的少女见弃于情人； 如果见那薄幸的青年在她近前， 就把它轻轻地点上他的眼边。 他的身上穿着雅典人的装束， 你须仔细辨认清楚不",
+        "target_context": "这是《仲夏夜之梦》第二幕第一场中仙王奥布朗向下属迫克布置任务时的唱词。这首",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_cba066fe3a9a409087ccb0c99a099067",
+        "segment_id": "seg_ddd0ce241a7749ce9e825c92548c803f",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "幽默",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "如何不愿意在我自己的家里跟他闹事。 你还是耐着性子，别理他吧。 我的意思就是这样，你要是听我的话，赶快收下了怒容，和和气气的，不要打断了大家的兴致",
+        "target_context": "凯诸位朋友，欢迎欢迎! 足趾上不生茧的小姐太太们要跟你们跳一回儿舞呢。 啊",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "verified_multi_work",
+    "confidence": 0.82,
+    "status": "verified",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "就",
+      "target_span": "便",
+      "occurrences": [
+        {
+          "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+          "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+          "work_title": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "别人略短些的和平的乡人，和一个知足的村妇一起在那儿用犁头耕田。 空下来他就读那历世相传的圣贤经典。 有市集的日子，他驱着牛车，经过他曾想要使它近代",
+          "target_context": "别人略短些的和平的乡人，和一个知足的村妇一起在那儿用犁头耕田。 空下来他便读那历世相传的圣贤经典。 有市集的日子，他驱着牛车，经过他曾想要使它近代"
+        },
+        {
+          "pair_id": "pair_e3e7cd382ce04d8faa25ae37ecc19f45",
+          "segment_id": "seg_91369ca030ca4445a6d53fd3f274bd2b",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "灼灼逼人的眼光向她进攻，更不愿接受可以使圣人动心的黄金的诱惑；啊! 美貌就是她巨大的财富，只可惜她一死以后，她的美貌也要化为黄土! 卞那么她已经立",
+          "target_context": "灼灼逼人的眼光向她进攻，更不愿接受可以使圣人动心的黄金的诱惑；啊! 美貌便是她巨大的财富，只可惜她一死以后，她的美貌也要化为黄土! 卞那么她已经立"
+        },
+        {
+          "pair_id": "pair_370d0438eaba4810a9e85417b428b56b",
+          "segment_id": "seg_68a23579020c443c8f0e2cf57a2904e5",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "含着玄妙的造化生机。 罪恶有时反会造成善果。 吃下腹中倒会昏迷不醒。 死就会蛀蚀进它的心中。 【罗密欧上。 罗早安，神父。 劳上帝祝福你! 是谁的",
+          "target_context": "含着玄妙的造化生机。 罪恶有时反会造成善果。 吃下腹中却会昏迷不醒。 死便会蛀蚀进它的心中。 【罗密欧上。 罗早安，神父。 劳上帝祝福你! 是谁的"
+        },
+        {
+          "pair_id": "pair_b9d7193136074d3cb8d2b00d79764cef",
+          "segment_id": "seg_7ef5efa884eb43349efde15b0b7bb2dc",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "汉王上今晚大宴群臣，作通宵的醉舞；每次他喝下了一杯葡萄美酒，铜鼓和喇叭就吹打起来，欢祝万寿。 汉嗯，是的。 可是我虽然从小就熟习这种风俗，倒也不",
+          "target_context": "汉王上今晚大宴群臣，作通宵的醉舞；每次他喝下了一杯葡萄美酒，铜鼓和喇叭便吹打起来，欢祝万寿。 汉嗯，是的。 可是我虽然从小就熟习这种风俗，却也不"
+        },
+        {
+          "pair_id": "pair_699722ab99e94c13bda72e21eeb37e4f",
+          "segment_id": "seg_4b83311d6ef84856be505df6c388f90d",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "关在一个果壳里，我也会把自己当作一个拥有着无限空间的君王的。 基那种恶梦就是您的野心；因为野心者本身的存在，也不过是一个梦的影子。 汉一个梦的本身",
+          "target_context": "关在一个果壳里，我也会把自己当作一个拥有着无限空间的君王的。 基那种恶梦便是您的野心；因为野心者本身的存在，也不过是一个梦的影子。 汉一个梦的本身"
+        },
+        {
+          "pair_id": "pair_699722ab99e94c13bda72e21eeb37e4f",
+          "segment_id": "seg_4b83311d6ef84856be505df6c388f90d",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "是您的野心；因为野心者本身的存在，也不过是一个梦的影子。 汉一个梦的本身就是一个影子。 罗不错，因为野心是那么空虚轻浮的东西，所以我认为它不过是影",
+          "target_context": "是您的野心；因为野心者本身的存在，也不过是一个梦的影子。 汉一个梦的本身便是一个影子。 罗不错，因为野心是那么空虚轻浮的东西，所以我认为它不过是影"
+        }
+      ],
+      "pair_ids": [
+        "pair_370d0438eaba4810a9e85417b428b56b",
+        "pair_699722ab99e94c13bda72e21eeb37e4f",
+        "pair_b9d7193136074d3cb8d2b00d79764cef",
+        "pair_ddc74619ccaf4ca2abdb07482818a920",
+        "pair_e3e7cd382ce04d8faa25ae37ecc19f45"
+      ],
+      "works": [
+        "一 如汤沃雪",
+        "三 罗密欧与朱丽叶",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "用犁头耕田空下来他便读那历世相传的圣",
+        "verified_at": "2026-11-20T14:43:00+00:00",
+        "source_verified": true,
+        "match_method": "fuzzy_text_search",
+        "matched_segment_id": "seg_02cbcade38c34319948a111a9d58cb37",
+        "matched_locator": {
+          "work": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": true
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:00+00:00"
+  },
+  {
+    "id": "rule_8ba2e6843bae4043b0e7cec11e78b3e3",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-007",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“呢”→“哩”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“呢”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“呢”按目标语料习惯重组为“哩”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "，他的儿子也有三十岁啦。 凯我难道不知道吗? 他的儿子两年以前还没有成年哩。 罗搀着那位武士的手的那一位小姐是谁? 仆我不知道，先生。 罗啊! 火",
+    "modern_example": "，他的儿子也有三十岁啦。 凯我难道不知道吗? 他的儿子两年以前还没有成年呢。 罗搀着那位武士的手的那一位小姐是谁? 仆我不知道，先生。 罗啊! 火",
+    "source_work": "三 罗密欧与朱丽叶",
+    "source_chapter": "三 罗密欧与朱丽叶",
+    "source_page": "1",
+    "source_segment_id": "seg_ddd0ce241a7749ce9e825c92548c803f",
+    "support_count": 5,
+    "distinct_works": 2,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+        "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+        "work_title": "一 如汤沃雪",
+        "chapter": "一 如汤沃雪",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "出那本宝贝手册，撕成两半，分别垫在他的鞋子里。 “我正缺少纸头垫我的脚底呢，”他说，他的锐利的眼睛注视着OA 的每一个动作。 OA 面色发白。 即",
+        "target_context": "“很好，”老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_9e1b8c599a8a43b08febbde07b060b69",
+        "segment_id": "seg_daa105f57fc8494ca9d6705bb29ebb3f",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "幽默",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "得很像个老老实实的绅士，很有礼貌，很和气，很漂亮，而且也很规矩，，你的妈呢? 朱我的妈! 她就在里面；她还会在什么地方? 你回答得多么古怪：“你的",
+        "target_context": "朱亲爱的好奶妈，——嗳呀! 你怎么一脸孔的懊恼? 即使是坏消息，你也应该装",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "unverified",
+    "confidence": 0.15,
+    "status": "unverified",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "呢",
+      "target_span": "哩",
+      "occurrences": [
+        {
+          "pair_id": "pair_cba066fe3a9a409087ccb0c99a099067",
+          "segment_id": "seg_ddd0ce241a7749ce9e825c92548c803f",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "，他的儿子也有三十岁啦。 凯我难道不知道吗? 他的儿子两年以前还没有成年呢。 罗搀着那位武士的手的那一位小姐是谁? 仆我不知道，先生。 罗啊! 火",
+          "target_context": "，他的儿子也有三十岁啦。 凯我难道不知道吗? 他的儿子两年以前还没有成年哩。 罗搀着那位武士的手的那一位小姐是谁? 仆我不知道，先生。 罗啊! 火"
+        },
+        {
+          "pair_id": "pair_8ffdec44c46e4e8380a796e718aa058e",
+          "segment_id": "seg_7e02e609f5574b8ea7273be05bf0cd6a",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "汉睡在姑娘大腿的中间，想起来倒是很有趣的。 汉没有什么。 莪您在开玩笑呢，殿下。 莪嗯，殿下。 汉上帝啊! 我不过是给您消遣消遣的。 一个人为什",
+          "target_context": "汉睡在姑娘大腿的中间，想起来倒是很有趣的。 汉没有什么。 莪您在开玩笑哩，殿下。 莪嗯，殿下。 汉上帝啊! 我不过是给您消遣消遣的。 一个人为什"
+        },
+        {
+          "pair_id": "pair_f48ad54d8dc645dcac7ae0d39d034619",
+          "segment_id": "seg_f02c72f0600b44f292be558cda2c8556",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": ")你这倒运的，粗心的，爱管闲事的傻瓜，再会! 我还以为是一个在你上面的人呢。 也是你命不该活；现在你可知道爱管闲事的危险了。 ，别尽扭着你的手。",
+          "target_context": ")你这倒运的，粗心的，爱管闲事的傻瓜，再会! 我还以为是一个在你上面的人哩。 也是你命不该活；现在你可知道爱管闲事的危险了。 ——别尽扭着你的手。"
+        },
+        {
+          "pair_id": "pair_49c91e8a56c9449e85efa91acce941cd",
+          "segment_id": "seg_da4ce80e386048c78f933e1f97164737",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "是在他吃饭的地方，是在人家吃他的地方；有一群精明的蛆虫正在他身上大吃特吃呢。 蛆虫是全世界最大的饕餮家；我们喂肥了各种的牲畜给自己受用，再喂肥了自",
+          "target_context": "是在他吃饭的地方，是在人家吃他的地方；有一群精明的蛆虫正在他身上大吃特吃哩。 蛆虫是全世界最大的饕餮家；我们喂肥了各种的牲畜给自己受用，再喂肥了自"
+        },
+        {
+          "pair_id": "pair_49c91e8a56c9449e85efa91acce941cd",
+          "segment_id": "seg_da4ce80e386048c78f933e1f97164737",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "以闻到他的气味了。 王 (向如果从者)去到走廊里找一找。 汉他在等着你们呢。 (从者等下) 王汉姆莱脱，你干出这种事来，使我非常痛心。 为了你自身",
+          "target_context": "以闻到他的气味了。 王 (向若干从者)去到走廊里找一找。 汉他在等着你们哩。 (从者等下) 王汉姆莱脱，你干出这种事来，使我非常痛心。 为了你自身"
+        },
+        {
+          "pair_id": "pair_bde5f5f226b04a7e910c8b1a88392b78",
+          "segment_id": "seg_1c32d8e03afe48bdb1c7e8816928996e",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "们的俘虏。 他们对待我很是有礼，可是他们知道他们所做的事；我还要重谢他们呢。 把我给国王的信交给他以后，请你就像逃命一般火速来见我。 我有一些可以",
+          "target_context": "们的俘虏。 他们对待我很是有礼，可是他们知道他们所做的事；我还要重谢他们哩。 把我给国王的信交给他以后，请你就像逃命一般火速来见我。 我有一些可以"
+        }
+      ],
+      "pair_ids": [
+        "pair_49c91e8a56c9449e85efa91acce941cd",
+        "pair_8ffdec44c46e4e8380a796e718aa058e",
+        "pair_bde5f5f226b04a7e910c8b1a88392b78",
+        "pair_cba066fe3a9a409087ccb0c99a099067",
+        "pair_f48ad54d8dc645dcac7ae0d39d034619"
+      ],
+      "works": [
+        "三 罗密欧与朱丽叶",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "儿子两年以前还没有成年哩罗搀着那位武",
+        "verified_at": "2026-11-20T14:43:02+00:00",
+        "source_verified": false,
+        "match_method": "",
+        "matched_segment_id": "",
+        "matched_locator": {},
+        "reason": "未能在训练集原文中定位 positive_example；规则保留为未验证候选，默认不进入核心提示词。"
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:02+00:00"
+  },
+  {
+    "id": "rule_fa5f9579ccaf494299626071b623fcf8",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-008",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“这样”→“如此”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“这样”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“这样”按目标语料习惯重组为“如此”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "罗密欧给我! 等他死了以后，你再把他带去，分散成无数的星星，把天空装饰得如此美丽，使全世界都恋爱着黑夜，不再崇拜眩目的太阳。 啊!我已经买下了一所恋",
+    "modern_example": "罗密欧给我! 等他死了以后，你再把他带去，分散成无数的星星，把天空装饰得这样美丽，使全世界都恋爱着黑夜，不再崇拜眩目的太阳。 啊!我已经买下了一所恋",
+    "source_work": "三 罗密欧与朱丽叶",
+    "source_chapter": "三 罗密欧与朱丽叶",
+    "source_page": "1",
+    "source_segment_id": "seg_a95310934e9a4fc398ebfc2bcc22068d",
+    "support_count": 3,
+    "distinct_works": 2,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+        "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+        "work_title": "一 如汤沃雪",
+        "chapter": "一 如汤沃雪",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "即使他把那撕碎的手册拿回来重新糊好，他的使命也已经失败，因为对于像老周这样一个长老，实在毫无办法。 失败即耻辱。耻辱甚于死。 他的民族从古以来有一",
+        "target_context": "“很好，”老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_e3e7cd382ce04d8faa25ae37ecc19f45",
+        "segment_id": "seg_91369ca030ca4445a6d53fd3f274bd2b",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "的美貌也要化为黄土! 卞那么她已经立誓终身守贞不嫁了吗? 罗她已经立下了这样的誓言，为了珍惜她自己，造成了莫大的浪费；因为她让美貌在无情的岁月中日就",
+        "target_context": "卞我说你一定有了恋爱，果然猜得不错。 罗好一个每发必中的射手! 我所爱的是一",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "verified_multi_work",
+    "confidence": 0.78,
+    "status": "verified",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "这样",
+      "target_span": "如此",
+      "occurrences": [
+        {
+          "pair_id": "pair_c8c30ff0050344429626d9bc107f351a",
+          "segment_id": "seg_a95310934e9a4fc398ebfc2bcc22068d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "罗密欧给我! 等他死了以后，你再把他带去，分散成无数的星星，把天空装饰得这样美丽，使全世界都恋爱着黑夜，不再崇拜眩目的太阳。 啊!我已经买下了一所恋",
+          "target_context": "罗密欧给我! 等他死了以后，你再把他带去，分散成无数的星星，把天空装饰得如此美丽，使全世界都恋爱着黑夜，不再崇拜眩目的太阳。 啊!我已经买下了一所恋"
+        },
+        {
+          "pair_id": "pair_f75f0b68a43f4652b851d0cd63447d46",
+          "segment_id": "seg_b779849863d04a8a933f03b8825ef200",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "许他还会说，“我看见他走进什么什么的一家生意人家去”，那就是说窑子或是诸这样类的所在。 你瞧，你用说诳的钓饵，就可以把事实的真相诱上你的钓钩；我们有",
+          "target_context": "许他还会说，“我看见他走进什么什么的一家生意人家去”，那就是说窑子或是诸如此类的所在。 你瞧，你用说诳的钓饵，就可以把事实的真相诱上你的钓钩；我们有"
+        },
+        {
+          "pair_id": "pair_8ffdec44c46e4e8380a796e718aa058e",
+          "segment_id": "seg_7e02e609f5574b8ea7273be05bf0cd6a",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "了鸳盟。 伶后愿日月继续他们的周游， 好教我满心里为你忧惧。 所以才会有这样的忧心。 伶王爱人，我不久必须离开你， 伶后啊! 我断不是那样薄情人；",
+          "target_context": "了鸳盟。 伶后愿日月继续他们的周游， 好教我满心里为你忧惧。 所以才会有如此的忧心。 伶王爱人，我不久必须离开你， 伶后啊! 我断不是那样薄情人；"
+        }
+      ],
+      "pair_ids": [
+        "pair_8ffdec44c46e4e8380a796e718aa058e",
+        "pair_c8c30ff0050344429626d9bc107f351a",
+        "pair_f75f0b68a43f4652b851d0cd63447d46"
+      ],
+      "works": [
+        "三 罗密欧与朱丽叶",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "星星把天空装饰得如此美丽使全世界都恋",
+        "verified_at": "2026-11-20T14:43:03+00:00",
+        "source_verified": true,
+        "match_method": "source_id_and_text",
+        "matched_segment_id": "seg_a95310934e9a4fc398ebfc2bcc22068d",
+        "matched_locator": {
+          "work": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": true
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:04+00:00"
+  },
+  {
+    "id": "rule_1bdc343fc64e47fe881d79d9e60a4582",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-009",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“然后”→“于是”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“然后”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“然后”按目标语料习惯重组为“于是”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "生，”她说，“还是让这可怜的孩子知道了吧。这样的忧虑是会忧死了她的。” 于是有一天我果然得到了消息——从军队中的牧师寄来的信，一见了这，我把它塞在口",
+    "modern_example": "生，”她说，“还是让这可怜的孩子知道了吧。这样的忧虑是会忧死了她的。” 然后有一天我果然得到了消息，从军队中的牧师寄来的信，一见了这，我把它塞在口袋",
+    "source_work": "三 一个教师所说的故事",
+    "source_chapter": "三 一个教师所说的故事",
+    "source_page": "1",
+    "source_segment_id": "seg_0e049783ad0b4d9ca9591d136d4cc76e",
+    "support_count": 2,
+    "distinct_works": 2,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+        "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+        "work_title": "一 如汤沃雪",
+        "chapter": "一 如汤沃雪",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "到一间密室，你可以安全地躲藏起来，直到你的长官断定你已失踪，不再追问。 然后你可以出来加入我们一起。 你可以得到一个结实的乡姑做你的妻子，公地上你也",
+        "target_context": "“很好，”老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_f75f0b68a43f4652b851d0cd63447d46",
+        "segment_id": "seg_b779849863d04a8a933f03b8825ef200",
+        "work_title": "四 汉姆莱脱",
+        "chapter": "四 汉姆莱脱",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "你“朋友”，“仁兄”，按照着各人的身份和各国的习惯。 雷很好，老爷。 普然后他就，，他就，，我刚才要说一句什么话? 嗳哟，我正要说一句什么话；我说到",
+        "target_context": "普很好，很好，好得很。 你先给我调查调查有些什么丹麦人在巴黎，他们是干什么事",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "unverified",
+    "confidence": 0.15,
+    "status": "unverified",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "然后",
+      "target_span": "于是",
+      "occurrences": [
+        {
+          "pair_id": "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+          "segment_id": "seg_0e049783ad0b4d9ca9591d136d4cc76e",
+          "work_title": "三 一个教师所说的故事",
+          "chapter": "三 一个教师所说的故事",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "生，”她说，“还是让这可怜的孩子知道了吧。这样的忧虑是会忧死了她的。” 然后有一天我果然得到了消息，从军队中的牧师寄来的信，一见了这，我把它塞在口袋",
+          "target_context": "生，”她说，“还是让这可怜的孩子知道了吧。这样的忧虑是会忧死了她的。” 于是有一天我果然得到了消息——从军队中的牧师寄来的信，一见了这，我把它塞在口"
+        },
+        {
+          "pair_id": "pair_49c91e8a56c9449e85efa91acce941cd",
+          "segment_id": "seg_da4ce80e386048c78f933e1f97164737",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "再一口咽了下去。 当他需要被你们所吸收去的东西的时候，他只要把你们一挤，然后，海绵，你又是一块干干的海绵了。 罗我不懂您的话，殿下。 汉那很好，一句",
+          "target_context": "再一口咽了下去。 当他需要被你们所吸收去的东西的时候，他只要把你们一挤，于是，海绵，你又是一块干干的海绵了。 罗我不懂您的话，殿下。 汉那很好，一句"
+        }
+      ],
+      "pair_ids": [
+        "pair_49c91e8a56c9449e85efa91acce941cd",
+        "pair_ce3d9cf1d6a7417bb6c523fc9353c906"
+      ],
+      "works": [
+        "三 一个教师所说的故事",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "会忧死了她的于是有一天我果然得到了消",
+        "verified_at": "2026-11-20T14:43:05+00:00",
+        "source_verified": false,
+        "match_method": "",
+        "matched_segment_id": "",
+        "matched_locator": {},
+        "reason": "未能在训练集原文中定位 positive_example；规则保留为未验证候选，默认不进入核心提示词。"
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:05+00:00"
+  },
+  {
+    "id": "rule_4a46b347e1cc4d1bbaa9066e85c88e0a",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-010",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“但是”→“然而”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“但是”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“但是”按目标语料习惯重组为“然而”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "己也失去过父亲；那后死的儿子为了尽他的孝道起见，必须有一个时期服丧守制，然而固执不变的哀伤，却是一种逆天背理的愚行，不是堂堂男子所应有的举止；它表显",
+    "modern_example": "己也失去过父亲；那后死的儿子为了尽他的孝道起见，必须有一个时期服丧守制，但是固执不变的哀伤，倒是一种逆天背理的愚行，不是堂堂男子所应有的举止；它表显",
+    "source_work": "四 汉姆莱脱",
+    "source_chapter": "四 汉姆莱脱",
+    "source_page": "1",
+    "source_segment_id": "seg_5c7a61f1f4e24e81bf65d2155de03d33",
+    "support_count": 2,
+    "distinct_works": 1,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+        "segment_id": "seg_0e049783ad0b4d9ca9591d136d4cc76e",
+        "work_title": "三 一个教师所说的故事",
+        "chapter": "三 一个教师所说的故事",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "；你寄来的那些事实我已经向军事法庭上陈述，关于他的年龄问题也曾考虑过。 但是那时告假是一概不准的：他的请求曾被明白拒绝；队伍正在前线，战事在进行着，",
+        "target_context": "“要是有最不幸的事情发生，”她说，“还是让这可怜的孩子知道了吧。这样的忧虑是",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_eef8bcb363e24ad8a9db9ddf57e3bb79",
+        "segment_id": "seg_5f70f55a46ff435fa5ddf62b9f338f60",
+        "work_title": "五 理查二世的悲剧",
+        "chapter": "五 理查二世的悲剧",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "但是我所最看重，最愿意以全力赴的的，倒是篇幅比较最多的第三分册，英国史剧的全",
+        "target_context": "但是我所最看重，最愿意以全力赴之的，却是篇幅比较最多的第三分册，英国史剧的全",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "verified_single_work",
+    "confidence": 0.46,
+    "status": "candidate",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "但是",
+      "target_span": "然而",
+      "occurrences": [
+        {
+          "pair_id": "pair_98f5bc81feda4a468b2cbef044e3301c",
+          "segment_id": "seg_5c7a61f1f4e24e81bf65d2155de03d33",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "己也失去过父亲；那后死的儿子为了尽他的孝道起见，必须有一个时期服丧守制，但是固执不变的哀伤，倒是一种逆天背理的愚行，不是堂堂男子所应有的举止；它表显",
+          "target_context": "己也失去过父亲；那后死的儿子为了尽他的孝道起见，必须有一个时期服丧守制，然而固执不变的哀伤，却是一种逆天背理的愚行，不是堂堂男子所应有的举止；它表显"
+        },
+        {
+          "pair_id": "pair_bde5f5f226b04a7e910c8b1a88392b78",
+          "segment_id": "seg_1c32d8e03afe48bdb1c7e8816928996e",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "请您允许我拜见御容。 让我先向您告我的不召而返的罪，然后再禀告您我这次突但是意外回国的原因。 汉姆莱脱敬上。” 这是什么意思? 同去的人也都一起回来",
+          "target_context": "请您允许我拜见御容。 让我先向您告我的不召而返之罪，然后再禀告您我这次突然而意外回国的原因。 汉姆莱脱敬上。” 这是什么意思? 同去的人也都一起回来"
+        }
+      ],
+      "pair_ids": [
+        "pair_98f5bc81feda4a468b2cbef044e3301c",
+        "pair_bde5f5f226b04a7e910c8b1a88392b78"
+      ],
+      "works": [
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "一个时期服丧守制然而固执不变的哀伤却",
+        "verified_at": "2026-11-20T14:43:07+00:00",
+        "source_verified": true,
+        "match_method": "source_id_and_text",
+        "matched_segment_id": "seg_5c7a61f1f4e24e81bf65d2155de03d33",
+        "matched_locator": {
+          "work": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:07+00:00"
+  },
+  {
+    "id": "rule_ff99d0d9e21a4b4f893c72400c7dccef",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-011",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“如果”→“若干”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“若干”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "找不到他的话，你们只要跑上走廊的阶石，也就可以闻到他的气味了。 王 (向若干从者)去到走廊里找一找。 汉他在等着你们哩。 (从者等下) 王汉姆莱脱，",
+    "modern_example": "找不到他的话，你们只要跑上走廊的阶石，也就可以闻到他的气味了。 王 (向如果从者)去到走廊里找一找。 汉他在等着你们呢。 (从者等下) 王汉姆莱脱，",
+    "source_work": "四 汉姆莱脱",
+    "source_chapter": "四 汉姆莱脱",
+    "source_page": "1",
+    "source_segment_id": "seg_da4ce80e386048c78f933e1f97164737",
+    "support_count": 2,
+    "distinct_works": 2,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+        "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+        "work_title": "一 如汤沃雪",
+        "chapter": "一 如汤沃雪",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本破书您如果读它一下，也可以给您些益处。” “可是，，可是，，”OA 吃吃地说，舍不",
+        "target_context": "“很好，”老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_0da42571baa2414baa663079dd64e234",
+        "segment_id": "seg_12a2917d03f8430faf1ea2d67658149c",
+        "work_title": "一 茴香盛开的水滩",
+        "chapter": "一 茴香盛开的水滩",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "种可憎的幻象。 其余的你带了去在林中访寻， 一个娇好的少女见弃于情人； 如果见那薄幸的青年在她近前， 就把它轻轻地点上他的眼边。 他的身上穿着雅典人",
+        "target_context": "这是《仲夏夜之梦》第二幕第一场中仙王奥布朗向下属迫克布置任务时的唱词。这首诗",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "unverified",
+    "confidence": 0.15,
+    "status": "unverified",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "如果",
+      "target_span": "若干",
+      "occurrences": [
+        {
+          "pair_id": "pair_49c91e8a56c9449e85efa91acce941cd",
+          "segment_id": "seg_da4ce80e386048c78f933e1f97164737",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "找不到他的话，你们只要跑上走廊的阶石，也就可以闻到他的气味了。 王 (向如果从者)去到走廊里找一找。 汉他在等着你们呢。 (从者等下) 王汉姆莱脱，",
+          "target_context": "找不到他的话，你们只要跑上走廊的阶石，也就可以闻到他的气味了。 王 (向若干从者)去到走廊里找一找。 汉他在等着你们哩。 (从者等下) 王汉姆莱脱，"
+        },
+        {
+          "pair_id": "pair_eef8bcb363e24ad8a9db9ddf57e3bb79",
+          "segment_id": "seg_5f70f55a46ff435fa5ddf62b9f338f60",
+          "work_title": "五 理查二世的悲剧",
+          "chapter": "五 理查二世的悲剧",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "吧；让他们当面对质，怒目相视，我要听一听原告和被告双方无拘束的争辩。 (如果从者下)他们两个都是意气高傲，秉性刚强的人；在盛怒的中，他们就像大海一般",
+          "target_context": "吧；让他们当面对质，怒目相视，我要听一听原告和被告双方无拘束的争辩。 (若干从者下)他们两个都是意气高傲，秉性刚强的人；在盛怒之中，他们就像大海一般"
+        }
+      ],
+      "pair_ids": [
+        "pair_49c91e8a56c9449e85efa91acce941cd",
+        "pair_eef8bcb363e24ad8a9db9ddf57e3bb79"
+      ],
+      "works": [
+        "五 理查二世的悲剧",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "以闻到他的气味了王向若干从者去到走廊",
+        "verified_at": "2026-11-20T14:43:09+00:00",
+        "source_verified": false,
+        "match_method": "",
+        "matched_segment_id": "",
+        "matched_locator": {},
+        "reason": "未能在训练集原文中定位 positive_example；规则保留为未验证候选，默认不进入核心提示词。"
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:09+00:00"
+  },
+  {
+    "id": "rule_97886bf2c0d648cc9b4ed61755bd9981",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-012",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“如果”→“倘然”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“倘然”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本破书您倘然读它一下，也可以给您些益处。” “可是——，可是——，”OA 吃吃地说，",
+    "modern_example": "老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本破书您如果读它一下，也可以给您些益处。” “可是，，可是，，”OA 吃吃地说，舍不",
+    "source_work": "一 如汤沃雪",
+    "source_chapter": "一 如汤沃雪",
+    "source_page": "1",
+    "source_segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+    "support_count": 1,
+    "distinct_works": 1,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_0da42571baa2414baa663079dd64e234",
+        "segment_id": "seg_12a2917d03f8430faf1ea2d67658149c",
+        "work_title": "一 茴香盛开的水滩",
+        "chapter": "一 茴香盛开的水滩",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "种可憎的幻象。 其余的你带了去在林中访寻， 一个娇好的少女见弃于情人； 如果见那薄幸的青年在她近前， 就把它轻轻地点上他的眼边。 他的身上穿着雅典人",
+        "target_context": "这是《仲夏夜之梦》第二幕第一场中仙王奥布朗向下属迫克布置任务时的唱词。这首诗",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_370d0438eaba4810a9e85417b428b56b",
+        "segment_id": "seg_68a23579020c443c8f0e2cf57a2904e5",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "往往容易失眠，可是身心壮健的青年，一上了床就应该酣然入睡；所以你的早起，如果不是因为有什么烦恼，一定是昨夜没有睡过觉。",
+        "target_context": "朱为了表示我的慷慨，我要把它重新给你。 可是这样等于希望得到自己已经有的东西",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "case_only",
+    "confidence": 0.22,
+    "status": "low_confidence",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "如果",
+      "target_span": "倘然",
+      "occurrences": [
+        {
+          "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+          "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+          "work_title": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本破书您如果读它一下，也可以给您些益处。” “可是，，可是，，”OA 吃吃地说，舍不",
+          "target_context": "老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本破书您倘然读它一下，也可以给您些益处。” “可是——，可是——，”OA 吃吃地说，"
+        }
+      ],
+      "pair_ids": [
+        "pair_ddc74619ccaf4ca2abdb07482818a920"
+      ],
+      "works": [
+        "一 如汤沃雪"
+      ],
+      "verification": {
+        "probe": "我可以领教一下我这本破书您倘然读它一",
+        "verified_at": "2026-11-20T14:43:11+00:00",
+        "source_verified": true,
+        "match_method": "source_id_and_text",
+        "matched_segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+        "matched_locator": {
+          "work": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:11+00:00"
+  },
+  {
+    "id": "rule_17f66ba7b5064a14804499520fa5aed6",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-013",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "衔接/语气增补：“而已”",
+    "trigger_scene": "动作",
+    "input_features": "需要补足句读、语气或衔接的动作场景。",
+    "action": "可按目标语句节奏增加“而已”等衔接或语气成分；不得新增人物、评价、典故或情节。",
+    "positive_example": "那中国人刺过去。 “杀死了村中长老，不过使得你的长官知道你的任务已告失败而已，”老周向他警告。 OA 觉得他的话有理，手缩回了。 像山中的老虎那样快",
+    "modern_example": "那中国人刺过去。 “杀死了村中长老，不过使得你的长官知道你的任务已告失败，”老周向他警告。 OA 觉得他的话有理，手缩回了。 像山中的老虎那样快",
+    "source_work": "一 如汤沃雪",
+    "source_chapter": "一 如汤沃雪",
+    "source_page": "1",
+    "source_segment_id": "seg_bba20032cfad44ea9210b299c53ba23d",
+    "support_count": 1,
+    "distinct_works": 1,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [],
+    "evidence_level": "case_only",
+    "confidence": 0.22,
+    "status": "low_confidence",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "",
+      "target_span": "而已",
+      "occurrences": [
+        {
+          "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+          "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+          "work_title": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "那中国人刺过去。 “杀死了村中长老，不过使得你的长官知道你的任务已告失败，”老周向他警告。 OA 觉得他的话有理，手缩回了。 像山中的老虎那样快",
+          "target_context": "那中国人刺过去。 “杀死了村中长老，不过使得你的长官知道你的任务已告失败而已，”老周向他警告。 OA 觉得他的话有理，手缩回了。 像山中的老虎那样快"
+        }
+      ],
+      "pair_ids": [
+        "pair_ddc74619ccaf4ca2abdb07482818a920"
+      ],
+      "works": [
+        "一 如汤沃雪"
+      ],
+      "verification": {
+        "probe": "知道你的任务已告失败而已老周向他警告",
+        "verified_at": "2026-11-20T14:43:12+00:00",
+        "source_verified": true,
+        "match_method": "fuzzy_text_search",
+        "matched_segment_id": "seg_bba20032cfad44ea9210b299c53ba23d",
+        "matched_locator": {
+          "work": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:13+00:00"
+  },
+  {
+    "id": "rule_03afa3939e5542a68340ebc4938ed420",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-014",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "衔接/语气增补：“罢了”",
+    "trigger_scene": "动作",
+    "input_features": "需要补足句读、语气或衔接的动作场景。",
+    "action": "可按目标语句节奏增加“罢了”等衔接或语气成分；不得新增人物、评价、典故或情节。",
+    "positive_example": "纵你的眼睛，让它们多看几个世间的美人。 罗那不过格外使我觉得她的美艳无双罢了。 那些吻着美人娇额的幸运的面罩，因为它们是黑色的缘故，常常使我们想起被",
+    "modern_example": "纵你的眼睛，让它们多看几个世间的美人。 罗那不过格外使我觉得她的美艳无双。 那些吻着美人娇额的幸运的面罩，因为它们是黑色的缘故，常常使我们想起被",
+    "source_work": "三 罗密欧与朱丽叶",
+    "source_chapter": "三 罗密欧与朱丽叶",
+    "source_page": "1",
+    "source_segment_id": "seg_81c22cc35beb4d599f36b3a9d71d4388",
+    "support_count": 1,
+    "distinct_works": 1,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [],
+    "evidence_level": "case_only",
+    "confidence": 0.22,
+    "status": "low_confidence",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "",
+      "target_span": "罢了",
+      "occurrences": [
+        {
+          "pair_id": "pair_e3e7cd382ce04d8faa25ae37ecc19f45",
+          "segment_id": "seg_91369ca030ca4445a6d53fd3f274bd2b",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "纵你的眼睛，让它们多看几个世间的美人。 罗那不过格外使我觉得她的美艳无双。 那些吻着美人娇额的幸运的面罩，因为它们是黑色的缘故，常常使我们想起被",
+          "target_context": "纵你的眼睛，让它们多看几个世间的美人。 罗那不过格外使我觉得她的美艳无双罢了。 那些吻着美人娇额的幸运的面罩，因为它们是黑色的缘故，常常使我们想起被"
+        }
+      ],
+      "pair_ids": [
+        "pair_e3e7cd382ce04d8faa25ae37ecc19f45"
+      ],
+      "works": [
+        "三 罗密欧与朱丽叶"
+      ],
+      "verification": {
+        "probe": "我觉得她的美艳无双罢了那些吻着美人娇",
+        "verified_at": "2026-11-20T14:43:14+00:00",
+        "source_verified": true,
+        "match_method": "fuzzy_text_search",
+        "matched_segment_id": "seg_81c22cc35beb4d599f36b3a9d71d4388",
+        "matched_locator": {
+          "work": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:14+00:00"
+  },
+  {
+    "id": "rule_7bc794c93c3048919d893eea9968fa83",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-015",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“如果”→“倘使”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“如果”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“如果”按目标语料习惯重组为“倘使”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "否则就得在黎明时候化装逃走。 你就在曼多亚安身下来；我可以找到你的仆人，倘使这儿有什么关于你的好消息，我会叫他随时通知你。 把你的手给我。 时候不早",
+    "modern_example": "否则就得在黎明时候化装逃走。 你就在曼多亚安身下来；我可以找到你的仆人，如果这儿有什么关于你的好消息，我会叫他随时通知你。 把你的手给我。 时候不早",
+    "source_work": "三 罗密欧与朱丽叶",
+    "source_chapter": "三 罗密欧与朱丽叶",
+    "source_page": "1",
+    "source_segment_id": "seg_65b00d340b0d4b5893ca88e71e5e0413",
+    "support_count": 1,
+    "distinct_works": 1,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+        "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+        "work_title": "一 如汤沃雪",
+        "chapter": "一 如汤沃雪",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本破书您如果读它一下，也可以给您些益处。” “可是，，可是，，”OA 吃吃地说，舍不",
+        "target_context": "“很好，”老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_0da42571baa2414baa663079dd64e234",
+        "segment_id": "seg_12a2917d03f8430faf1ea2d67658149c",
+        "work_title": "一 茴香盛开的水滩",
+        "chapter": "一 茴香盛开的水滩",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "种可憎的幻象。 其余的你带了去在林中访寻， 一个娇好的少女见弃于情人； 如果见那薄幸的青年在她近前， 就把它轻轻地点上他的眼边。 他的身上穿着雅典人",
+        "target_context": "这是《仲夏夜之梦》第二幕第一场中仙王奥布朗向下属迫克布置任务时的唱词。这首诗",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "case_only",
+    "confidence": 0.22,
+    "status": "low_confidence",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "如果",
+      "target_span": "倘使",
+      "occurrences": [
+        {
+          "pair_id": "pair_9f0081cba96549c39816ea7c71167929",
+          "segment_id": "seg_430ead6e057148e8a330b23bee731a8d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "否则就得在黎明时候化装逃走。 你就在曼多亚安身下来；我可以找到你的仆人，如果这儿有什么关于你的好消息，我会叫他随时通知你。 把你的手给我。 时候不早",
+          "target_context": "否则就得在黎明时候化装逃走。 你就在曼多亚安身下来；我可以找到你的仆人，倘使这儿有什么关于你的好消息，我会叫他随时通知你。 把你的手给我。 时候不早"
+        }
+      ],
+      "pair_ids": [
+        "pair_9f0081cba96549c39816ea7c71167929"
+      ],
+      "works": [
+        "三 罗密欧与朱丽叶"
+      ],
+      "verification": {
+        "probe": "我可以找到你的仆人倘使这儿有什么关于",
+        "verified_at": "2026-11-20T14:43:16+00:00",
+        "source_verified": true,
+        "match_method": "fuzzy_text_search",
+        "matched_segment_id": "seg_65b00d340b0d4b5893ca88e71e5e0413",
+        "matched_locator": {
+          "work": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:16+00:00"
+  },
+  {
+    "id": "rule_3de73fc8d5ef4d6f8a19410a20f47d7c",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-016",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“的确”→“诚然”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“的确”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“的确”按目标语料习惯重组为“诚然”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "时候枪毙。 我很悲痛，不得不把这消息告诉你和他的妻子，可怜的孩子。 战争诚然是一件残酷的事!” 我早已知道了。 可怜的乔! 可怜的佩蒂! 可怜的!",
+    "modern_example": "时候枪毙。 我很悲痛，不得不把这消息告诉你和他的妻子，可怜的孩子。 战争的确是一件残酷的事!” 我早已知道了。 可怜的乔! 可怜的佩蒂! 可怜的!",
+    "source_work": "三 一个教师所说的故事",
+    "source_chapter": "三 一个教师所说的故事",
+    "source_page": "1",
+    "source_segment_id": "seg_66bb9a756bde4c24a6a2972e20653af8",
+    "support_count": 1,
+    "distinct_works": 1,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_370d0438eaba4810a9e85417b428b56b",
+        "segment_id": "seg_68a23579020c443c8f0e2cf57a2904e5",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "上方重上。 朱亲爱的罗密欧，再说三句话，我们真的要再会了。 要是你的爱情的确是光明正大，你的目的是在于婚姻，那么明天我会叫一个人到你的地方来，请你叫",
+        "target_context": "朱为了表示我的慷慨，我要把它重新给你。 可是这样等于希望得到自己已经有的东西",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_9e1b8c599a8a43b08febbde07b060b69",
+        "segment_id": "seg_daa105f57fc8494ca9d6705bb29ebb3f",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "对话",
+          "幽默",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "才长得有样子；讲到他的手，他的脚，他的身体，虽然这种话是不大好出口，可是的确谁也比不上他。 他不是顶懂得礼貌，可是温柔得就像一头羔羊。 好，看你的运",
+        "target_context": "朱亲爱的好奶妈，——嗳呀! 你怎么一脸孔的懊恼? 即使是坏消息，你也应该装着",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "case_only",
+    "confidence": 0.22,
+    "status": "low_confidence",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "的确",
+      "target_span": "诚然",
+      "occurrences": [
+        {
+          "pair_id": "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+          "segment_id": "seg_0e049783ad0b4d9ca9591d136d4cc76e",
+          "work_title": "三 一个教师所说的故事",
+          "chapter": "三 一个教师所说的故事",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "时候枪毙。 我很悲痛，不得不把这消息告诉你和他的妻子，可怜的孩子。 战争的确是一件残酷的事!” 我早已知道了。 可怜的乔! 可怜的佩蒂! 可怜的!",
+          "target_context": "时候枪毙。 我很悲痛，不得不把这消息告诉你和他的妻子，可怜的孩子。 战争诚然是一件残酷的事!” 我早已知道了。 可怜的乔! 可怜的佩蒂! 可怜的!"
+        }
+      ],
+      "pair_ids": [
+        "pair_ce3d9cf1d6a7417bb6c523fc9353c906"
+      ],
+      "works": [
+        "三 一个教师所说的故事"
+      ],
+      "verification": {
+        "probe": "他的妻子可怜的孩子战争诚然是一件残酷",
+        "verified_at": "2026-11-20T14:43:18+00:00",
+        "source_verified": true,
+        "match_method": "fuzzy_text_search",
+        "matched_segment_id": "seg_66bb9a756bde4c24a6a2972e20653af8",
+        "matched_locator": {
+          "work": "三 一个教师所说的故事",
+          "chapter": "三 一个教师所说的故事",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:18+00:00"
+  },
+  {
+    "id": "rule_e182416c0fac4d2cb0474c1a075f08f8",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-017",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“什”→“甚”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“什”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“什”按目标语料习惯重组为“甚”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "捆绑起来了。 好! 多费了一粒或少费了一粒子弹，比较起大规模的屠杀来算得甚么呢? 正像柳树上的一滴雨点落下河水流到大海去，那孩子也像无数其他的人一",
+    "modern_example": "捆绑起来了。 好! 多费了一粒或少费了一粒子弹，比较起大规模的屠杀来算得什么呢? 正像柳树上的一滴雨点落下河水流到大海去，那孩子也像无数其他的人一",
+    "source_work": "三 一个教师所说的故事",
+    "source_chapter": "三 一个教师所说的故事",
+    "source_page": "1",
+    "source_segment_id": "seg_6468cdb674c0476dae5a06e606fc04b4",
+    "support_count": 1,
+    "distinct_works": 1,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [
+      {
+        "pair_id": "pair_e3e7cd382ce04d8faa25ae37ecc19f45",
+        "segment_id": "seg_91369ca030ca4445a6d53fd3f274bd2b",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "看一个姿容绝代的美人，她的美貌除了使我记起世上有一个人比她更美以外，还有什么别的用处? 再见，你不能教我怎样忘记。 卞我一定要证明我的意见不错，否",
+        "target_context": "卞我说你一定有了恋爱，果然猜得不错。 罗好一个每发必中的射手! 我所爱的是",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      },
+      {
+        "pair_id": "pair_cba066fe3a9a409087ccb0c99a099067",
+        "segment_id": "seg_ddd0ce241a7749ce9e825c92548c803f",
+        "work_title": "三 罗密欧与朱丽叶",
+        "chapter": "三 罗密欧与朱丽叶",
+        "page_label": "1",
+        "page_start": 0,
+        "scene_tags": [
+          "动作",
+          "叙述",
+          "幽默",
+          "心理",
+          "抒情",
+          "景物"
+        ],
+        "modern_context": "茧的小姐太太们要跟你们跳一回儿舞呢。 啊哈! 我的小姐们，你们中间现在有什么人不愿意跳舞?我可以发誓，谁要是推三阻四的，一定脚上长着老大的茧；果然",
+        "target_context": "凯诸位朋友，欢迎欢迎! 足趾上不生茧的小姐太太们要跟你们跳一回儿舞呢。 啊",
+        "reason": "普通中文出现同一输入片段，但真实目标文本未采用该对应形式；说明规则有适用条件。"
+      }
+    ],
+    "evidence_level": "case_only",
+    "confidence": 0.22,
+    "status": "low_confidence",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "什",
+      "target_span": "甚",
+      "occurrences": [
+        {
+          "pair_id": "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+          "segment_id": "seg_0e049783ad0b4d9ca9591d136d4cc76e",
+          "work_title": "三 一个教师所说的故事",
+          "chapter": "三 一个教师所说的故事",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "对话",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "捆绑起来了。 好! 多费了一粒或少费了一粒子弹，比较起大规模的屠杀来算得什么呢? 正像柳树上的一滴雨点落下河水流到大海去，那孩子也像无数其他的人一",
+          "target_context": "捆绑起来了。 好! 多费了一粒或少费了一粒子弹，比较起大规模的屠杀来算得甚么呢? 正像柳树上的一滴雨点落下河水流到大海去，那孩子也像无数其他的人一"
+        }
+      ],
+      "pair_ids": [
+        "pair_ce3d9cf1d6a7417bb6c523fc9353c906"
+      ],
+      "works": [
+        "三 一个教师所说的故事"
+      ],
+      "verification": {
+        "probe": "规模的屠杀来算得甚么呢正像柳树上的一",
+        "verified_at": "2026-11-20T14:43:20+00:00",
+        "source_verified": true,
+        "match_method": "fuzzy_text_search",
+        "matched_segment_id": "seg_6468cdb674c0476dae5a06e606fc04b4",
+        "matched_locator": {
+          "work": "三 一个教师所说的故事",
+          "chapter": "三 一个教师所说的故事",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:20+00:00"
+  },
+  {
+    "id": "rule_12a62b7229b5489baba25ae1106194d4",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-ALIGN-018",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "表达转换：“吗”→“么”",
+    "trigger_scene": "动作",
+    "input_features": "普通中文片段包含“吗”；常见场景：动作。",
+    "action": "在保持人物、事件、数字和因果不变的前提下，将匹配语境中的“吗”按目标语料习惯重组为“么”。必须结合句法判断，不能逐字全局替换。",
+    "positive_example": "他们不过开顽笑毒死了一个人；没有什么要不得的。 汉 《捕鼠机》。 呃，怎么? 这是一个象征的名字。 戏中的故事影射着维也那的一件谋杀案。 贡扎古是",
+    "modern_example": "他们不过开顽笑毒死了一个人；没有什么要不得的。 汉 《捕鼠机》。 呃，怎吗? 这是一个象征的名字。 戏中的故事影射着维也那的一件谋杀案。 贡扎古是",
+    "source_work": "四 汉姆莱脱",
+    "source_chapter": "四 汉姆莱脱",
+    "source_page": "1",
+    "source_segment_id": "seg_7e02e609f5574b8ea7273be05bf0cd6a",
+    "support_count": 1,
+    "distinct_works": 1,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [],
+    "evidence_level": "unverified",
+    "confidence": 0.15,
+    "status": "unverified",
+    "extraction_method": "local_alignment_v1",
+    "evidence": {
+      "rule_kind": "alignment",
+      "modern_span": "吗",
+      "target_span": "么",
+      "occurrences": [
+        {
+          "pair_id": "pair_8ffdec44c46e4e8380a796e718aa058e",
+          "segment_id": "seg_7e02e609f5574b8ea7273be05bf0cd6a",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "page_start": 0,
+          "scene_tags": [
+            "动作",
+            "叙述",
+            "幽默",
+            "心理",
+            "抒情",
+            "景物"
+          ],
+          "modern_context": "他们不过开顽笑毒死了一个人；没有什么要不得的。 汉 《捕鼠机》。 呃，怎吗? 这是一个象征的名字。 戏中的故事影射着维也那的一件谋杀案。 贡扎古是",
+          "target_context": "他们不过开顽笑毒死了一个人；没有什么要不得的。 汉 《捕鼠机》。 呃，怎么? 这是一个象征的名字。 戏中的故事影射着维也那的一件谋杀案。 贡扎古是"
+        }
+      ],
+      "pair_ids": [
+        "pair_8ffdec44c46e4e8380a796e718aa058e"
+      ],
+      "works": [
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "的汉捕鼠机呃怎么这是一个象征的名字戏",
+        "verified_at": "2026-11-20T14:43:22+00:00",
+        "source_verified": false,
+        "match_method": "",
+        "matched_segment_id": "",
+        "matched_locator": {},
+        "reason": "未能在训练集原文中定位 positive_example；规则保留为未验证候选，默认不进入核心提示词。"
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:22+00:00"
+  },
+  {
+    "id": "rule_08ac4fec3ae74e83b2d3ec1b6764a0a6",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-CONSIST-APPELLATION",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "人名称谓与身份词一致性",
+    "trigger_scene": "对话/叙述",
+    "input_features": "出现高频称谓或身份词：或者、这儿、国王、难道、亲王、约夫人。",
+    "action": "同一人物的姓名、字号、亲属/社会称谓和音译名应沿用语料证据中的形式并保持前后一致；不得在段落间无依据更换称谓，不得改变人物关系。",
+    "positive_example": "这是《仲夏夜之梦》第二幕第一场中仙王奥布朗向下属迫克布置任务时的唱词。这首诗和下面的一首都充满着童话般的情调。\n我知道一处茴香盛开的水滩，\n长满着樱草和盈盈的紫罗兰，\n馥郁的金银花，芗泽的野蔷薇，\n漫天张起了一幅芬芳的锦帷。\n有时蒂泰妮霞在群花中酣醉，\n柔舞清歌低低地抚着她安睡；\n蛇儿在那里蜕下光洁的皮壳，\n恰恰好给小神仙做一身衣服； [1]\n我要洒一点花汁 [2] 在她的眼上，\n让她充满了各种可憎的幻象。\n其余的你带了去在林中访寻，\n一个娇好的少女见弃于情人；\n倘见那薄幸的青年在她近前，\n就把它轻轻地点上他的眼边。\n他的身上穿着雅典人的装束，\n你须仔细辨认清楚不许弄错；\n小心地执行着我谆谆的吩咐，\n让他无限的柔情都向她倾吐。",
+    "modern_example": "这是《仲夏夜的梦》第二幕第一场中仙王奥布朗向下属迫克布置任务时的唱词。这首诗和下面的一首都充满着童话般的情调。\n我知道一处茴香盛开的水滩，\n长满着樱草和盈盈的紫罗兰，\n馥郁的金银花，芗泽的野蔷薇，\n漫天张起了一幅芬芳的锦帷。\n有时蒂泰妮霞在群花中酣醉，\n柔舞清歌低低地抚着她安睡；\n蛇儿在那里蜕下光洁的皮壳，\n恰恰好给小神仙做一身衣服； [1]\n我要洒一点花汁 [2] 在她的眼上，\n让她充满了各种可憎的幻象。\n其余的你带了去在林中访寻，\n一个娇好的少女见弃于情人；\n如果见那薄幸的青年在她近前，\n就把它轻轻地点上他的眼边。\n他的身上穿着雅典人的装束，\n你须仔细辨认清楚不许弄错；\n小心地执行着我谆谆的吩咐，\n让他无限的柔情都向她倾吐。",
+    "source_work": "一 茴香盛开的水滩",
+    "source_chapter": "一 茴香盛开的水滩",
+    "source_page": "1",
+    "source_segment_id": "seg_12a2917d03f8430faf1ea2d67658149c",
+    "support_count": 10,
+    "distinct_works": 4,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [],
+    "evidence_level": "unverified",
+    "confidence": 0.15,
+    "status": "unverified",
+    "extraction_method": "local_statistics_v1",
+    "evidence": {
+      "rule_kind": "appellation_consistency",
+      "modern_span": "",
+      "target_span": "",
+      "occurrences": [
+        {
+          "pair_id": "pair_0da42571baa2414baa663079dd64e234",
+          "segment_id": "seg_12a2917d03f8430faf1ea2d67658149c",
+          "work_title": "一 茴香盛开的水滩",
+          "chapter": "一 茴香盛开的水滩",
+          "page_label": "1",
+          "target_context": "这是《仲夏夜之梦》第二幕第一场中仙王奥布朗向下属迫克布置任务时的唱词。这首诗和下面的一首都充满着童话般的情调。\n我知道一处茴香盛开的水滩，\n长满着樱草和盈盈的紫罗兰，\n馥郁的金银花，芗泽的野蔷薇，\n漫天张起了一幅芬芳的锦帷。\n有时蒂泰妮霞在群花中酣醉，\n柔舞清歌低低地抚着她安睡；\n蛇儿在那里蜕下光洁的皮壳，\n恰恰好给小神仙做一身衣服； [1]\n我要洒一点花汁 [2] 在她的眼上，\n让她充满了各种可憎的幻象。\n其余的你带了去在林中访寻，\n"
+        },
+        {
+          "pair_id": "pair_cba066fe3a9a409087ccb0c99a099067",
+          "segment_id": "seg_ddd0ce241a7749ce9e825c92548c803f",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "target_context": "凯诸位朋友，欢迎欢迎! 足趾上不生茧的小姐太太们要跟你们跳一回儿舞呢。 啊哈! 我的小姐们，你们中间现在有什么人不愿意跳舞?我可以发誓，谁要是推三阻四的，一定脚上长着老大的茧；果然给我猜中了吗? 诸位朋友，欢迎欢迎! 我从前也曾经戴过假脸，在一个缥致姑娘的耳朵旁边讲些使得她心花怒放的话儿；这种时代现在是过去了，过去了，过去了。 诸位朋友，欢迎欢迎! 来，乐工们，奏起音乐来吧。 站开些! 站开些! 让出地位来。 姑娘们，跳起来吧。 (奏乐"
+        },
+        {
+          "pair_id": "pair_370d0438eaba4810a9e85417b428b56b",
+          "segment_id": "seg_68a23579020c443c8f0e2cf57a2904e5",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "target_context": "朱为了表示我的慷慨，我要把它重新给你。 可是这样等于希望得到自己已经有的东西：我的慷慨像海一样浩渺，我的爱情也像海一样深沉；我给你的越多，我自己也越是富有，因为这两者都是没有穷尽的。(乳媪在内呼唤)我听见里面有人在叫；亲爱的，再会吧! ——就来了，好奶妈! ——亲爱的蒙太玖，愿你不要负心。 再等一会儿，我就会来的。 (自上方下)\n罗幸福的，幸福的夜啊! 我怕我只是在晚上做了一个梦，这样美满的事不会是真实的。\n【朱丽叶自上方重上。\n朱亲爱"
+        },
+        {
+          "pair_id": "pair_9e1b8c599a8a43b08febbde07b060b69",
+          "segment_id": "seg_daa105f57fc8494ca9d6705bb29ebb3f",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "target_context": "朱亲爱的好奶妈，——嗳呀! 你怎么一脸孔的懊恼? 即使是坏消息，你也应该装着笑容说；如果是好消息，你就不该用这副难看的脸孔奏出美妙的音乐来。\n乳媪我累死了，让我歇一会儿吧。 嗳呀，我的骨头好痛! 我赶了多少的路!\n朱我但愿把我的骨头给你，你的消息给我。 求求你，快说呀；好奶妈，说呀。\n乳媪耶稣哪! 你忙着什么? 你不能等一下子吗? 你不见我气都喘不过来吗?\n朱你既然气都喘不过来，那么你怎么会告诉我说你气都喘不过来? 你费了这么久的时间推"
+        },
+        {
+          "pair_id": "pair_9f0081cba96549c39816ea7c71167929",
+          "segment_id": "seg_430ead6e057148e8a330b23bee731a8d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "target_context": "劳放下你的卤莽的手! 你是一个男子吗? 你的形状是一个男子，你却流着妇人的眼泪；你的狂暴的举动，简直是一头野兽的无可理喻的咆哮。 你这须眉的贱妇，你这人头的畜类! 我真想不到你的性情竟会这样毫无涵养。 你已经杀死了泰保尔脱，你还要杀死你自己吗? 你不想到你对自己采取了这种万劫不赦的暴行，不也就是杀死与你相依为命的你的妻子吗? 为什么你要怨恨天地，怨恨你自己的生不逢辰? 天地好容易生下你这一个人来，你却要亲手把你自己摧毁! 呸!呸! 你有"
+        },
+        {
+          "pair_id": "pair_d0ecaeec6f964afd89fa33437bc1af8f",
+          "segment_id": "seg_ba4b19fe13564d7a8f5bb58e548326a9",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "target_context": "乳媪小姐! 喂，小姐! 朱丽叶! 她准是睡熟了。 喂，小羊! 喂，小姐!哼，你这懒丫头! 喂，亲亲! 小姐! 心肝! 喂，新娘! 怎么! 一声也不响? 现在尽你睡去，尽你睡一个星期；到今天晚上，巴里斯伯爵可不让你安安静静休息一忽儿了。 上帝饶恕我，阿们，她睡得多熟! 我必须叫她醒来。 小姐! 小姐! 小姐! 好，让那伯爵自己到你床上来吧，那时你可要吓得跳起来了，是不是? 怎么! 衣服都穿好了，又重新睡下去吗? 我必须把你叫醒。 小姐! "
+        },
+        {
+          "pair_id": "pair_f692e37999b04481af65d8074a494f09",
+          "segment_id": "seg_d88ca7d74cee44f2aae1c54174ec8a43",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "target_context": "罗把那锄头跟铁钳给我。 且慢，拿着这封信；等天一亮，你就把它送去给我的父亲。 把火把给我。 听好我的吩咐，无论你听见什么瞧见什么，都只好远远的站着不许动，免得妨碍了我的事情；要是动一动我就要你的命。 我所以要跑下这个坟墓里去，一部分的原因是要探望探望我的爱人，可是主要的理由却是要从她的手指上取下一个宝贵的指环，因为我有一个很重要的用途。 所以你赶快给我走开吧；要是你不相信我的话，胆敢回来窥伺我的行动，那么，我可以对天发誓，我要把你的骨骼"
+        },
+        {
+          "pair_id": "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+          "segment_id": "seg_0e049783ad0b4d9ca9591d136d4cc76e",
+          "work_title": "三 一个教师所说的故事",
+          "chapter": "三 一个教师所说的故事",
+          "page_label": "1",
+          "target_context": "“要是有最不幸的事情发生，”她说，“还是让这可怜的孩子知道了吧。这样的忧虑是会忧死了她的。”\n于是有一天我果然得到了消息——从军队中的牧师寄来的信，一见了这，我把它塞在口袋里，溜到了河边，简直不敢当着别人的眼前把它拆开来。 坐在地上，背倚着禾堆，我颤颤地把信拿出来。\n“先生：乔·培凯脱这孩子已在今天黎明时候枪毙。 我很悲痛，不得不把这消息告诉你和他的妻子，可怜的孩子。 战争诚然是一件残酷的事!”\n我早已知道了。 可怜的乔! 可怜的佩蒂!"
+        },
+        {
+          "pair_id": "pair_98f5bc81feda4a468b2cbef044e3301c",
+          "segment_id": "seg_5c7a61f1f4e24e81bf65d2155de03d33",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "target_context": "王汉姆莱脱，你这样孝思不匮，原是你天性中纯笃过人之处；可是你要知道，你的父亲也曾失去过一个父亲，那失去的父亲自己也失去过父亲；那后死的儿子为了尽他的孝道起见，必须有一个时期服丧守制，然而固执不变的哀伤，却是一种逆天背理的愚行，不是堂堂男子所应有的举止；它表显出一个不肯安于天命的意志，一个经不起艰难痛苦的心，一个缺少忍耐的头脑，和一个简单愚昧的理性。 既然我们知道那是无可避免的事，无论谁都要遭遇到同样的经验，那么我们为什么要这样固执地把它"
+        },
+        {
+          "pair_id": "pair_b9d7193136074d3cb8d2b00d79764cef",
+          "segment_id": "seg_7ef5efa884eb43349efde15b0b7bb2dc",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "target_context": "汉风吹得人怪痛的，这天气真冷。\n霍是很凛冽的寒风。\n霍我想还不到十二点。\n玛不，已经打过了。\n霍真的? 我没有听见；那么鬼魂出现的时候快要到了。 (内喇叭奏花腔，及鸣炮声)这是什么意思，殿下?\n汉王上今晚大宴群臣，作通宵的醉舞；每次他喝下了一杯葡萄美酒，铜鼓和喇叭便吹打起来，欢祝万寿。\n汉嗯，是的。 可是我虽然从小就熟习这种风俗，却也不是常常举行的。这一种酗酒纵乐的风俗，使我们在东西各国受到许多诽毁；他们称我们为酒徒醉汉，用下流的污名加"
+        }
+      ],
+      "pair_ids": [
+        "pair_0da42571baa2414baa663079dd64e234",
+        "pair_370d0438eaba4810a9e85417b428b56b",
+        "pair_98f5bc81feda4a468b2cbef044e3301c",
+        "pair_9e1b8c599a8a43b08febbde07b060b69",
+        "pair_9f0081cba96549c39816ea7c71167929",
+        "pair_b9d7193136074d3cb8d2b00d79764cef",
+        "pair_cba066fe3a9a409087ccb0c99a099067",
+        "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+        "pair_d0ecaeec6f964afd89fa33437bc1af8f",
+        "pair_f692e37999b04481af65d8074a494f09"
+      ],
+      "works": [
+        "一 茴香盛开的水滩",
+        "三 一个教师所说的故事",
+        "三 罗密欧与朱丽叶",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "在那里蜕下光洁的皮壳恰恰好给小神仙做",
+        "verified_at": "2026-11-20T14:43:23+00:00",
+        "source_verified": false,
+        "match_method": "",
+        "matched_segment_id": "",
+        "matched_locator": {},
+        "reason": "未能在训练集原文中定位 positive_example；规则保留为未验证候选，默认不进入核心提示词。"
+      },
+      "core_eligible": false
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:24+00:00"
+  },
+  {
+    "id": "rule_9bd28aef290446ad97f860871332de52",
+    "job_id": "train_9e35940c99254d62b6a9161e67a1e844",
+    "pack_id": "pack_c2b678840f7c4daca21850806ecaf696",
+    "rule_code": "R-SCENE-DIALOGUE",
+    "writer_key": "zhu_shenghao_translation",
+    "name": "对话人称与话轮处理",
+    "trigger_scene": "对话",
+    "input_features": "包含引号、问答、命令、感叹或说话动词的段落。",
+    "action": "保留说话人、听话人、话轮顺序和信息内容；按语料中的对话标记、称谓和语气词重组句子，不得把对话改成作者概述，也不得新增笑点或立场。",
+    "positive_example": "“很好，”老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本破书您倘然读它一下，也可以给您些益处。”\n“可是——，可是——，”OA 吃吃地说，舍不得把他的权威的标记放手。\n“尊驾的册子上不是说要用您的新来代替我的旧吗?”这老头子伸出手来硬向他要。\nOA 的手抖了。 事情显然有些越出常轨。 他开始惶恐地流起汗来。\n老周向他蔼然一笑，从他的旧书上读出一句圣人之言：“现在听我读吧。 我的书上说‘在家千日安，出外无穷苦’。”\nOA 受了侮辱了。 他的××陛下受了侮辱了。 他的手册在这时变成了次要。 当他伸手去拿那放在桌上刚才切过花枝的刀的时候，他的册子掉在地上了。 老周的眼睛里有一种什么力量使这××人怔住。 他没有看见老周伸出手来，一手把刀拿在手里，一手赶快拾起了手册，携在袖管里。OA 大为恼怒，从老周的手里把刀夺下，预备向那中国人刺过去。\n“杀死了村中长老，不过使得你的长官知道你的任务已告失败而已，”老周向他警告。\nOA 觉得他的话有理，手缩回了。\n像山中的老虎那样快，老周从袖中取出那本宝贝手册，撕成两半，分别垫在他的鞋子里。\n“我正缺少纸头垫我的脚底呢，”他说，他的锐利的眼",
+    "modern_example": "“很好，”老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本破书您如果读它一下，也可以给您些益处。”\n“可是，，可是，，”OA 吃吃地说，舍不得把他的权威的标记放手。\n“尊驾的册子上不是说要用您的新来代替我的旧吗?”这老头子伸出手来硬向他要。\nOA 的手抖了。 事情显然有些越出常轨。 他开始惶恐地流起汗来。\n老周向他蔼然一笑，从他的旧书上读出一句圣人的言：“现在听我读吧。 我的书上说‘在家千日安，出外无穷苦’。”\nOA 受了侮辱了。 他的××陛下受了侮辱了。 他的手册在这时变成了次要。 当他伸手去拿那放在桌上刚才切过花枝的刀的时候，他的册子掉在地上了。 老周的眼睛里有一种什么力量使这××人怔住。 他没有看见老周伸出手来，一手把刀拿在手里，一手赶快拾起了手册，携在袖管里。OA 大为恼怒，从老周的手里把刀夺下，预备向那中国人刺过去。\n“杀死了村中长老，不过使得你的长官知道你的任务已告失败，”老周向他警告。\nOA 觉得他的话有理，手缩回了。\n像山中的老虎那样快，老周从袖中取出那本宝贝手册，撕成两半，分别垫在他的鞋子里。\n“我正缺少纸头垫我的脚底呢，”他说，他的锐利的眼睛注视着",
+    "source_work": "一 如汤沃雪",
+    "source_chapter": "一 如汤沃雪",
+    "source_page": "1",
+    "source_segment_id": "seg_082819e96ac740f8bac65133f8757246",
+    "support_count": 15,
+    "distinct_works": 5,
+    "period_scope": "语料未标注时期",
+    "genre_scope": "语料未标注文类",
+    "exclusions": "专有名词、人名地名、直接引语边界或语义不匹配时不得机械替换；不得因风格化而增删人物、事件、数字或因果关系。",
+    "counter_examples": [],
+    "evidence_level": "verified_multi_work",
+    "confidence": 0.56,
+    "status": "verified",
+    "extraction_method": "local_scene_alignment_v1",
+    "evidence": {
+      "rule_kind": "dialogue",
+      "modern_span": "",
+      "target_span": "",
+      "occurrences": [
+        {
+          "pair_id": "pair_ddc74619ccaf4ca2abdb07482818a920",
+          "segment_id": "seg_ac8c4ca1273c4b268e9d38eb5706a86b",
+          "work_title": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "“很好，”老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本破书您如果读它一下，也可以给您些益处。”\n“可是，，可是，，”OA 吃吃地说，舍不得把他的权威的标记放手。\n“尊驾的册子上不是说要用您的新来代替我的旧吗?”这老头子伸出手来硬向他要。\nOA 的手抖了。 事情显然有些越出常轨。 他开始惶恐地流起汗来。\n老周向他蔼然一笑，从他的旧书上读出一句圣人的言：“现在听我读吧。 我的书上说‘在家千日安，出外无穷苦’。”\nOA ",
+          "target_context": "“很好，”老周又插嘴了，“让我们交换书籍。 尊驾的册子我可以领教一下，我这本破书您倘然读它一下，也可以给您些益处。”\n“可是——，可是——，”OA 吃吃地说，舍不得把他的权威的标记放手。\n“尊驾的册子上不是说要用您的新来代替我的旧吗?”这老头子伸出手来硬向他要。\nOA 的手抖了。 事情显然有些越出常轨。 他开始惶恐地流起汗来。\n老周向他蔼然一笑，从他的旧书上读出一句圣人之言：“现在听我读吧。 我的书上说‘在家千日安，出外无穷苦’。”\nO"
+        },
+        {
+          "pair_id": "pair_9e1b8c599a8a43b08febbde07b060b69",
+          "segment_id": "seg_daa105f57fc8494ca9d6705bb29ebb3f",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "朱亲爱的好奶妈，，嗳呀! 你怎么一脸孔的懊恼? 即使是坏消息，你也应该装着笑容说；如果是好消息，你就不该用这副难看的脸孔奏出美妙的音乐来。\n乳媪我累死了，让我歇一会儿吧。 嗳呀，我的骨头好痛! 我赶了多少的路!\n朱我但愿把我的骨头给你，你的消息给我。 求求你，快说呀；好奶妈，说呀。\n乳媪耶稣哪! 你忙着什么? 你不能等一下子吗? 你不见我气都喘不过来吗?\n朱你既然气都喘不过来，那么你怎么会告诉我说你气都喘不过来? 你费了这么久的时间推三",
+          "target_context": "朱亲爱的好奶妈，——嗳呀! 你怎么一脸孔的懊恼? 即使是坏消息，你也应该装着笑容说；如果是好消息，你就不该用这副难看的脸孔奏出美妙的音乐来。\n乳媪我累死了，让我歇一会儿吧。 嗳呀，我的骨头好痛! 我赶了多少的路!\n朱我但愿把我的骨头给你，你的消息给我。 求求你，快说呀；好奶妈，说呀。\n乳媪耶稣哪! 你忙着什么? 你不能等一下子吗? 你不见我气都喘不过来吗?\n朱你既然气都喘不过来，那么你怎么会告诉我说你气都喘不过来? 你费了这么久的时间推"
+        },
+        {
+          "pair_id": "pair_c8c30ff0050344429626d9bc107f351a",
+          "segment_id": "seg_a95310934e9a4fc398ebfc2bcc22068d",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "朱快快跑过去吧，踏着火云的骏马，把太阳拖回到它的安息的所在；但愿驾车的腓通 [3] 鞭策你们飞驰到西方，让阴沉的暮夜赶快降临。 展开你密密的帷幕吧，成全恋爱的黑夜! 遮住夜行人的眼睛，让罗密欧悄悄地投入我的怀里，不被人家看见也不被人家谈论! 恋人们可以在他们自身美貌的光辉里互相缱绻；即使恋爱是盲目的，那也正好和黑夜相称。 来吧，温文的夜，你朴素的黑衣妇人，教会我怎样在一场全胜的赌博中失败，把各人纯洁的童贞互为赌注。 用你黑色的罩巾遮住我",
+          "target_context": "朱快快跑过去吧，踏着火云的骏马，把太阳拖回到它的安息的所在；但愿驾车的腓通 [3] 鞭策你们飞驰到西方，让阴沉的暮夜赶快降临。 展开你密密的帷幕吧，成全恋爱的黑夜! 遮住夜行人的眼睛，让罗密欧悄悄地投入我的怀里，不被人家看见也不被人家谈论! 恋人们可以在他们自身美貌的光辉里互相缱绻；即使恋爱是盲目的，那也正好和黑夜相称。 来吧，温文的夜，你朴素的黑衣妇人，教会我怎样在一场全胜的赌博中失败，把各人纯洁的童贞互为赌注。 用你黑色的罩巾遮住我"
+        },
+        {
+          "pair_id": "pair_a449fd2d83054ca7b3938b1206f4b656",
+          "segment_id": "seg_0a326a1ba23242a5a32beba487ffc355",
+          "work_title": "三 罗密欧与朱丽叶",
+          "chapter": "三 罗密欧与朱丽叶",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "第一场维洛那；劳伦斯神父的庵院\n【劳伦斯神父及巴里斯上。\n劳在星期四吗，伯爵? 时间未免太局促了。\n巴这是我的岳父凯普莱脱的意思；他既然这样性急，我也不愿把时间延迟下去。\n劳您说您还没有知道那小姐的心思；我不赞成这种片面决定的事情。\n巴她为了泰保尔脱的死流着过度的眼泪，所以我没有多跟她谈恋爱，因为在一间哭哭啼啼的屋子里，维纳丝也是露不起笑容来的。 神父，她的父亲因为瞧她这样一味伤心，恐怕会发生什么意外，所以他才决定替我们提早完婚，免得她",
+          "target_context": "第一场维洛那；劳伦斯神父的庵院\n【劳伦斯神父及巴里斯上。\n劳在星期四吗，伯爵? 时间未免太局促了。\n巴这是我的岳父凯普莱脱的意思；他既然这样性急，我也不愿把时间延迟下去。\n劳您说您还没有知道那小姐的心思；我不赞成这种片面决定的事情。\n巴她为了泰保尔脱的死流着过度的眼泪，所以我没有多跟她谈恋爱，因为在一间哭哭啼啼的屋子里，维纳丝也是露不起笑容来的。 神父，她的父亲因为瞧她这样一味伤心，恐怕会发生什么意外，所以他才决定替我们提早完婚，免得她"
+        },
+        {
+          "pair_id": "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+          "segment_id": "seg_0e049783ad0b4d9ca9591d136d4cc76e",
+          "work_title": "三 一个教师所说的故事",
+          "chapter": "三 一个教师所说的故事",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "“要是有最不幸的事情发生，”她说，“还是让这可怜的孩子知道了吧。这样的忧虑是会忧死了她的。”\n然后有一天我果然得到了消息，从军队中的牧师寄来的信，一见了这，我把它塞在口袋里，溜到了河边，实在不敢当着别人的眼前把它拆开来。 坐在地上，背倚着禾堆，我颤颤地把信拿出来。\n“先生：乔·培凯脱这孩子已在今天黎明时候枪毙。 我很悲痛，不得不把这消息告诉你和他的妻子，可怜的孩子。 战争的确是一件残酷的事!”\n我早已知道了。 可怜的乔! 可怜的佩蒂! ",
+          "target_context": "“要是有最不幸的事情发生，”她说，“还是让这可怜的孩子知道了吧。这样的忧虑是会忧死了她的。”\n于是有一天我果然得到了消息——从军队中的牧师寄来的信，一见了这，我把它塞在口袋里，溜到了河边，简直不敢当着别人的眼前把它拆开来。 坐在地上，背倚着禾堆，我颤颤地把信拿出来。\n“先生：乔·培凯脱这孩子已在今天黎明时候枪毙。 我很悲痛，不得不把这消息告诉你和他的妻子，可怜的孩子。 战争诚然是一件残酷的事!”\n我早已知道了。 可怜的乔! 可怜的佩蒂!"
+        },
+        {
+          "pair_id": "pair_98f5bc81feda4a468b2cbef044e3301c",
+          "segment_id": "seg_5c7a61f1f4e24e81bf65d2155de03d33",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "王汉姆莱脱，你这样孝思不匮，原是你天性中纯笃过人的处；可是你要知道，你的父亲也曾失去过一个父亲，那失去的父亲自己也失去过父亲；那后死的儿子为了尽他的孝道起见，必须有一个时期服丧守制，但是固执不变的哀伤，倒是一种逆天背理的愚行，不是堂堂男子所应有的举止；它表显出一个不肯安于天命的意志，一个经不起艰难痛苦的心，一个缺少忍耐的头脑，和一个简单愚昧的理性。 既然我们知道那是无可避免的事，无论谁都要遭遇到同样的经验，那么我们为什么要这样固执地把它",
+          "target_context": "王汉姆莱脱，你这样孝思不匮，原是你天性中纯笃过人之处；可是你要知道，你的父亲也曾失去过一个父亲，那失去的父亲自己也失去过父亲；那后死的儿子为了尽他的孝道起见，必须有一个时期服丧守制，然而固执不变的哀伤，却是一种逆天背理的愚行，不是堂堂男子所应有的举止；它表显出一个不肯安于天命的意志，一个经不起艰难痛苦的心，一个缺少忍耐的头脑，和一个简单愚昧的理性。 既然我们知道那是无可避免的事，无论谁都要遭遇到同样的经验，那么我们为什么要这样固执地把它"
+        },
+        {
+          "pair_id": "pair_f75f0b68a43f4652b851d0cd63447d46",
+          "segment_id": "seg_b779849863d04a8a933f03b8825ef200",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "普很好，很好，好得很。 你先给我调查调查有些什么丹麦人在巴黎，他们是干什么事情去的，叫什么名字，有没有钱，住在什么地方，跟那些人作伴，用度大不大；用这种转弯抹角的方法，要是你打听到他们也认识我的儿子，你就可以更进一步，表示你对他也有相当的认识；你可以这样说：“我知道他的父亲和他的朋友，对他也略为有点认识。”你听着没有，雷瑙陀?\n雷是，我在留心听着，老爷。\n普 “对他也略为有点认识，可是，”你可以说，“不怎么熟悉，不过假如果然是他的话，那",
+          "target_context": "普很好，很好，好得很。 你先给我调查调查有些什么丹麦人在巴黎，他们是干什么事情去的，叫什么名字，有没有钱，住在什么地方，跟那些人作伴，用度大不大；用这种转弯抹角的方法，要是你打听到他们也认识我的儿子，你就可以更进一步，表示你对他也有相当的认识；你可以这样说：“我知道他的父亲和他的朋友，对他也略为有点认识。”你听着没有，雷瑙陀?\n雷是，我在留心听着，老爷。\n普 “对他也略为有点认识，可是，”你可以说，“不怎么熟悉，不过假如果然是他的话，那"
+        },
+        {
+          "pair_id": "pair_699722ab99e94c13bda72e21eeb37e4f",
+          "segment_id": "seg_4b83311d6ef84856be505df6c388f90d",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "汉上帝啊! 如果不是因为我有了恶梦，那么即使把我关在一个果壳里，我也会把自己当作一个拥有着无限空间的君王的。\n基那种恶梦就是您的野心；因为野心者本身的存在，也不过是一个梦的影子。\n汉一个梦的本身就是一个影子。\n罗不错，因为野心是那么空虚轻浮的东西，所以我认为它不过是影子的影子。\n汉那么我们的乞丐是实体，我们的帝王和大言不惭的英雄，倒是乞丐的影子了。 我们进宫去好不好? 因为我实在不能陪着你们谈玄说理。\n罗、基我们愿意伺候殿下。\n汉没有的",
+          "target_context": "汉上帝啊! 倘不是因为我有了恶梦，那么即使把我关在一个果壳里，我也会把自己当作一个拥有着无限空间的君王的。\n基那种恶梦便是您的野心；因为野心者本身的存在，也不过是一个梦的影子。\n汉一个梦的本身便是一个影子。\n罗不错，因为野心是那么空虚轻浮的东西，所以我认为它不过是影子的影子。\n汉那么我们的乞丐是实体，我们的帝王和大言不惭的英雄，却是乞丐的影子了。 我们进宫去好不好? 因为我实在不能陪着你们谈玄说理。\n罗、基我们愿意伺候殿下。\n汉没有的事"
+        },
+        {
+          "pair_id": "pair_f48ad54d8dc645dcac7ae0d39d034619",
+          "segment_id": "seg_f02c72f0600b44f292be558cda2c8556",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "后汉姆莱脱，你已经大大得罪了你的父亲啦。\n汉母亲，您已经大大得罪了我的父亲啦。\n后来，来，不要用这种胡说八道的话回答我。\n汉去，去，不要用这种胡说八道的话问我。\n汉不，凭着十字架起誓，我没有忘记你；你是王后，你的丈夫的兄弟的妻子，你又是我的母亲，，但愿你不是!\n后嗳哟，那么我要去叫那些会说话的人来跟你谈谈了。\n汉来，来，坐下来，不要动；我要把一面镜子放在你的面前，让你看一看你自己的灵魂。\n后你要干么呀? 你不是要杀我吗? 救命! 救命呀",
+          "target_context": "后汉姆莱脱，你已经大大得罪了你的父亲啦。\n汉母亲，您已经大大得罪了我的父亲啦。\n后来，来，不要用这种胡说八道的话回答我。\n汉去，去，不要用这种胡说八道的话问我。\n汉不，凭着十字架起誓，我没有忘记你；你是王后，你的丈夫的兄弟的妻子，你又是我的母亲，——但愿你不是!\n后嗳哟，那么我要去叫那些会说话的人来跟你谈谈了。\n汉来，来，坐下来，不要动；我要把一面镜子放在你的面前，让你看一看你自己的灵魂。\n后你要干么呀? 你不是要杀我吗? 救命! 救命"
+        },
+        {
+          "pair_id": "pair_49c91e8a56c9449e85efa91acce941cd",
+          "segment_id": "seg_da4ce80e386048c78f933e1f97164737",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "汉相信我会放弃我自己的意见来听你的话。 而且，一块海绵也敢问起我来! 一个堂堂王子应该用什么话去回答它呢?\n罗您把我当作一块海绵吗? 殿下?\n汉嗯，先生，一块吸收君王的恩宠，利禄，和官爵的海绵。 可是这样的官员要到最后才会显出他们最大的用处来；像猴子吃硬壳果一般，他们的君王先把他们含在嘴里舐弄了好久，然后再一口咽了下去。 当他需要被你们所吸收去的东西的时候，他只要把你们一挤，然后，海绵，你又是一块干干的海绵了。\n罗我不懂您的话，殿下。\n",
+          "target_context": "汉相信我会放弃我自己的意见来听你的话。 而且，一块海绵也敢问起我来! 一个堂堂王子应该用什么话去回答它呢?\n罗您把我当作一块海绵吗? 殿下?\n汉嗯，先生，一块吸收君王的恩宠，利禄，和官爵的海绵。 可是这样的官员要到最后才会显出他们最大的用处来；像猴子吃硬壳果一般，他们的君王先把他们含在嘴里舐弄了好久，然后再一口咽了下去。 当他需要被你们所吸收去的东西的时候，他只要把你们一挤，于是，海绵，你又是一块干干的海绵了。\n罗我不懂您的话，殿下。\n"
+        },
+        {
+          "pair_id": "pair_bde5f5f226b04a7e910c8b1a88392b78",
+          "segment_id": "seg_1c32d8e03afe48bdb1c7e8816928996e",
+          "work_title": "四 汉姆莱脱",
+          "chapter": "四 汉姆莱脱",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "霍 “霍拉旭，你把这封信看过以后，请把来人领去见一见国王；他们还有信要交给他。 我们在海上的第二天，就有一艘很凶猛的海盗船向我们追袭。 我们因为船行太慢，只好勉力迎敌；在彼此相持的时候，我跳上了盗船，他们就立刻抛下我们的船，扬帆而去，剩下我一个人做他们的俘虏。 他们对待我很是有礼，可是他们知道他们所做的事；我还要重谢他们呢。 把我给国王的信交给他以后，请你就像逃命一般火速来见我。 我有一些可以使你听了舌挢不下的话要在你的耳边说；可是事实",
+          "target_context": "霍 “霍拉旭，你把这封信看过以后，请把来人领去见一见国王；他们还有信要交给他。 我们在海上的第二天，就有一艘很凶猛的海盗船向我们追袭。 我们因为船行太慢，只好勉力迎敌；在彼此相持的时候，我跳上了盗船，他们就立刻抛下我们的船，扬帆而去，剩下我一个人做他们的俘虏。 他们对待我很是有礼，可是他们知道他们所做的事；我还要重谢他们哩。 把我给国王的信交给他以后，请你就像逃命一般火速来见我。 我有一些可以使你听了舌挢不下的话要在你的耳边说；可是事实"
+        },
+        {
+          "pair_id": "pair_7aad767c4247454bb145027f12aec796",
+          "segment_id": "seg_4a6ff6db13cb4e68bffd09241dab80ec",
+          "work_title": "五 理查二世的悲剧",
+          "chapter": "五 理查二世的悲剧",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "奥他向我说“再会”。 我因为不愿让我的舌头亵渎了这两个字眼，故意装出悲不自胜，仿佛连话都说不出来的样子，回避了我的答复。 嘿，要是“再会”这两个字有延长时间的魔力，可以增加他的短期放逐的年限，那么我一定不会吝啬向他说千百声的“再会”；可是既然它没有这样的力量，我也不愿为他浪费我的唇舌。\n理贤弟，他是我们同祖的兄弟，可是他什么时候才能从放逐的生涯中被召回国，我们这一位亲人到底能不能回来重见他的朋友，还是一个大大的疑问。 我自己和这儿的布希",
+          "target_context": "奥他向我说“再会”。 我因为不愿让我的舌头亵渎了这两个字眼，故意装出悲不自胜，仿佛连话都说不出来的样子，回避了我的答复。 嘿，要是“再会”这两个字有延长时间的魔力，可以增加他的短期放逐的年限，那么我一定不会吝啬向他说千百声的“再会”；可是既然它没有这样的力量，我也不愿为他浪费我的唇舌。\n理贤弟，他是我们同祖的兄弟，可是他什么时候才能从放逐的生涯中被召回国，我们这一位亲人究竟能不能回来重见他的朋友，还是一个大大的疑问。 我自己和这儿的布希"
+        },
+        {
+          "pair_id": "pair_df6afdaf45124f6c853b50ad119133a5",
+          "segment_id": "seg_e24a39148eb9461a8609ab1c66315c79",
+          "work_title": "五 理查二世的悲剧",
+          "chapter": "五 理查二世的悲剧",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "约咄! 咄! 不要向我说什么仁慈，更不要叫我什么叔父；我不是叛徒的叔父；“仁慈”两字也不应该出的于一个残暴者的嘴里。 为什么你敢让你这双被放逐摈斥的脚践踏英格兰的泥土? 为什么你敢长驱直入，蹂躏它的和平的胸膛，用战争和可憎恶的武器的炫耀惊恐它的胆怯的乡村? 你是因为受上天敕封的君王不在国中，所以想来窥伺神器吗? 哼，傻孩子! 王上并没有离开他的国土，他的权力都已经交托给了我。 当年你的父亲，勇敢的刚脱跟我两人曾经从千万法军的重围的中，把",
+          "target_context": "约咄! 咄! 不要向我说什么仁慈，更不要叫我什么叔父；我不是叛徒的叔父；“仁慈”两字也不应该出之于一个残暴者的嘴里。 为什么你敢让你这双被放逐摈斥的脚践踏英格兰的泥土? 为什么你敢长驱直入，蹂躏它的和平的胸膛，用战争和可憎恶的武器的炫耀惊恐它的胆怯的乡村? 你是因为受上天敕封的君王不在国中，所以想来窥伺神器吗? 哼，傻孩子! 王上并没有离开他的国土，他的权力都已经交托给了我。 当年你的父亲，勇敢的刚脱跟我两人曾经从千万法军的重围之中，把"
+        },
+        {
+          "pair_id": "pair_cf2683fccf24400f8c1dfa0bc369b19e",
+          "segment_id": "seg_314626fa36f84f1e8bcad2230a5c6216",
+          "work_title": "五 理查二世的悲剧",
+          "chapter": "五 理查二世的悲剧",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "诺上帝决不容许任何暴力侵犯我们的君主! 你的高贵的兄弟哈利·波林勃洛克谦卑地吻你的手；凭着你的伟大的祖父的光荣的陵墓，凭着你们两人系出同源的王族的血统，凭着他的先人刚脱的勇武的英灵，凭着他自己的身价和荣誉，他宣誓此来的目的，不过是希望归还他的先人的遗产，并且向你长跪请求立刻撤销他的放逐的处分；王上要是能够答应他这两项条件，他愿意收起他的辉煌的武器，让它们生起锈来，把他的战马放归厩舍，他的一片忠心，愿意永远为陛下尽瘁效劳。这是他凭着一个王",
+          "target_context": "诺上帝决不容许任何暴力侵犯我们的君主! 你的高贵的兄弟哈利·波林勃洛克谦卑地吻你的手；凭着你的伟大的祖父的光荣的陵墓，凭着你们两人系出同源的王族的血统，凭着他的先人刚脱的勇武的英灵，凭着他自己的身价和荣誉，他宣誓此来的目的，不过是希望归还他的先人的遗产，并且向你长跪请求立刻撤销他的放逐的处分；王上要是能够答应他这两项条件，他愿意收起他的辉煌的武器，让它们生起锈来，把他的战马放归厩舍，他的一片忠心，愿意永远为陛下尽瘁效劳。这是他凭着一个王"
+        },
+        {
+          "pair_id": "pair_1a15330f6e4b4f89b67cfe9c8a7129ef",
+          "segment_id": "seg_e6f008e5f7b6443786cc8b31a27c6de0",
+          "work_title": "五 理查二世的悲剧",
+          "chapter": "五 理查二世的悲剧",
+          "page_label": "1",
+          "scene_tags": [
+            "对话"
+          ],
+          "modern_context": "卡嗳哟，上帝不允许这样的事! 在这儿济济多才的诸位贵人之间，也许我的钝口拙舌，只会遭人嗔怪，可是我必须凭着我的良心说话。 你们都是为众人所仰望的正人君子，可是我希望在你们中间能够找得出一个真有资格审判尊贵的理查的公平正直的法官! 要是真有那样的人，他的高贵的精神一定不会使他犯下这样重大的错误。 那一个臣子可以判定他的国王的罪名? 在座的众人，那一个不是理查的臣子?窃贼们即使罪状确凿，审判的时候也必须让他亲自出场，难道一位代表上帝的威严，",
+          "target_context": "卡嗳哟，上帝不允许这样的事! 在这儿济济多才的诸位贵人之间，也许我的钝口拙舌，只会遭人嗔怪，可是我必须凭着我的良心说话。 你们都是为众人所仰望的正人君子，可是我希望在你们中间能够找得出一个真有资格审判尊贵的理查的公平正直的法官! 要是真有那样的人，他的高贵的精神一定不会使他犯下这样重大的错误。 那一个臣子可以判定他的国王的罪名? 在座的众人，那一个不是理查的臣子?窃贼们即使罪状确凿，审判的时候也必须让他亲自出场，难道一位代表上帝的威严，"
+        }
+      ],
+      "pair_ids": [
+        "pair_1a15330f6e4b4f89b67cfe9c8a7129ef",
+        "pair_49c91e8a56c9449e85efa91acce941cd",
+        "pair_699722ab99e94c13bda72e21eeb37e4f",
+        "pair_7aad767c4247454bb145027f12aec796",
+        "pair_98f5bc81feda4a468b2cbef044e3301c",
+        "pair_9e1b8c599a8a43b08febbde07b060b69",
+        "pair_a449fd2d83054ca7b3938b1206f4b656",
+        "pair_bde5f5f226b04a7e910c8b1a88392b78",
+        "pair_c8c30ff0050344429626d9bc107f351a",
+        "pair_ce3d9cf1d6a7417bb6c523fc9353c906",
+        "pair_cf2683fccf24400f8c1dfa0bc369b19e",
+        "pair_ddc74619ccaf4ca2abdb07482818a920",
+        "pair_df6afdaf45124f6c853b50ad119133a5",
+        "pair_f48ad54d8dc645dcac7ae0d39d034619",
+        "pair_f75f0b68a43f4652b851d0cd63447d46"
+      ],
+      "works": [
+        "一 如汤沃雪",
+        "三 一个教师所说的故事",
+        "三 罗密欧与朱丽叶",
+        "五 理查二世的悲剧",
+        "四 汉姆莱脱"
+      ],
+      "verification": {
+        "probe": "变成了次要当他伸手去拿那放在桌上刚才",
+        "verified_at": "2026-11-20T14:43:24+00:00",
+        "source_verified": true,
+        "match_method": "fuzzy_text_search",
+        "matched_segment_id": "seg_082819e96ac740f8bac65133f8757246",
+        "matched_locator": {
+          "work": "一 如汤沃雪",
+          "chapter": "一 如汤沃雪",
+          "page_start": 0,
+          "page_end": 0
+        }
+      },
+      "core_eligible": true
+    },
+    "created_at": "2026-11-20T14:42:36+00:00",
+    "updated_at": "2026-11-20T14:43:24+00:00"
+  }
+]

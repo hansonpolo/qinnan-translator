@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-11-21T02:18:30",
+  "server": {
+    "url": "http://127.0.0.1:8765",
+    "pid_file": "/mnt/tos/workspace/qinnan/data/server-20261121.pid",
+    "note": "uvicorn 已加载最新后端；静态前端刷新即加载"
+  },
+  "tests": {
+    "qinnan_suite": "18 tests OK; log data/tests-qinnan-20261121-final.log",
+    "research_api_suite": "4 tests OK; log data/tests-research-api-20261121-final.log"
+  },
+  "pack_workflow": {
+    "lin_original_pack": "pack_f634c5540f234e7f9b3b6e38fb5ad9d7",
+    "lin_original_status": "published",
+    "lin_imported_pack": "pack_9bce3bbacf434e39b5dfc0cfbebccec0",
+    "lin_imported_status": "deprecated",
+    "note": "通过页面 publishPack/rollback 流程将原冻结包发布，导入包转为 deprecated；发布是工作流状态，不代表人工盲评通过。"
+  },
+  "five_arm_run": {
+    "run_id": "eval_linres_20261121021103",
+    "case_count": 6,
+    "arm_stats": {
+      "plain": {
+        "case_count": 6,
+        "successful_count": 6,
+        "mean_automated_score": 85.917,
+        "mean_char_bigram_f1": 0.878,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 1.0
+      },
+      "bare": {
+        "case_count": 6,
+        "successful_count": 6,
+        "mean_automated_score": 85.602,
+        "mean_char_bigram_f1": 0.881,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 0.991
+      },
+      "generic": {
+        "case_count": 6,
+        "successful_count": 6,
+        "mean_automated_score": 96.172,
+        "mean_char_bigram_f1": 0.958,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 0.994
+      },
+      "pack": {
+        "case_count": 6,
+        "successful_count": 6,
+        "mean_automated_score": 94.937,
+        "mean_char_bigram_f1": 0.938,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 0.991
+      },
+      "research": {
+        "case_count": 6,
+        "successful_count": 6,
+        "mean_automated_score": 91.722,
+        "mean_char_bigram_f1": 0.757,
+        "mean_content_retention": 1.0,
+        "mean_forbidden_hits": 0.0,
+        "mean_length_ratio": 1.122
+      }
+    },
+    "failure_case_count": 3,
+    "report": "research/evaluations/lin-five-arm-validation.md"
+  },
+  "ui_evidence": {
+    "e2e_first_run": "research/ui_e2e.mjs -> data/ui-e2e-result.json",
+    "targeted": "research/ui_targeted.mjs -> data/ui-targeted-result.json",
+    "final_smoke": "research/ui_final_smoke.mjs -> data/ui-final-smoke.json",
+    "screenshots": [
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/01-packs-1440.png",
+        "size": 286125,
+        "sha256": "23a1a2afb4f65b42c9a2d2ee"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/02-packs-1280x600-scrolled.png",
+        "size": 124348,
+        "sha256": "68b413d3f00cfaae01fb2cff"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/03-lin-pack-detail.png",
+        "size": 178171,
+        "sha256": "bc86b0223e7cd2e5acd47a62"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/04-lin-eval-run.png",
+        "size": 152491,
+        "sha256": "8ab15a7c06455824fc8aa07e"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/05-report-file.png",
+        "size": 241499,
+        "sha256": "a257210d32531f81d06e73e8"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/06-lin-published.png",
+        "size": 188069,
+        "sha256": "003fde0de6377d162211206a"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/07-after-tab-switch.png",
+        "size": 286930,
+        "sha256": "eb698cae6e954fbe61200438"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/08-lin-research-layer.png",
+        "size": 213320,
+        "sha256": "a02dff140bfd26885c1f08cb"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/09-final-report-md.png",
+        "size": 140184,
+        "sha256": "0281e13d744a32779fd332d4"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/10-rollback-published-original.png",
+        "size": 221175,
+        "sha256": "49774071c184a25175f43e37"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/11-five-arm-research-run.png",
+        "size": 156274,
+        "sha256": "659d7e80d5bf7ccc288705a6"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/12-after-final-smoke.png",
+        "size": 286938,
+        "sha256": "1d6ebf78b6bf600ec832b282"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/13-modal-footer-layout.png",
+        "size": 261432,
+        "sha256": "43e7266d4ff7ce43d38f836c"
+      },
+      {
+        "file": "/mnt/tos/workspace/qinnan/data/ui-shots/99-error.png",
+        "size": 117936,
+        "sha256": "51a0b68e6f19c617035b20dc"
+      }
+    ]
+  },
+  "scroll_fix_verification": {
+    "stable_gutter": "scrollbar-gutter: stable; html overflow-y: scroll",
+    "modal_shell": "header fixed, .modal-body scroll, footer outside scroll area",
+    "background_lock": "open documentElement overflowY=hidden; close restores scroll and hidden=true",
+    "tab_switch": "packs->evaluation->packs rows=21; no residual modal",
+    "viewport_tested": [
+      "1440x900",
+      "1280x600",
+      "headless Chromium 146"
+    ],
+    "not_cross_browser_verified": [
+      "Firefox",
+      "Safari/WebKit",
+      "真实 Windows/macOS 滚动条外观"
+    ]
+  },
+  "research_layers": {
+    "lin_shu": 10,
+    "hu_shi": 3,
+    "zhu_shenghao_translation": 3,
+    "zhu_shenghao_letters": 0,
+    "lu_xun": 0
+  },
+  "evaluation_runs_recent": [
+    {
+      "id": "eval_linres_20261121021103",
+      "job_id": "train_f7bd196aa5ce446abb6cb44b9529953c",
+      "pack_id": "pack_f634c5540f234e7f9b3b6e38fb5ad9d7",
+      "kind": "validation_research",
+      "status": "completed",
+      "split": "val",
+      "created_at": "2026-11-21T02:11:03"
+    },
+    {
+      "id": "eval_11b6426e37c44af8a3603f0a4a2543be",
+      "job_id": "train_f7bd196aa5ce446abb6cb44b9529953c",
+      "pack_id": "pack_982f8ae9e9c84e959bc5a9f2d8667506",
+      "kind": "final_test",
+      "status": "completed",
+      "split": "test",
+      "created_at": "2026-11-20T11:07:43+00:00"
+    },
+    {
+      "id": "eval_d2ca7b586ca74b94908462907de9cf2c",
+      "job_id": "train_f7bd196aa5ce446abb6cb44b9529953c",
+      "pack_id": "pack_0671c75dd4bf4018b3bab1e508e2cf53",
+      "kind": "validation",
+      "status": "completed",
+      "split": "val",
+      "created_at": "2026-11-20T11:06:21+00:00"
+    },
+    {
+      "id": "eval_6298f88a4dec4d2698a5b6ed4d7b7b90",
+      "job_id": "train_f7bd196aa5ce446abb6cb44b9529953c",
+      "pack_id": "pack_fe37d463e0fd427e888bc24f364e3793",
+      "kind": "validation",
+      "status": "completed",
+      "split": "val",
+      "created_at": "2026-11-20T11:02:38+00:00"
+    }
+  ]
+}

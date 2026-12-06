@@ -1,0 +1,50 @@
+# Local credentials and environment files
+**/.env
+**/.env.*
+!**/.env.example
+**/secret.key
+**/*.pem
+**/*.key
+
+# Python and local virtual environments
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime databases: only the sanitized first-run seed may be committed
+**/*.db
+**/*.db-wal
+**/*.db-shm
+!qinnan/seed/qinnan.seed.db
+
+# Local application data, logs, uploads, jobs and generated exports
+qinnan/data/*
+!qinnan/data/README.md
+!qinnan/data/style_packs/
+!qinnan/data/style_packs/**
+qinnan/exports/
+qinnan/reports/
+*.log
+
+# Local source corpora and generated build workspaces (not part of the repository)
+.autocase/
+202611/
+epub_finalize/
+epub_prepared/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test and coverage artifacts
+.coverage
+htmlcov/
+coverage.xml
